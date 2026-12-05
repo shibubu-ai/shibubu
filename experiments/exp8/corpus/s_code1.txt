@@ -1,0 +1,74 @@
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+Explain what this Python code does:
+
+"""murasaki ランタイム v0
+
+llama.cpp (llama-server) を中核に、計測 1〜4 で効いた技術を最初から有効にした常駐プロセス。
+
+  - KV をエージェントごとに持ち続ける (会話を捨てて読み直さない)
+  - エージェントの KV を切り替え時と終了時にディスクへ保存し、再起動後も読み直さずに復元する
+  - 道具説明 (system 部分) の KV を起動時に 1 回だけ作り、新しいエージェントはそれを復元して始める
+  - 1 つの KV 枠を複数エージェントで使い回す (切り替え = 保存と復元。OS のプロセス切り替えに相当)
+  - 道具呼び出しは「道具名 引数...」の短い形式を文法 (GBNF) で強制する (JSON を生成しない)
+  - 道具はこのプロセスの中の Python 関数として直接呼ぶ (MCP 形式の定義から自動で文法を作る)
+  - n-gram 推測は使わない (計測 4 で道具呼び出しでは遅くなった)
+
+使い方:
+  MURASAKI_LLAMA_SERVER=/path/llama-server MURASAKI_MODEL=/path/model.gguf python3 runtime/murasakid.py --port 8700
+  curl -s localhost:8700/agents/a1/run -d '{"goal": "Read the file /etc/hostname"}'
+"""
+import argparse, signal, glob as globmod, hashlib, json, os, re, shlex, subprocess, threading, time, urllib.request
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+
+# ---------------------------------------------------------------- 道具
+
+class Tool:
+    def __init__(self, name, description, schema, fn, returns_data=True):
+        self.name, self.description, self.schema, self.fn = name, description, schema, fn
+        self.returns_data = returns_data  # False: 成功すると "ok" しか返さない道具 (書き込みなど)
+        self.required = schema.get("required", [])
+        self.types = {k: v.get("type", "string") for k, v in schema.get("properties", {}).items()}
+
+class Tools:
+    """MCP 形式 (name, description, inputSchema) の道具を登録し、短い呼び出し形式の文法を作る。"""
+    def __init__(self):
+        self.t = {}
+
+    def add(self, name, description, schema, fn, returns_data=True):
+        self.t[name] = Tool(name, description, schema, fn, returns_data)
+
+    def tool(self, name, description, returns_data=True, **props):
+        """デコレータ: @tools.tool("read_file", "...", path="string")"""
+        def deco(fn):
+            schema = {"type": "object", "properties": {k: {"type": v} for k, v in props.items()}, "required": list(props)}
+            self.add(name, description, schema, fn, returns_data)
+            return fn
+        return deco
+
+    def system_prompt(self, allow_done=True):
+        block = "\n".join(json.dumps({"type": "function", "function": {"name": t.name, "description": t.description,
+                                                                       "parameters": t.schema}}) for t in self.t.values())
+        sigs = "\n".join("%s(%s)" % (t.name, ", ".join(t.required)) for t in self.t.values())
+        done = ('\nNever guess file contents or facts: call a tool first and use its Result. '
+                'Only after you have the tool results, write: done "short answer for the user"' if allow_done else "")
+        return ("You are a helpful assistant.\n\n# Tools\n\n<tools>\n" + block + "\n</tools>\n\n"
+                "Call exactly one tool by writing its name, then its required arguments in order, separated by spaces. "
+                "Strings are in double quotes.\n" + sigs + "\nExample: search_files \"/tmp\" \"*.txt\"" + done)
+
+    def grammar(self, allow_done=True):
+        g = {"string": "str", "integer": "int", "number": "int", "array": "arr", "boolean": "bool"}
+        alts = ['"%s"' % t.name + "".join(' " " ' + g.get(t.types.get(k, "string"), "str") for k in t.required)
+                for t in self.t.values()]
+        if allow_done:
+            alts.append('"done" " " str')
+        return ("root ::= " + " | ".join("(" + a + ")" for a in alts) + "\n" +
+                r'str ::= "\"" [^"\n]* "\""' + "\n" + "int ::= \"-\"? [0-9]+\n" + 'bool ::= "true" | "false"\n' +
+                r'arr ::= "[" str (",<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+<|im_end|>

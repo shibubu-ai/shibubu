@@ -1,0 +1,621 @@
+{
+"82e2fac": {
+"tasks": [
+"82e2fac_1",
+"82e2fac_2",
+"82e2fac_3"
+],
+"hashes": [
+"77279344e24e",
+"04de79b5ec68",
+"251b0bd384b8"
+],
+"apis": {
+"spotify": [
+"show_playlist_library",
+"show_song",
+"show_song_library",
+"show_album_library"
+]
+}
+},
+"692c77d": {
+"tasks": [
+"692c77d_1",
+"692c77d_2",
+"692c77d_3"
+],
+"hashes": [
+"0c09db35ddc5",
+"40213b9a76d8",
+"704946704645"
+],
+"apis": {
+"spotify": [
+"show_playlist_library",
+"show_liked_songs",
+"show_song_reviews",
+"review_song",
+"update_song_review",
+"show_song_library",
+"show_album_library"
+]
+}
+},
+"2a163ab": {
+"tasks": [
+"2a163ab_1",
+"2a163ab_2",
+"2a163ab_3"
+],
+"hashes": [
+"705abb64b186",
+"8bbe7badab20",
+"27fc429e2c64"
+],
+"apis": {
+"phone": [
+"search_contacts"
+],
+"venmo": [
+"show_social_feed",
+"like_transaction"
+]
+}
+},
+"6104387": {
+"tasks": [
+"6104387_1",
+"6104387_2",
+"6104387_3"
+],
+"hashes": [
+"f2c0467b22fa",
+"f0a6771550ea",
+"bc85ff440fdd"
+],
+"apis": {
+"spotify": [
+"show_song_library",
+"show_album_library",
+"show_playlist_library",
+"show_song",
+"show_artist",
+"delete_account"
+],
+"file_system": [
+"create_file"
+]
+}
+},
+"29caf6f": {
+"tasks": [
+"29caf6f_1",
+"29caf6f_2",
+"29caf6f_3"
+],
+"hashes": [
+"b81b35c5e0eb",
+"e12204069b65",
+"47ae06439e76"
+],
+"apis": {
+"phone": [
+"search_contacts",
+"search_text_messages",
+"send_text_message"
+],
+"simple_note": [
+"search_notes",
+"show_note"
+]
+}
+},
+"afc0fce": {
+"tasks": [
+"afc0fce_1",
+"afc0fce_2",
+"afc0fce_3"
+],
+"hashes": [
+"18a6a8f82678",
+"6d12fe4f656b",
+"6cf0ff4445d5"
+],
+"apis": {
+"phone": [
+"search_contacts"
+],
+"venmo": [
+"show_transactions",
+"like_transaction",
+"create_transaction_comment"
+]
+}
+},
+"287e338": {
+"tasks": [
+"287e338_1",
+"287e338_2",
+"287e338_3"
+],
+"hashes": [
+"27b24c0ad469",
+"15191e295808",
+"27b24c0ad469"
+],
+"apis": {
+"spotify": [
+"show_recommendations",
+"show_song",
+"show_artist"
+]
+}
+},
+"27e1026": {
+"tasks": [
+"27e1026_1",
+"27e1026_2",
+"27e1026_3"
+],
+"hashes": [
+"38f5849cf69e",
+"049544075684",
+"38f5849cf69e"
+],
+"apis": {
+"spotify": [
+"show_song_library",
+"show_song",
+"show_album_library",
+"show_playlist_library"
+]
+}
+},
+"22cc237": {
+"tasks": [
+"22cc237_1",
+"22cc237_2",
+"22cc237_3"
+],
+"hashes": [
+"6fc728ecb2a6",
+"2d0f4f019822",
+"0344be90d515"
+],
+"apis": {
+"phone": [
+"search_contacts"
+],
+"simple_note": [
+"search_notes",
+"show_note"
+],
+"venmo": [
+"show_transactions",
+"create_payment_request"
+]
+}
+},
+"d0b1f43": {
+"tasks": [
+"d0b1f43_1",
+"d0b1f43_2",
+"d0b1f43_3"
+],
+"hashes": [
+"39f05c970540",
+"88246f429a06",
+"de6d1c3aa75e"
+],
+"apis": {
+"phone": [
+"search_contacts"
+],
+"venmo": [
+"show_transactions"
+]
+}
+},
+"b7a9ee9": {
+"tasks": [
+"b7a9ee9_1",
+"b7a9ee9_2",
+"b7a9ee9_3"
+],
+"hashes": [
+"69c7b02ad0a6",
+"c9f5a7e13e9c",
+"d022d81c4717"
+],
+"apis": {
+"spotify": [
+"show_playlist_library",
+"show_playlist",
+"show_song",
+"follow_artist"
+]
+}
+},
+"76f2c72": {
+"tasks": [
+"76f2c72_1",
+"76f2c72_2",
+"76f2c72_3"
+],
+"hashes": [
+"6e6d0cb8233a",
+"ec04e0105f6b",
+"09d15ffa01a8"
+],
+"apis": {
+"file_system": [
+"show_directory",
+"show_file"
+]
+}
+},
+"34d9492": {
+"tasks": [
+"34d9492_1",
+"34d9492_2",
+"34d9492_3"
+],
+"hashes": [
+"25eeb806ab96",
+"a22804d3c115",
+"f6e31cd66a2f"
+],
+"apis": {
+"file_system": [
+"show_directory",
+"show_file",
+"move_file"
+]
+}
+},
+"ce359b5": {
+"tasks": [
+"ce359b5_1",
+"ce359b5_2",
+"ce359b5_3"
+],
+"hashes": [
+"603fce56ead8",
+"52f462fec8fc",
+"5033199f8e36"
+],
+"apis": {
+"spotify": [
+"show_song_library",
+"show_song",
+"remove_song_from_library",
+"show_playlist_library",
+"show_playlist",
+"remove_song_from_playlist"
+]
+}
+},
+"b0a8eae": {
+"tasks": [
+"b0a8eae_1",
+"b0a8eae_2",
+"b0a8eae_3"
+],
+"hashes": [
+"7711376d654d",
+"7711376d654d",
+"7711376d654d"
+],
+"apis": {
+"simple_note": [
+"search_notes",
+"show_note"
+],
+"spotify": [
+"show_playlist_library",
+"show_song",
+"play_music"
+]
+}
+},
+"229360a": {
+"tasks": [
+"229360a_1",
+"229360a_2",
+"229360a_3"
+],
+"hashes": [
+"bdf75e5545d0",
+"e6f766a69538",
+"bdf75e5545d0"
+],
+"apis": {
+"spotify": [
+"show_song_library",
+"show_album_library",
+"show_downloaded_songs",
+"show_liked_songs",
+"remove_song_from_library",
+"show_liked_albums",
+"remove_album_from_library"
+]
+}
+},
+"7d7fbf6": {
+"tasks": [
+"7d7fbf6_1",
+"7d7fbf6_2",
+"7d7fbf6_3"
+],
+"hashes": [
+"8da7706cecf7",
+"ae641b388a2d",
+"9df3e9640978"
+],
+"apis": {
+"file_system": [
+"show_directory",
+"compress_directory"
+]
+}
+},
+"e3d6c94": {
+"tasks": [
+"e3d6c94_1",
+"e3d6c94_2",
+"e3d6c94_3"
+],
+"hashes": [
+"be88cff6379d",
+"2819c943e2d7",
+"9e8f6fea8226"
+],
+"apis": {
+"spotify": [
+"show_recommendations",
+"show_song",
+"create_playlist",
+"add_song_to_playlist"
+]
+}
+},
+"ccb4494": {
+"tasks": [
+"ccb4494_1",
+"ccb4494_2",
+"ccb4494_3"
+],
+"hashes": [
+"40307a470ef3",
+"40307a470ef3",
+"40307a470ef3"
+],
+"apis": {
+"spotify": [
+"show_current_song",
+"show_song_queue",
+"like_song"
+]
+}
+},
+"60d0b5b": {
+"tasks": [
+"60d0b5b_1",
+"60d0b5b_2",
+"60d0b5b_3"
+],
+"hashes": [
+"5b7643f01065",
+"c1e8e20a7ba6",
+"85e6524beeee"
+],
+"apis": {
+"phone": [
+"search_contacts"
+],
+"venmo": [
+"show_sent_payment_requests",
+"create_transaction"
+]
+}
+},
+"771d8fc": {
+"tasks": [
+"771d8fc_1",
+"771d8fc_2",
+"771d8fc_3"
+],
+"hashes": [
+"92674df55fd8",
+"f2dc43d2b918",
+"e41dbcafddfd"
+],
+"apis": {
+"phone": [
+"search_text_messages",
+"delete_text_message",
+"search_voice_messages",
+"delete_voice_message"
+]
+}
+},
+"07b42fd": {
+"tasks": [
+"07b42fd_1",
+"07b42fd_2",
+"07b42fd_3"
+],
+"hashes": [
+"fb12201c003c",
+"92926f1d5647",
+"67ee8a4ea81f"
+],
+"apis": {
+"spotify": [
+"search_artists",
+"follow_artist"
+]
+}
+},
+"3c13f5a": {
+"tasks": [
+"3c13f5a_1",
+"3c13f5a_2",
+"3c13f5a_3"
+],
+"hashes": [
+"53a5eb650ff6",
+"c933ae458f3b",
+"89ac476ca9a9"
+],
+"apis": {
+"phone": [
+"search_contacts"
+],
+"file_system": [
+"show_directory",
+"show_file"
+],
+"venmo": [
+"create_payment_request"
+]
+}
+},
+"cf6abd2": {
+"tasks": [
+"cf6abd2_1",
+"cf6abd2_2",
+"cf6abd2_3"
+],
+"hashes": [
+"a5d2d45b343c",
+"8846d9562351",
+"117a4db2fe69"
+],
+"apis": {
+"simple_note": [
+"search_notes",
+"show_note",
+"update_note"
+]
+}
+},
+"302c169": {
+"tasks": [
+"302c169_1",
+"302c169_2",
+"302c169_3"
+],
+"hashes": [
+"a47f07fef267",
+"8836f6258434",
+"72a1a6552a51"
+],
+"apis": {
+"phone": [
+"show_alarms",
+"update_alarm"
+]
+}
+},
+"e7a10f8": {
+"tasks": [
+"e7a10f8_1",
+"e7a10f8_2",
+"e7a10f8_3"
+],
+"hashes": [
+"1a59f01866aa",
+"b4ebc19052f8",
+"1a59f01866aa"
+],
+"apis": {
+"spotify": [
+"show_playlist_library",
+"show_playlist",
+"show_song"
+]
+}
+},
+"c901732": {
+"tasks": [
+"c901732_1",
+"c901732_2",
+"c901732_3"
+],
+"hashes": [
+"637539546677",
+"2c952f084467",
+"7719a891fe6a"
+],
+"apis": {
+"spotify": [
+"search_albums",
+"show_song",
+"play_music",
+"show_playlist_library"
+]
+}
+},
+"6ea6792": {
+"tasks": [
+"6ea6792_1",
+"6ea6792_2",
+"6ea6792_3"
+],
+"hashes": [
+"3ac0bccd6fea",
+"db9a0ae5533b",
+"bc97ed34e4fa"
+],
+"apis": {
+"phone": [
+"search_contacts"
+],
+"venmo": [
+"show_received_payment_requests",
+"approve_payment_request",
+"deny_payment_request"
+]
+}
+},
+"e85d92a": {
+"tasks": [
+"e85d92a_1",
+"e85d92a_2",
+"e85d92a_3"
+],
+"hashes": [
+"65e01b47033c",
+"111cb1ccb883",
+"12de41b4a771"
+],
+"apis": {
+"spotify": [
+"search_artists",
+"search_songs"
+]
+}
+},
+"aa8502b": {
+"tasks": [
+"aa8502b_1",
+"aa8502b_2",
+"aa8502b_3"
+],
+"hashes": [
+"25c5e94dc65f",
+"6553e70c3593",
+"25c5e94dc65f"
+],
+"apis": {
+"spotify": [
+"show_following_artists",
+"show_liked_songs",
+"follow_artist",
+"unfollow_artist"
+]
+}
+}
+}

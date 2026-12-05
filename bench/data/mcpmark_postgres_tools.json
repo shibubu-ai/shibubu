@@ -1,0 +1,441 @@
+{
+ "about": "MCPMark postgres easy 10 件、plain、Qwen3.5-4B、往復上限 30 の trace 用の回し（runner 2、2026-12-02）。課題の文は入れていない。トークン数は Qwen3.5-4B の語彙での数え（道具の定義は OpenAI 形式の JSON 文字列を数えた近似で、chat テンプレートの飾りは含まない）。",
+ "tools_available": [
+  {
+   "name": "list_schemas",
+   "def_tokens": 51
+  },
+  {
+   "name": "list_objects",
+   "def_tokens": 122
+  },
+  {
+   "name": "get_object_details",
+   "def_tokens": 154
+  },
+  {
+   "name": "explain_query",
+   "def_tokens": 360
+  },
+  {
+   "name": "analyze_workload_indexes",
+   "def_tokens": 143
+  },
+  {
+   "name": "analyze_query_indexes",
+   "def_tokens": 188
+  },
+  {
+   "name": "analyze_db_health",
+   "def_tokens": 222
+  },
+  {
+   "name": "get_top_queries",
+   "def_tokens": 166
+  },
+  {
+   "name": "execute_sql",
+   "def_tokens": 76
+  }
+ ],
+ "tools_def_tokens_total": 1483,
+ "tasks": {
+  "chinook/customer_data_migration_basic": {
+   "ok": true,
+   "turns": 25,
+   "stop": "answered",
+   "seconds": 429.9,
+   "tools_called": [
+    "execute_sql",
+    "get_object_details",
+    "list_objects",
+    "list_schemas"
+   ],
+   "call_counts": {
+    "list_schemas": 1,
+    "list_objects": 1,
+    "get_object_details": 1,
+    "execute_sql": 21
+   },
+   "call_sequence": [
+    "list_schemas",
+    "list_objects",
+    "get_object_details",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql"
+   ],
+   "prompt_tok_sum_over_turns": 106988,
+   "input_breakdown_final_context": {
+    "tool_definitions": 1483,
+    "policy_and_task_text": 422,
+    "history_assistant": 2516,
+    "tool_results": 1976
+   }
+  },
+  "dvdrental/create_payment_index": {
+   "ok": true,
+   "turns": 2,
+   "stop": "answered",
+   "seconds": 29.3,
+   "tools_called": [
+    "execute_sql"
+   ],
+   "call_counts": {
+    "execute_sql": 1
+   },
+   "call_sequence": [
+    "execute_sql"
+   ],
+   "prompt_tok_sum_over_turns": 3909,
+   "input_breakdown_final_context": {
+    "tool_definitions": 1483,
+    "policy_and_task_text": 208,
+    "history_assistant": 184,
+    "tool_results": 2
+   }
+  },
+  "employees/employee_gender_statistics": {
+   "ok": true,
+   "turns": 15,
+   "stop": "answered",
+   "seconds": 310.1,
+   "tools_called": [
+    "execute_sql",
+    "get_object_details",
+    "list_objects",
+    "list_schemas"
+   ],
+   "call_counts": {
+    "list_schemas": 1,
+    "list_objects": 1,
+    "get_object_details": 3,
+    "execute_sql": 9
+   },
+   "call_sequence": [
+    "list_schemas",
+    "list_objects",
+    "get_object_details",
+    "get_object_details",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "get_object_details"
+   ],
+   "prompt_tok_sum_over_turns": 56479,
+   "input_breakdown_final_context": {
+    "tool_definitions": 1483,
+    "policy_and_task_text": 339,
+    "history_assistant": 1832,
+    "tool_results": 1541
+   }
+  },
+  "employees/hiring_year_summary": {
+   "ok": false,
+   "turns": 9,
+   "stop": "answered",
+   "seconds": 174.5,
+   "tools_called": [
+    "execute_sql",
+    "get_object_details",
+    "list_objects"
+   ],
+   "call_counts": {
+    "list_objects": 1,
+    "get_object_details": 3,
+    "execute_sql": 4
+   },
+   "call_sequence": [
+    "list_objects",
+    "get_object_details",
+    "get_object_details",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "get_object_details"
+   ],
+   "prompt_tok_sum_over_turns": 29840,
+   "input_breakdown_final_context": {
+    "tool_definitions": 1483,
+    "policy_and_task_text": 336,
+    "history_assistant": 1001,
+    "tool_results": 1784
+   }
+  },
+  "lego/fix_data_inconsistencies": {
+   "ok": true,
+   "turns": 30,
+   "stop": "max_turns",
+   "seconds": 2095.9,
+   "tools_called": [
+    "execute_sql",
+    "get_object_details",
+    "list_objects",
+    "list_schemas"
+   ],
+   "call_counts": {
+    "list_schemas": 1,
+    "list_objects": 1,
+    "get_object_details": 3,
+    "execute_sql": 25
+   },
+   "call_sequence": [
+    "list_schemas",
+    "list_objects",
+    "get_object_details",
+    "get_object_details",
+    "get_object_details",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql"
+   ],
+   "prompt_tok_sum_over_turns": 400805,
+   "input_breakdown_final_context": {
+    "tool_definitions": 1483,
+    "policy_and_task_text": 654,
+    "history_assistant": 4665,
+    "tool_results": 19425
+   }
+  },
+  "chinook/update_employee_info": {
+   "ok": true,
+   "turns": 21,
+   "stop": "answered",
+   "seconds": 312.1,
+   "tools_called": [
+    "execute_sql",
+    "get_object_details",
+    "list_objects",
+    "list_schemas"
+   ],
+   "call_counts": {
+    "list_schemas": 1,
+    "list_objects": 1,
+    "get_object_details": 1,
+    "execute_sql": 17
+   },
+   "call_sequence": [
+    "list_schemas",
+    "list_objects",
+    "get_object_details",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql"
+   ],
+   "prompt_tok_sum_over_turns": 95865,
+   "input_breakdown_final_context": {
+    "tool_definitions": 1483,
+    "policy_and_task_text": 283,
+    "history_assistant": 1864,
+    "tool_results": 2585
+   }
+  },
+  "employees/department_summary_view": {
+   "ok": true,
+   "turns": 9,
+   "stop": "answered",
+   "seconds": 319.1,
+   "tools_called": [
+    "execute_sql",
+    "get_object_details",
+    "list_objects",
+    "list_schemas"
+   ],
+   "call_counts": {
+    "list_schemas": 1,
+    "list_objects": 1,
+    "get_object_details": 6,
+    "execute_sql": 4
+   },
+   "call_sequence": [
+    "list_schemas",
+    "list_objects",
+    "get_object_details",
+    "get_object_details",
+    "get_object_details",
+    "get_object_details",
+    "get_object_details",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "get_object_details"
+   ],
+   "prompt_tok_sum_over_turns": 39929,
+   "input_breakdown_final_context": {
+    "tool_definitions": 1483,
+    "policy_and_task_text": 436,
+    "history_assistant": 1743,
+    "tool_results": 2694
+   }
+  },
+  "employees/employee_projects_basic": {
+   "ok": true,
+   "turns": 7,
+   "stop": "answered",
+   "seconds": 152.6,
+   "tools_called": [
+    "execute_sql"
+   ],
+   "call_counts": {
+    "execute_sql": 6
+   },
+   "call_sequence": [
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql"
+   ],
+   "prompt_tok_sum_over_turns": 18796,
+   "input_breakdown_final_context": {
+    "tool_definitions": 1483,
+    "policy_and_task_text": 417,
+    "history_assistant": 1029,
+    "tool_results": 413
+   }
+  },
+  "lego/basic_security_setup": {
+   "ok": true,
+   "turns": 23,
+   "stop": "answered",
+   "seconds": 376.6,
+   "tools_called": [
+    "execute_sql",
+    "list_objects",
+    "list_schemas"
+   ],
+   "call_counts": {
+    "list_schemas": 1,
+    "list_objects": 1,
+    "execute_sql": 20
+   },
+   "call_sequence": [
+    "list_schemas",
+    "list_objects",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql",
+    "execute_sql"
+   ],
+   "prompt_tok_sum_over_turns": 85956,
+   "input_breakdown_final_context": {
+    "tool_definitions": 1483,
+    "policy_and_task_text": 371,
+    "history_assistant": 2479,
+    "tool_results": 1353
+   }
+  },
+  "sports/create_performance_indexes": {
+   "ok": true,
+   "turns": 7,
+   "stop": "answered",
+   "seconds": 128.7,
+   "tools_called": [
+    "execute_sql",
+    "get_object_details",
+    "list_objects",
+    "list_schemas"
+   ],
+   "call_counts": {
+    "list_schemas": 1,
+    "list_objects": 1,
+    "execute_sql": 2,
+    "get_object_details": 2
+   },
+   "call_sequence": [
+    "list_schemas",
+    "list_objects",
+    "execute_sql",
+    "execute_sql",
+    "get_object_details",
+    "get_object_details"
+   ],
+   "prompt_tok_sum_over_turns": 28755,
+   "input_breakdown_final_context": {
+    "tool_definitions": 1483,
+    "policy_and_task_text": 248,
+    "history_assistant": 559,
+    "tool_results": 3165
+   }
+  }
+ }
+}

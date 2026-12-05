@@ -1,0 +1,329 @@
+{
+ "about": "MCPMark filesystem easy 10 件、plain、Qwen3.5-4B、往復上限 30 の trace 用の回し(runner 2、2026-12-02)。トークンは Qwen3.5-4B 語彙での近似。",
+ "tools_available": [
+  {
+   "name": "read_file",
+   "def_tokens": 137
+  },
+  {
+   "name": "read_text_file",
+   "def_tokens": 216
+  },
+  {
+   "name": "read_media_file",
+   "def_tokens": 91
+  },
+  {
+   "name": "read_multiple_files",
+   "def_tokens": 168
+  },
+  {
+   "name": "write_file",
+   "def_tokens": 117
+  },
+  {
+   "name": "edit_file",
+   "def_tokens": 209
+  },
+  {
+   "name": "create_directory",
+   "def_tokens": 117
+  },
+  {
+   "name": "list_directory",
+   "def_tokens": 119
+  },
+  {
+   "name": "list_directory_with_sizes",
+   "def_tokens": 159
+  },
+  {
+   "name": "directory_tree",
+   "def_tokens": 161
+  },
+  {
+   "name": "move_file",
+   "def_tokens": 134
+  },
+  {
+   "name": "search_files",
+   "def_tokens": 181
+  },
+  {
+   "name": "get_file_info",
+   "def_tokens": 114
+  },
+  {
+   "name": "list_allowed_directories",
+   "def_tokens": 95
+  }
+ ],
+ "tools_def_tokens_total": 2033,
+ "tasks": {
+  "file_context/file_splitting": {
+   "ok": false,
+   "turns": 30,
+   "tools_called": [
+    "create_directory",
+    "list_allowed_directories",
+    "list_directory",
+    "read_text_file",
+    "write_file"
+   ],
+   "call_counts": {
+    "read_text_file": 5,
+    "list_allowed_directories": 1,
+    "list_directory": 1,
+    "create_directory": 1,
+    "write_file": 22
+   },
+   "call_sequence": [
+    "read_text_file",
+    "list_allowed_directories",
+    "list_directory",
+    "read_text_file",
+    "create_directory",
+    "write_file",
+    "read_text_file",
+    "write_file",
+    "write_file",
+    "write_file",
+    "read_text_file",
+    "write_file",
+    "write_file",
+    "read_text_file",
+    "write_file",
+    "write_file",
+    "write_file",
+    "write_file",
+    "write_file",
+    "write_file",
+    "write_file",
+    "write_file",
+    "write_file",
+    "write_file",
+    "write_file",
+    "write_file",
+    "write_file",
+    "write_file",
+    "write_file",
+    "write_file"
+   ]
+  },
+  "file_context/pattern_matching": {
+   "ok": false,
+   "turns": 6,
+   "tools_called": [
+    "list_allowed_directories",
+    "list_directory",
+    "read_multiple_files",
+    "read_text_file"
+   ],
+   "call_counts": {
+    "read_text_file": 2,
+    "list_allowed_directories": 1,
+    "list_directory": 1,
+    "read_multiple_files": 1
+   },
+   "call_sequence": [
+    "read_text_file",
+    "list_allowed_directories",
+    "list_directory",
+    "read_text_file",
+    "read_multiple_files"
+   ]
+  },
+  "file_context/uppercase": {
+   "ok": false,
+   "turns": 7,
+   "tools_called": [
+    "create_directory",
+    "list_allowed_directories",
+    "list_directory",
+    "read_multiple_files",
+    "write_file"
+   ],
+   "call_counts": {
+    "list_directory": 3,
+    "list_allowed_directories": 1,
+    "create_directory": 1,
+    "read_multiple_files": 1,
+    "write_file": 5
+   },
+   "call_sequence": [
+    "list_directory",
+    "list_allowed_directories",
+    "list_directory",
+    "create_directory",
+    "read_multiple_files",
+    "write_file",
+    "write_file",
+    "write_file",
+    "write_file",
+    "write_file",
+    "list_directory"
+   ]
+  },
+  "file_property/largest_rename": {
+   "ok": true,
+   "turns": 5,
+   "tools_called": [
+    "get_file_info",
+    "list_allowed_directories",
+    "list_directory",
+    "move_file"
+   ],
+   "call_counts": {
+    "list_allowed_directories": 1,
+    "list_directory": 1,
+    "get_file_info": 3,
+    "move_file": 1
+   },
+   "call_sequence": [
+    "list_allowed_directories",
+    "list_directory",
+    "get_file_info",
+    "get_file_info",
+    "get_file_info",
+    "move_file"
+   ]
+  },
+  "file_property/txt_merging": {
+   "ok": true,
+   "turns": 5,
+   "tools_called": [
+    "list_allowed_directories",
+    "list_directory",
+    "read_multiple_files",
+    "write_file"
+   ],
+   "call_counts": {
+    "list_allowed_directories": 1,
+    "list_directory": 1,
+    "read_multiple_files": 1,
+    "write_file": 1
+   },
+   "call_sequence": [
+    "list_allowed_directories",
+    "list_directory",
+    "read_multiple_files",
+    "write_file"
+   ]
+  },
+  "folder_structure/structure_analysis": {
+   "ok": true,
+   "turns": 5,
+   "tools_called": [
+    "directory_tree",
+    "list_allowed_directories",
+    "search_files",
+    "write_file"
+   ],
+   "call_counts": {
+    "list_allowed_directories": 1,
+    "directory_tree": 1,
+    "search_files": 1,
+    "write_file": 1
+   },
+   "call_sequence": [
+    "list_allowed_directories",
+    "directory_tree",
+    "search_files",
+    "write_file"
+   ]
+  },
+  "legal_document/file_reorganize": {
+   "ok": true,
+   "turns": 8,
+   "tools_called": [
+    "create_directory",
+    "list_allowed_directories",
+    "list_directory",
+    "write_file"
+   ],
+   "call_counts": {
+    "list_directory": 4,
+    "list_allowed_directories": 1,
+    "create_directory": 1,
+    "write_file": 1
+   },
+   "call_sequence": [
+    "list_directory",
+    "list_allowed_directories",
+    "list_directory",
+    "list_directory",
+    "create_directory",
+    "write_file",
+    "list_directory"
+   ]
+  },
+  "papers/papers_counting": {
+   "ok": false,
+   "turns": 4,
+   "tools_called": [
+    "list_allowed_directories",
+    "list_directory",
+    "search_files"
+   ],
+   "call_counts": {
+    "list_allowed_directories": 1,
+    "list_directory": 1,
+    "search_files": 1
+   },
+   "call_sequence": [
+    "list_allowed_directories",
+    "list_directory",
+    "search_files"
+   ]
+  },
+  "student_database/duplicate_name": {
+   "ok": true,
+   "turns": 8,
+   "tools_called": [
+    "list_allowed_directories",
+    "list_directory",
+    "read_text_file",
+    "write_file"
+   ],
+   "call_counts": {
+    "list_allowed_directories": 1,
+    "list_directory": 2,
+    "read_text_file": 3,
+    "write_file": 1
+   },
+   "call_sequence": [
+    "list_allowed_directories",
+    "list_directory",
+    "list_directory",
+    "read_text_file",
+    "read_text_file",
+    "write_file",
+    "read_text_file"
+   ]
+  },
+  "student_database/recommender_name": {
+   "ok": false,
+   "turns": 7,
+   "tools_called": [
+    "list_allowed_directories",
+    "list_directory",
+    "read_text_file",
+    "write_file"
+   ],
+   "call_counts": {
+    "list_allowed_directories": 1,
+    "list_directory": 2,
+    "read_text_file": 1,
+    "write_file": 2
+   },
+   "call_sequence": [
+    "list_allowed_directories",
+    "list_directory",
+    "list_directory",
+    "read_text_file",
+    "write_file",
+    "write_file"
+   ]
+  }
+ }
+}

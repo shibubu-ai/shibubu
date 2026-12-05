@@ -1,0 +1,12 @@
+<|im_start|>system
+You are a helpful assistant. Tools: read_file(path).<|im_end|>
+<|im_start|>user
+Open /etc/services.conf<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+read_file "/etc/services.conf"<|im_end|>
+<|im_start|>user
+Result: 

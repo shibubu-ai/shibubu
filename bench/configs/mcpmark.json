@@ -1,0 +1,26 @@
+{
+ "owner": "runner 64",
+ "records_bench_prefix": "MCPMark",
+ "required_actual": [
+  "ctx",
+  "threads",
+  "gen_timeout",
+  "max_tokens"
+ ],
+ "compatible_hashes": [],
+ "settings": {
+  "llama_cpp_commit": "808d1fe",
+  "model_file": "Qwen3.5-4B-Q4_K_M.gguf",
+  "model_sha256": null,
+  "ctx": 32768,
+  "threads": null,
+  "gen_timeout": 600,
+  "max_tokens": 1024,
+  "server_flags": null,
+  "max_turns": 30,
+  "scorer": "MCPMark 公式 verify",
+  "scorer_commit": null,
+  "arm_version": null
+ },
+ "note": "threads は bench/mcpmark_run.py の BENCH_THREADS (既定 2)・MCPM_INFER_CORES と runner の箱で違う。持ち主が 1 つに決める (null)。"
+}

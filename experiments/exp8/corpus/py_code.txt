@@ -1,0 +1,263 @@
+<|im_start|>user
+このPythonコードをレビューして。<|im_end|>
+<|im_start|>assistant
+"""murasaki ランタイム v0
+
+llama.cpp (llama-server) を中核に、計測 1〜4 で効いた技術を最初から有効にした常駐プロセス。
+
+  - KV をエージェントごとに持ち続ける (会話を捨てて読み直さない)
+  - エージェントの KV を切り替え時と終了時にディスクへ保存し、再起動後も読み直さずに復元する
+  - 道具説明 (system 部分) の KV を起動時に 1 回だけ作り、新しいエージェントはそれを復元して始める
+  - 1 つの KV 枠を複数エージェントで使い回す (切り替え = 保存と復元。OS のプロセス切り替えに相当)
+  - 道具呼び出しは「道具名 引数...」の短い形式を文法 (GBNF) で強制する (JSON を生成しない)
+  - 道具はこのプロセスの中の Python 関数として直接呼ぶ (MCP 形式の定義から自動で文法を作る)
+  - n-gram 推測は使わない (計測 4 で道具呼び出しでは遅くなった)
+
+使い方:
+  MURASAKI_LLAMA_SERVER=/path/llama-server MURASAKI_MODEL=/path/model.gguf python3 runtime/murasakid.py --port 8700
+  curl -s localhost:8700/agents/a1/run -d '{"goal": "Read the file /etc/hostname"}'
+"""
+import argparse, signal, glob as globmod, hashlib, json, os, re, shlex, subprocess, threading, time, urllib.request
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+
+# ---------------------------------------------------------------- 道具
+
+class Tool:
+    def __init__(self, name, description, schema, fn, returns_data=True):
+        self.name, self.description, self.schema, self.fn = name, description, schema, fn
+        self.returns_data = returns_data  # False: 成功すると "ok" しか返さない道具 (書き込みなど)
+        self.required = schema.get("required", [])
+        self.types = {k: v.get("type", "string") for k, v in schema.get("properties", {}).items()}
+
+class Tools:
+    """MCP 形式 (name, description, inputSchema) の道具を登録し、短い呼び出し形式の文法を作る。"""
+    def __init__(self):
+        self.t = {}
+
+    def add(self, name, description, schema, fn, returns_data=True):
+        self.t[name] = Tool(name, description, schema, fn, returns_data)
+
+    def tool(self, name, description, returns_data=True, **props):
+        """デコレータ: @tools.tool("read_file", "...", path="string")"""
+        def deco(fn):
+            schema = {"type": "object", "properties": {k: {"type": v} for k, v in props.items()}, "required": list(props)}
+            self.add(name, description, schema, fn, returns_data)
+            return fn
+        return deco
+
+    def system_prompt(self, allow_done=True):
+        block = "\n".join(json.dumps({"type": "function", "function": {"name": t.name, "description": t.description,
+                                                                       "parameters": t.schema}}) for t in self.t.values())
+        sigs = "\n".join("%s(%s)" % (t.name, ", ".join(t.required)) for t in self.t.values())
+        done = ('\nNever guess file contents or facts: call a tool first and use its Result. '
+                'Only after you have the tool results, write: done "short answer for the user"' if allow_done else "")
+        return ("You are a helpful assistant.\n\n# Tools\n\n<tools>\n" + block + "\n</tools>\n\n"
+                "Call exactly one tool by writing its name, then its required arguments in order, separated by spaces. "
+                "Strings are in double quotes.\n" + sigs + "\nExample: search_files \"/tmp\" \"*.txt\"" + done)
+
+    def grammar(self, allow_done=True):
+        g = {"string": "str", "integer": "int", "number": "int", "array": "arr", "boolean": "bool"}
+        alts = ['"%s"' % t.name + "".join(' " " ' + g.get(t.types.get(k, "string"), "str") for k in t.required)
+                for t in self.t.values()]
+        if allow_done:
+            alts.append('"done" " " str')
+        return ("root ::= " + " | ".join("(" + a + ")" for a in alts) + "\n" +
+                r'str ::= "\"" [^"\n]* "\""' + "\n" + "int ::= \"-\"? [0-9]+\n" + 'bool ::= "true" | "false"\n' +
+                r'arr ::= "[" str ("," " "? str)* "]"' + "\n")
+
+    def parse(self, text):
+        m = re.match(r"\s*(\w+)\s*(.*)", text, re.S)
+        if not m:
+            return None, []
+        name, rest = m.group(1), m.group(2)
+        if name != "done" and name not in self.t:
+            return None, []
+        try:
+            args = shlex.split(rest.replace("[", " ").replace("]", " ").replace(",", " ")) if "[" in rest else shlex.split(rest)
+        except ValueError:
+            args = [rest]
+        return name, args
+
+    def call(self, name, args):
+        t = self.t[name]
+        kw = {}
+        for k, v in zip(t.required, args):
+            kw[k] = int(v) if t.types.get(k) in ("integer", "number") and re.fullmatch(r"-?\d+", v) else v
+        try:
+            return str(t.fn(**kw))
+        except Exception as e:  # 道具の失敗はモデルに返す
+            return "error: %s" % (e.strerror if isinstance(e, OSError) and e.strerror else e)
+
+# ---------------------------------------------------------------- llama-server
+
+class Engine:
+    def __init__(self, server, model, port, threads, ctx, slot_dir):
+        self.url = "http://127.0.0.1:%d" % port
+        self.slot_dir = slot_dir
+        os.makedirs(slot_dir, exist_ok=True)
+        self.proc = subprocess.Popen([server, "-m", model, "-t", str(threads), "-c", str(ctx), "--port", str(port),
+                                      "--parallel", "1", "--slot-save-path", slot_dir] + shlex.split(os.environ.get("MURASAKI_ENGINE_ARGS", "")),
+                                     stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+                                     start_new_session=True)  # Ctrl-C で先に落ちず、終了時の KV 保存に間に合わせる
+        for _ in range(600):
+            try:
+                if json.loads(urllib.request.urlopen(self.url + "/health", timeout=1).read()).get("status") == "ok":
+                    return
+            except Exception:
+                pass
+            time.sleep(0.2)
+        raise RuntimeError("llama-server did not start")
+
+    def post(self, path, body):
+        r = urllib.request.Request(self.url + path, data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
+        return json.loads(urllib.request.urlopen(r, timeout=900).read())
+
+    def complete(self, prompt, grammar=None, n_predict=96):
+        body = {"prompt": prompt, "n_predict": n_predict, "cache_prompt": True, "id_slot": 0, "temperature": 0,
+                "stop": ["<|im_end|>"]}
+        if grammar:
+            body["grammar"] = grammar
+        return self.post("/completion", body)
+
+    def save(self, name):
+        return self.post("/slots/0?action=save", {"filename": name + ".bin"})
+
+    def restore(self, name):
+        return self.post("/slots/0?action=restore", {"filename": name + ".bin"})
+
+    def has(self, name):
+        return os.path.exists(os.path.join(self.slot_dir, name + ".bin"))
+
+    def stop(self):
+        self.proc.terminate()
+
+
+# ---------------------------------------------------------------- 引数の書き写し (計測 6 の J3)
+
+def _lit(x):
+    return '"' + x.replace("\\", "\\\\").replace('"', '\\"') + '"'
+
+def spans(*texts):
+    """依頼文や道具の結果の、連続した単語の並び。文字列の引数の候補になる。"""
+    out = set()
+    for t in texts:
+        if not t:
+            continue
+        w = t.split()[:80]
+        for i in range(len(w)):
+            for j in range(i + 1, min(len(w), i + 12) + 1):
+                x = re.sub(r"[,:;?!.]+$", "", " ".join(w[i:j]))
+                if x and '"' not in x and "\n" not in x:
+                    out.add(x)
+    return sorted(out)
+
+class Copier:
+    """道具名は一覧から、文字列の引数は依頼文と結果の単語の並びから選ばせる。
+    候補が 1 つに絞れた部分は、まるごとのトークンだけ書き足し、モデルには生成させない。
+    候補にない引数 (詩の本文など) は、最初の 1 トークンで分かれた時点で普通の生成に戻す。"""
+    FREE_REST = r'[^"\n]* "\""'
+
+    def __init__(self, engine):
+        self.e = engine
+        self._tok, self._detok = {}, {}
+
+    def toks(self, text):
+        if text not in self._tok:
+            self._tok[text] = self.e.post("/tokenize", {"content": text})["tokens"]
+        return self._tok[text]
+
+    def detok(self, ts):
+        k = tuple(ts)
+        if k not in self._detok:
+            self._detok[k] = self.e.post("/detokenize", {"tokens": list(ts)})["content"]
+        return self._detok[k]
+
+    def _one(self, prompt, grammar, st, n=1):
+        r = self.e.post("/completion", {"prompt": prompt, "n_predict": n, "cache_prompt": True, "id_slot": 0,
+                                        "temperature": 0, "grammar": grammar})
+        t = r["timings"]
+        st["prompt_ms"] += t["prompt_ms"]; st["prompt_n"] += t["prompt_n"]
+        st["predicted_ms"] += t["predicted_ms"]; st["predicted_n"] += t["predicted_n"]; st["calls"] += 1
+        return r["content"]
+
+    def _force(self, cur, rem):
+        """残りの候補すべてで同じになる、まるごとのトークンの部分。"""
+        if len(rem) == 1:
+            ts = self.toks(rem[0][len(cur):])
+            return self.detok(ts) if ts else ""
+        if any(c == cur for c in rem):
+            return ""
+        ts = [self.toks(c[len(cur):]) for c in rem]
+        common = []
+        for col in zip(*ts):
+            if all(x == col[0] for x in col):
+                common.append(col[0])
+            else:
+                break
+        text = self.detok(common) if common else ""
+        return text if all(c.startswith(cur + text) for c in rem) else ""
+
+    def choose(self, prompt, done, cands, st, free=False):
+        """cands から 1 つを選ばせる。free なら、モデルに聞くたびに「候補を外れて自由に書く」道も残す。
+        候補が全部同じになる所 (まるごとのトークン) だけはモデルに聞かずに書き足す。"""
+        cur = ""
+        while True:
+            rem = [c for c in cands if c.startswith(cur)]
+            if free and not rem:
+                if len(cur) > 2 and cur.endswith('"') and cur.count('"') >= 2:
+                    return done + cur  # 自由な文字列が閉じた
+                rest = self.FREE_REST if len(cur) >= 2 else _lit(' "'[len(cur):]) + " " + self.FREE_REST
+                cur += self._one(prompt + done + cur, "root ::= " + rest, st, n=128)
+                return done + cur
+            if not rem:
+                raise RuntimeError("no candidate for %r" % cur)
+            if len(rem) == 1 and rem[0] == cur and not free:
+                return done + cur
+            f = self._force(cur, rem) if len(cur) >= 2 or not free else ""
+            if f and not (free and len(rem) == 1 and rem[0] == cur + f):
+                st["forced"] += len(f); cur += f
+                continue
+            if f:  # 候補が 1 つに決まった。最後まで書き足して終わる (閉じる前に自由へ外れる道はモデルが 1 回選ぶ)
+                st["forced"] += len(f); cur += f
+                return done + cur
+            alts = [(_lit(c[len(cur):]) if c != cur else '""') for c in rem]
+            if free:
+                alts.append(self.FREE_REST if len(cur) >= 2 else _lit(' "'[len(cur):]) + " " + self.FREE_REST)
+            t = self._one(prompt + done + cur, "root ::= " + " | ".join("(" + a + ")" for a in alts), st)
+            if not t:
+                if cur in rem:
+                    return done + cur
+                raise RuntimeError("empty token")
+            cur += t
+            if cur in cands:
+                return done + cur
+
+    def call(self, prompt, tools, allow_done, sources):
+        st = {"prompt_ms": 0.0, "prompt_n": 0, "predicted_ms": 0.0, "predicted_n": 0, "calls": 0, "forced": 0}
+        names = list(tools.t) + (["done"] if allow_done else [])
+        out = self.choose(prompt, "", names, st)
+        if out == "done":
+            out = self.choose(prompt, out, [], st, free=True)
+            return out, st
+        cand = [' "%s"' % x for x in spans(*sources)]
+        t = tools.t[out]
+        g = {"integer": ' " " "-"? [0-9]+', "number": ' " " "-"? [0-9]+', "boolean": ' " " ("true" | "false")',
+             "array": r' " " "[" "\"" [^"\n]* "\"" ("," " "? "\"" [^"\n]* "\"")* "]"'}
+        for k in t.required:
+            ty = t.types.get(k, "string")
+            if ty == "string":
+                out = self.choose(prompt, out, cand, st, free=True)
+            else:
+                out += self._one(prompt + out, "root ::= " + g.get(ty, g["array"]).strip(), st, n=48)
+        return out, st
+
+# ---------------------------------------------------------------- エージェント
+
+ASSIST = "<|im_start|>assistant\n<think>\n\n</think>\n\n"
+
+class Runtime:
+    def __init__(self, engine, tools, state_dir, allow_done=True, result_chars=400, copy=True):
+        self.e, self.tools, self.state_dir = engine, tools, state_dir
+        self.copier = Copier(engine) if copy else None  # 計測 6: 引数を依頼文と結果から写す
+        self.allow_done, self.result_chars = allow_done, result_chars
+        self.system = tools.system_prompt(allo<|im_end|>

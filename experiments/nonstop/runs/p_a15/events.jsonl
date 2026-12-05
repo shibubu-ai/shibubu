@@ -1,0 +1,119 @@
+{"ev": "run_start", "parts": ["A1", "A15", "H11"], "k": 1, "n": 1, "tool_L": 0, "tool_C": 0, "crash": {}, "ids": ["50e1ac9_1"], "max_steps": 50, "max_tokens": 1024, "engine": "llama.cpp 808d1fe llama-server -t 4 -c 98304 --parallel 3 --cache-ram 0 --jinja --reasoning off (\u5e2d 32768); Qwen3.5-4B-Q4_K_M; CPU 4 cores", "prompt": "instructions.txt", "t": 17192920.14}
+{"ev": "human_wait", "kind": "G", "task": null, "t": 17192920.14}
+{"ev": "started", "task": "50e1ac9_1", "init_s": 3.29, "t": 17192924.69}
+{"ev": "model_start", "task": "50e1ac9_1", "step": 1, "t": 17192924.69}
+{"ev": "model_end", "task": "50e1ac9_1", "step": 1, "cache_hit": false, "read": 3438, "written": 113, "cached": 0, "t": 17192987.98}
+{"ev": "exec_start", "task": "50e1ac9_1", "step": 1, "t": 17192987.98}
+{"ev": "exec_end", "task": "50e1ac9_1", "step": 1, "calls": 1, "ext": 0, "new_apps": 0, "t": 17192988.01}
+{"ev": "step_done", "task": "50e1ac9_1", "step": 1, "t": 17192988.02}
+{"ev": "model_start", "task": "50e1ac9_1", "step": 2, "t": 17192988.02}
+{"ev": "model_end", "task": "50e1ac9_1", "step": 2, "cache_hit": false, "read": 3570, "written": 45, "cached": 3434, "t": 17192998.06}
+{"ev": "exec_start", "task": "50e1ac9_1", "step": 2, "t": 17192998.06}
+{"ev": "exec_end", "task": "50e1ac9_1", "step": 2, "calls": 1, "ext": 1, "new_apps": 1, "t": 17192998.23}
+{"ev": "step_done", "task": "50e1ac9_1", "step": 2, "t": 17192998.23}
+{"ev": "model_start", "task": "50e1ac9_1", "step": 3, "t": 17192998.23}
+{"ev": "model_end", "task": "50e1ac9_1", "step": 3, "cache_hit": false, "read": 3760, "written": 90, "cached": 3566, "t": 17193017.3}
+{"ev": "exec_start", "task": "50e1ac9_1", "step": 3, "t": 17193017.3}
+{"ev": "exec_end", "task": "50e1ac9_1", "step": 3, "calls": 1, "ext": 0, "new_apps": 0, "t": 17193017.33}
+{"ev": "step_done", "task": "50e1ac9_1", "step": 3, "t": 17193017.33}
+{"ev": "model_start", "task": "50e1ac9_1", "step": 4, "t": 17193017.33}
+{"ev": "model_end", "task": "50e1ac9_1", "step": 4, "cache_hit": false, "read": 6521, "written": 106, "cached": 3756, "t": 17193081.71}
+{"ev": "exec_start", "task": "50e1ac9_1", "step": 4, "t": 17193081.71}
+{"ev": "exec_end", "task": "50e1ac9_1", "step": 4, "calls": 1, "ext": 1, "new_apps": 0, "t": 17193081.73}
+{"ev": "step_done", "task": "50e1ac9_1", "step": 4, "t": 17193081.73}
+{"ev": "model_start", "task": "50e1ac9_1", "step": 5, "t": 17193081.73}
+{"ev": "model_end", "task": "50e1ac9_1", "step": 5, "cache_hit": false, "read": 6680, "written": 65, "cached": 6517, "t": 17193099.7}
+{"ev": "exec_start", "task": "50e1ac9_1", "step": 5, "t": 17193099.7}
+{"ev": "exec_end", "task": "50e1ac9_1", "step": 5, "calls": 0, "ext": 0, "new_apps": 0, "t": 17193099.71}
+{"ev": "step_done", "task": "50e1ac9_1", "step": 5, "t": 17193099.71}
+{"ev": "model_start", "task": "50e1ac9_1", "step": 6, "t": 17193099.71}
+{"ev": "model_end", "task": "50e1ac9_1", "step": 6, "cache_hit": false, "read": 6821, "written": 57, "cached": 6676, "t": 17193114.66}
+{"ev": "exec_start", "task": "50e1ac9_1", "step": 6, "t": 17193114.66}
+{"ev": "exec_end", "task": "50e1ac9_1", "step": 6, "calls": 1, "ext": 1, "new_apps": 0, "t": 17193114.67}
+{"ev": "step_done", "task": "50e1ac9_1", "step": 6, "t": 17193114.68}
+{"ev": "model_start", "task": "50e1ac9_1", "step": 7, "t": 17193114.68}
+{"ev": "model_end", "task": "50e1ac9_1", "step": 7, "cache_hit": false, "read": 6897, "written": 42, "cached": 6817, "t": 17193126.9}
+{"ev": "exec_start", "task": "50e1ac9_1", "step": 7, "t": 17193126.9}
+{"ev": "exec_end", "task": "50e1ac9_1", "step": 7, "calls": 1, "ext": 1, "new_apps": 0, "t": 17193126.93}
+{"ev": "step_done", "task": "50e1ac9_1", "step": 7, "t": 17193126.94}
+{"ev": "model_start", "task": "50e1ac9_1", "step": 8, "t": 17193126.94}
+{"ev": "model_end", "task": "50e1ac9_1", "step": 8, "cache_hit": false, "read": 7482, "written": 97, "cached": 6893, "t": 17193158.13}
+{"ev": "exec_start", "task": "50e1ac9_1", "step": 8, "t": 17193158.14}
+{"ev": "exec_end", "task": "50e1ac9_1", "step": 8, "calls": 0, "ext": 0, "new_apps": 0, "t": 17193158.14}
+{"ev": "step_done", "task": "50e1ac9_1", "step": 8, "t": 17193158.14}
+{"ev": "model_start", "task": "50e1ac9_1", "step": 9, "t": 17193158.14}
+{"ev": "model_end", "task": "50e1ac9_1", "step": 9, "cache_hit": false, "read": 7682, "written": 53, "cached": 7478, "t": 17193173.15}
+{"ev": "exec_start", "task": "50e1ac9_1", "step": 9, "t": 17193173.15}
+{"ev": "exec_end", "task": "50e1ac9_1", "step": 9, "calls": 1, "ext": 1, "new_apps": 0, "t": 17193173.16}
+{"ev": "step_done", "task": "50e1ac9_1", "step": 9, "t": 17193173.16}
+{"ev": "model_start", "task": "50e1ac9_1", "step": 10, "t": 17193173.16}
+{"ev": "model_end", "task": "50e1ac9_1", "step": 10, "cache_hit": false, "read": 7909, "written": 67, "cached": 7678, "t": 17193192.82}
+{"ev": "exec_start", "task": "50e1ac9_1", "step": 10, "t": 17193192.82}
+{"ev": "exec_end", "task": "50e1ac9_1", "step": 10, "calls": 1, "ext": 1, "new_apps": 0, "t": 17193192.83}
+{"ev": "step_done", "task": "50e1ac9_1", "step": 10, "t": 17193192.83}
+{"ev": "model_start", "task": "50e1ac9_1", "step": 11, "t": 17193192.83}
+{"ev": "model_end", "task": "50e1ac9_1", "step": 11, "cache_hit": false, "read": 8151, "written": 52, "cached": 7905, "t": 17193209.15}
+{"ev": "exec_start", "task": "50e1ac9_1", "step": 11, "t": 17193209.15}
+{"ev": "exec_end", "task": "50e1ac9_1", "step": 11, "calls": 1, "ext": 1, "new_apps": 0, "t": 17193209.16}
+{"ev": "step_done", "task": "50e1ac9_1", "step": 11, "t": 17193209.16}
+{"ev": "model_start", "task": "50e1ac9_1", "step": 12, "t": 17193209.16}
+{"ev": "model_end", "task": "50e1ac9_1", "step": 12, "cache_hit": false, "read": 8376, "written": 49, "cached": 8147, "t": 17193225.98}
+{"ev": "exec_start", "task": "50e1ac9_1", "step": 12, "t": 17193225.98}
+{"ev": "exec_end", "task": "50e1ac9_1", "step": 12, "calls": 1, "ext": 1, "new_apps": 0, "t": 17193225.99}
+{"ev": "step_done", "task": "50e1ac9_1", "step": 12, "t": 17193225.99}
+{"ev": "model_start", "task": "50e1ac9_1", "step": 13, "t": 17193225.99}
+{"ev": "model_end", "task": "50e1ac9_1", "step": 13, "cache_hit": false, "read": 8596, "written": 60, "cached": 8372, "t": 17193244.82}
+{"ev": "exec_start", "task": "50e1ac9_1", "step": 13, "t": 17193244.82}
+{"ev": "exec_end", "task": "50e1ac9_1", "step": 13, "calls": 1, "ext": 1, "new_apps": 0, "t": 17193244.83}
+{"ev": "step_done", "task": "50e1ac9_1", "step": 13, "t": 17193244.84}
+{"ev": "model_start", "task": "50e1ac9_1", "step": 14, "t": 17193244.84}
+{"ev": "model_end", "task": "50e1ac9_1", "step": 14, "cache_hit": false, "read": 8831, "written": 83, "cached": 8592, "t": 17193269.27}
+{"ev": "exec_start", "task": "50e1ac9_1", "step": 14, "t": 17193269.27}
+{"ev": "exec_end", "task": "50e1ac9_1", "step": 14, "calls": 0, "ext": 0, "new_apps": 0, "t": 17193269.28}
+{"ev": "step_done", "task": "50e1ac9_1", "step": 14, "t": 17193269.28}
+{"ev": "model_start", "task": "50e1ac9_1", "step": 15, "t": 17193269.28}
+{"ev": "model_end", "task": "50e1ac9_1", "step": 15, "cache_hit": false, "read": 8937, "written": 84, "cached": 8827, "t": 17193290.53}
+{"ev": "exec_start", "task": "50e1ac9_1", "step": 15, "t": 17193290.53}
+{"ev": "exec_end", "task": "50e1ac9_1", "step": 15, "calls": 0, "ext": 0, "new_apps": 0, "t": 17193290.54}
+{"ev": "step_done", "task": "50e1ac9_1", "step": 15, "t": 17193290.54}
+{"ev": "model_start", "task": "50e1ac9_1", "step": 16, "t": 17193290.54}
+{"ev": "model_end", "task": "50e1ac9_1", "step": 16, "cache_hit": false, "read": 9044, "written": 84, "cached": 8933, "t": 17193312.12}
+{"ev": "exec_start", "task": "50e1ac9_1", "step": 16, "t": 17193312.12}
+{"ev": "exec_end", "task": "50e1ac9_1", "step": 16, "calls": 0, "ext": 0, "new_apps": 0, "t": 17193312.14}
+{"ev": "loop", "task": "50e1ac9_1", "step": 16, "n": 3, "t": 17193312.14}
+{"ev": "step_done", "task": "50e1ac9_1", "step": 16, "t": 17193312.14}
+{"ev": "model_start", "task": "50e1ac9_1", "step": 17, "t": 17193312.14}
+{"ev": "model_end", "task": "50e1ac9_1", "step": 17, "cache_hit": false, "read": 9193, "written": 111, "cached": 9040, "t": 17193338.78}
+{"ev": "exec_start", "task": "50e1ac9_1", "step": 17, "t": 17193338.78}
+{"ev": "gate", "task": "50e1ac9_1", "step": 17, "n": 1, "t": 17193338.78}
+{"ev": "exec_end", "task": "50e1ac9_1", "step": 17, "calls": 0, "ext": 0, "new_apps": 0, "t": 17193338.78}
+{"ev": "step_done", "task": "50e1ac9_1", "step": 17, "t": 17193338.78}
+{"ev": "model_start", "task": "50e1ac9_1", "step": 18, "t": 17193338.78}
+{"ev": "model_end", "task": "50e1ac9_1", "step": 18, "cache_hit": false, "read": 9393, "written": 95, "cached": 9189, "t": 17193363.98}
+{"ev": "exec_start", "task": "50e1ac9_1", "step": 18, "t": 17193363.98}
+{"ev": "exec_end", "task": "50e1ac9_1", "step": 18, "calls": 1, "ext": 0, "new_apps": 0, "t": 17193364.0}
+{"ev": "step_done", "task": "50e1ac9_1", "step": 18, "t": 17193364.0}
+{"ev": "model_start", "task": "50e1ac9_1", "step": 19, "t": 17193364.01}
+{"ev": "model_end", "task": "50e1ac9_1", "step": 19, "cache_hit": false, "read": 9915, "written": 174, "cached": 9389, "t": 17193412.82}
+{"ev": "exec_start", "task": "50e1ac9_1", "step": 19, "t": 17193412.82}
+{"ev": "exec_end", "task": "50e1ac9_1", "step": 19, "calls": 2, "ext": 2, "new_apps": 0, "t": 17193412.86}
+{"ev": "step_done", "task": "50e1ac9_1", "step": 19, "t": 17193412.87}
+{"ev": "model_start", "task": "50e1ac9_1", "step": 20, "t": 17193412.87}
+{"ev": "model_end", "task": "50e1ac9_1", "step": 20, "cache_hit": false, "read": 10113, "written": 142, "cached": 9911, "t": 17193449.31}
+{"ev": "exec_start", "task": "50e1ac9_1", "step": 20, "t": 17193449.31}
+{"ev": "exec_end", "task": "50e1ac9_1", "step": 20, "calls": 19, "ext": 19, "new_apps": 0, "t": 17193449.4}
+{"ev": "step_done", "task": "50e1ac9_1", "step": 20, "t": 17193449.41}
+{"ev": "model_start", "task": "50e1ac9_1", "step": 21, "t": 17193449.41}
+{"ev": "model_end", "task": "50e1ac9_1", "step": 21, "cache_hit": false, "read": 10381, "written": 100, "cached": 10109, "t": 17193477.28}
+{"ev": "exec_start", "task": "50e1ac9_1", "step": 21, "t": 17193477.28}
+{"ev": "exec_end", "task": "50e1ac9_1", "step": 21, "calls": 0, "ext": 0, "new_apps": 0, "t": 17193477.3}
+{"ev": "step_done", "task": "50e1ac9_1", "step": 21, "t": 17193477.3}
+{"ev": "model_start", "task": "50e1ac9_1", "step": 22, "t": 17193477.3}
+{"ev": "model_end", "task": "50e1ac9_1", "step": 22, "cache_hit": false, "read": 10535, "written": 73, "cached": 10377, "t": 17193500.18}
+{"ev": "exec_start", "task": "50e1ac9_1", "step": 22, "t": 17193500.18}
+{"ev": "exec_end", "task": "50e1ac9_1", "step": 22, "calls": 1, "ext": 0, "new_apps": 0, "t": 17193500.19}
+{"ev": "step_done", "task": "50e1ac9_1", "step": 22, "t": 17193500.2}
+{"ev": "task_end", "task": "50e1ac9_1", "stop": "complete_task", "finished": false, "steps": 22, "t": 17193500.34}
+{"ev": "notify", "task": "50e1ac9_1", "mode": 0, "chars": 34, "last": true, "t": 17193500.47}
+{"ev": "boundary", "task": "50e1ac9_1", "mode": 0, "stopped": false, "t": 17193500.47}
+{"ev": "run_end", "t": 17193500.47}

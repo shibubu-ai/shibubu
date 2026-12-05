@@ -1,0 +1,91 @@
+# services-a.conf
+[billing]
+port = 7957
+owner = Lopez
+version = 7.11.24
+enabled = true
+
+[auth]
+port = 4589
+owner = Kim
+version = 6.0.20
+enabled = true
+
+[search]
+port = 8150
+owner = Chen
+version = 7.3.12
+enabled = true
+
+[mailer]
+port = 7841
+owner = Sato
+version = 5.8.23
+enabled = true
+
+[storage]
+port = 2532
+owner = Muller
+version = 7.18.4
+enabled = true
+
+[gateway]
+port = 4954
+owner = Muller
+version = 5.1.17
+enabled = true
+
+[metrics]
+port = 2833
+owner = Sato
+version = 5.20.9
+enabled = true
+
+[scheduler]
+port = 4042
+owner = Ivanova
+version = 7.16.20
+enabled = true
+
+[payments]
+port = 3555
+owner = Chen
+version = 7.0.40
+enabled = true
+
+[profile]
+port = 5277
+owner = Nakamura
+version = 9.6.5
+enabled = true
+
+[inventory]
+port = 2405
+owner = Novak
+version = 7.14.39
+enabled = true
+
+[shipping]
+port = 8165
+owner = Lopez
+version = 5.15.3
+enabled = true
+
+[reports]
+port = 9470
+owner = Nakamura
+version = 3.5.30
+enabled = true
+
+[chat]
+port = 5398
+owner = Chen
+version = 5.9.16
+enabled = true
+
+[media]
+port = 8054
+owner = Novak
+version = 5.12.15
+enabled = true
+

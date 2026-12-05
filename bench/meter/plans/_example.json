@@ -1,0 +1,14 @@
+{
+  "run": "mcpmark_sonnet45_murasaki_on_example",
+  "paid": true,
+  "cache": {"enabled": true, "ttl_min": 5, "expected_hit_rate": 0.8, "basis": "前の往復の文脈が先頭に残る追記だけの腕。縮めなければ 8 割前後当たる (SPEC 13.6f E2)"},
+  "compaction": {"mode": "append_only", "why": "毎往復の縮めはキャッシュを壊して 1.16〜1.42 倍と損 (E2)"},
+  "limits": {"max_usd": 30, "max_turns_per_task": 30, "max_tasks": 127, "wallclock_min": 600},
+  "local_estimate": {"runs_jsonl": "bench/results/mcpmark/runs.jsonl", "note": "cost-estimate", "price": "sonnet-4.5"},
+  "official": {"scorer": "MCPMark 公式 verify", "scorer_version": "(MCPMark の commit を書く)", "conditions": "公式の指示文・ツール・上限往復数", "source": "MCPMark 順位表 sonnet-4.5 32.1%"},
+  "arm": {"name": "murasaki-on", "definition": "bench/mcpmark_run.py の arm 定義", "frozen_at_commit": "(凍結したコミット)"},
+  "tasks": {"split": "test", "rule": "id の hash で dev 約 25% を除く", "count": 127, "ids_file": null},
+  "expectation": {"expected": "公式 32.1% 付近 (95% の幅つきで比べる)", "stop_if": "累計 $ が見積もりの 1.5 倍、または 10 件連続で往復上限", "drop_if": "公式値の幅より 10 点以上低い"},
+  "secrets": {"env_names": ["ANTHROPIC_API_KEY"], "read_policy": "one_line"},
+  "approval": {"by": "本人", "at": "(日時)", "ref": "(本人の発言の id)"}
+}

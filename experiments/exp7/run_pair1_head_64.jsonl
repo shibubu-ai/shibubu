@@ -1,0 +1,40 @@
+{"mode": "text", "q": "What is the port of the inventory service? Answer with the value only.", "doc_tok": 915, "insert_ms": 1624.6, "suffix_ms": 189.0, "gen_ms": 116.2, "answer": "3744"}
+{"mode": "kv", "q": "What is the port of the inventory service? Answer with the value only.", "doc_tok": 915, "insert_ms": 241.7, "suffix_ms": 211.0, "gen_ms": 146.0, "answer": "2744"}
+{"mode": "text", "q": "What is the owner of the feed service? Answer with the value only.", "doc_tok": 915, "insert_ms": 1627.2, "suffix_ms": 212.7, "gen_ms": 70.8, "answer": "Sato"}
+{"mode": "kv", "q": "What is the owner of the feed service? Answer with the value only.", "doc_tok": 915, "insert_ms": 202.9, "suffix_ms": 207.1, "gen_ms": 64.3, "answer": "Sato"}
+{"mode": "text", "q": "What is the version of the queue service? Answer with the value only.", "doc_tok": 915, "insert_ms": 1581.8, "suffix_ms": 225.2, "gen_ms": 247.8, "answer": "2.19.21"}
+{"mode": "kv", "q": "What is the version of the queue service? Answer with the value only.", "doc_tok": 915, "insert_ms": 225.9, "suffix_ms": 217.0, "gen_ms": 233.9, "answer": "2.19.21"}
+{"mode": "text", "q": "What is the owner of the gateway service? Answer with the value only.", "doc_tok": 915, "insert_ms": 1657.3, "suffix_ms": 240.5, "gen_ms": 105.8, "answer": "Haddad"}
+{"mode": "kv", "q": "What is the owner of the gateway service? Answer with the value only.", "doc_tok": 915, "insert_ms": 242.4, "suffix_ms": 245.9, "gen_ms": 184.5, "answer": "owner = Okafor"}
+{"mode": "text", "q": "What is the version of the notify service? Answer with the value only.", "doc_tok": 915, "insert_ms": 1687.4, "suffix_ms": 274.3, "gen_ms": 192.1, "answer": "7.2.3"}
+{"mode": "kv", "q": "What is the version of the notify service? Answer with the value only.", "doc_tok": 915, "insert_ms": 219.6, "suffix_ms": 241.8, "gen_ms": 173.3, "answer": "7.2.3"}
+{"mode": "text", "q": "What is the port of the backup service? Answer with the value only.", "doc_tok": 915, "insert_ms": 1658.1, "suffix_ms": 222.7, "gen_ms": 139.3, "answer": "4973"}
+{"mode": "kv", "q": "What is the port of the backup service? Answer with the value only.", "doc_tok": 915, "insert_ms": 228.7, "suffix_ms": 208.1, "gen_ms": 133.4, "answer": "4973"}
+{"mode": "text", "q": "What is the port of the catalog service? Answer with the value only.", "doc_tok": 915, "insert_ms": 1702.2, "suffix_ms": 200.7, "gen_ms": 131.2, "answer": "8054"}
+{"mode": "kv", "q": "What is the port of the catalog service? Answer with the value only.", "doc_tok": 915, "insert_ms": 215.6, "suffix_ms": 220.7, "gen_ms": 132.7, "answer": "9532"}
+{"mode": "text", "q": "What is the owner of the shipping service? Answer with the value only.", "doc_tok": 915, "insert_ms": 1632.1, "suffix_ms": 208.5, "gen_ms": 64.7, "answer": "Sato"}
+{"mode": "kv", "q": "What is the owner of the shipping service? Answer with the value only.", "doc_tok": 915, "insert_ms": 231.4, "suffix_ms": 203.4, "gen_ms": 124.5, "answer": "owner = Sato"}
+{"mode": "text", "q": "What is the owner of the auth service? Answer with the value only.", "doc_tok": 915, "insert_ms": 1599.3, "suffix_ms": 204.0, "gen_ms": 92.7, "answer": "Haddad"}
+{"mode": "kv", "q": "What is the owner of the auth service? Answer with the value only.", "doc_tok": 915, "insert_ms": 253.0, "suffix_ms": 204.8, "gen_ms": 93.4, "answer": "Haddad"}
+{"mode": "text", "q": "What is the owner of the geo service? Answer with the value only.", "doc_tok": 915, "insert_ms": 1602.1, "suffix_ms": 191.8, "gen_ms": 58.9, "answer": "Sato"}
+{"mode": "kv", "q": "What is the owner of the geo service? Answer with the value only.", "doc_tok": 915, "insert_ms": 203.5, "suffix_ms": 245.6, "gen_ms": 99.6, "answer": "owner = Rossi"}
+{"mode": "text", "q": "What is the owner of the billing service? Answer with the value only.", "doc_tok": 915, "insert_ms": 1567.4, "suffix_ms": 204.5, "gen_ms": 98.5, "answer": "Haddad"}
+{"mode": "kv", "q": "What is the owner of the billing service? Answer with the value only.", "doc_tok": 915, "insert_ms": 214.4, "suffix_ms": 198.6, "gen_ms": 89.3, "answer": "Haddad"}
+{"mode": "text", "q": "What is the port of the search service? Answer with the value only.", "doc_tok": 915, "insert_ms": 1658.9, "suffix_ms": 207.9, "gen_ms": 139.7, "answer": "6038"}
+{"mode": "kv", "q": "What is the port of the search service? Answer with the value only.", "doc_tok": 915, "insert_ms": 214.2, "suffix_ms": 216.1, "gen_ms": 144.7, "answer": "9638"}
+{"mode": "text", "q": "What is the version of the scheduler service? Answer with the value only.", "doc_tok": 915, "insert_ms": 1629.9, "suffix_ms": 208.0, "gen_ms": 244.1, "answer": "8.19.11"}
+{"mode": "kv", "q": "What is the version of the scheduler service? Answer with the value only.", "doc_tok": 915, "insert_ms": 210.7, "suffix_ms": 203.5, "gen_ms": 187.7, "answer": "5.6.14"}
+{"mode": "text", "q": "What is the port of the metrics service? Answer with the value only.", "doc_tok": 915, "insert_ms": 1584.2, "suffix_ms": 203.7, "gen_ms": 131.1, "answer": "5810"}
+{"mode": "kv", "q": "What is the port of the metrics service? Answer with the value only.", "doc_tok": 915, "insert_ms": 225.0, "suffix_ms": 206.2, "gen_ms": 138.9, "answer": "5810"}
+{"mode": "text", "q": "What is the port of the export service? Answer with the value only.", "doc_tok": 915, "insert_ms": 1640.6, "suffix_ms": 226.0, "gen_ms": 141.5, "answer": "4147"}
+{"mode": "kv", "q": "What is the port of the export service? Answer with the value only.", "doc_tok": 915, "insert_ms": 228.7, "suffix_ms": 238.6, "gen_ms": 134.4, "answer": "4147"}
+{"mode": "text", "q": "What is the port of the gateway service? Answer with the value only.", "doc_tok": 915, "insert_ms": 1630.0, "suffix_ms": 303.5, "gen_ms": 143.7, "answer": "9945"}
+{"mode": "kv", "q": "What is the port of the gateway service? Answer with the value only.", "doc_tok": 915, "insert_ms": 216.9, "suffix_ms": 271.2, "gen_ms": 148.3, "answer": "9945"}
+{"mode": "text", "q": "What is the port of the queue service? Answer with the value only.", "doc_tok": 915, "insert_ms": 1580.5, "suffix_ms": 202.2, "gen_ms": 133.6, "answer": "3596"}
+{"mode": "kv", "q": "What is the port of the queue service? Answer with the value only.", "doc_tok": 915, "insert_ms": 232.3, "suffix_ms": 234.3, "gen_ms": 132.6, "answer": "3596"}
+{"mode": "text", "q": "What is the port of the audit service? Answer with the value only.", "doc_tok": 915, "insert_ms": 1582.9, "suffix_ms": 215.9, "gen_ms": 127.3, "answer": "7777"}
+{"mode": "kv", "q": "What is the port of the audit service? Answer with the value only.", "doc_tok": 915, "insert_ms": 210.3, "suffix_ms": 207.4, "gen_ms": 128.8, "answer": "8777"}
+{"mode": "text", "q": "What is the owner of the pricing service? Answer with the value only.", "doc_tok": 915, "insert_ms": 1633.5, "suffix_ms": 248.7, "gen_ms": 103.7, "answer": "Haddad"}
+{"mode": "kv", "q": "What is the owner of the pricing service? Answer with the value only.", "doc_tok": 915, "insert_ms": 214.1, "suffix_ms": 232.6, "gen_ms": 106.9, "answer": "enabled = true"}
+{"mode": "text", "q": "What is the owner of the chat service? Answer with the value only.", "doc_tok": 915, "insert_ms": 1634.6, "suffix_ms": 253.1, "gen_ms": 69.8, "answer": "Sato"}
+{"mode": "kv", "q": "What is the owner of the chat service? Answer with the value only.", "doc_tok": 915, "insert_ms": 227.7, "suffix_ms": 257.0, "gen_ms": 104.7, "answer": "owner = Lopez"}

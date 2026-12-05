@@ -1,0 +1,17 @@
+diff --git a/src/llama-batch.cpp b/src/llama-batch.cpp
+index 3391cb4..cf53ec3 100644
+--- a/src/llama-batch.cpp
++++ b/src/llama-batch.cpp
+@@ -443,6 +443,12 @@ bool llama_batch_allocr::init(
+ 
+             const llama_pos p0 = mem ? mem->seq_pos_max(s) : -1;
+ 
++            // murasaki: 途中の位置のトークンだけを計算し直す (CacheBlend) ために、位置の飛びを許す
++            static const bool allow_gaps = getenv("LLAMA_ALLOW_POS_GAPS") != nullptr;
++            if (allow_gaps) {
++                continue;
++            }
++
+             if (p0 >= 0) {
+                 bool ok = true;
+ 

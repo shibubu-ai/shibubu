@@ -1,0 +1,180 @@
+# services.conf
+[billing]
+port = 9953
+owner = Ivanova
+version = 4.9.2
+enabled = true
+
+[auth]
+port = 5763
+owner = Lopez
+version = 3.8.28
+enabled = true
+
+[search]
+port = 2029
+owner = Ivanova
+version = 6.10.35
+enabled = true
+
+[mailer]
+port = 4650
+owner = Okafor
+version = 1.9.13
+enabled = true
+
+[storage]
+port = 4921
+owner = Lopez
+version = 1.10.24
+enabled = true
+
+[gateway]
+port = 2687
+owner = Rossi
+version = 5.16.12
+enabled = true
+
+[metrics]
+port = 4033
+owner = Nakamura
+version = 1.2.16
+enabled = true
+
+[scheduler]
+port = 8693
+owner = Kim
+version = 3.12.37
+enabled = true
+
+[payments]
+port = 2341
+owner = Muller
+version = 1.9.19
+enabled = true
+
+[profile]
+port = 7158
+owner = Okafor
+version = 2.18.33
+enabled = true
+
+[inventory]
+port = 8989
+owner = Lopez
+version = 7.10.31
+enabled = true
+
+[shipping]
+port = 3224
+owner = Ivanova
+version = 3.1.32
+enabled = true
+
+[reports]
+port = 7139
+owner = Muller
+version = 9.4.33
+enabled = true
+
+[chat]
+port = 8167
+owner = Nakamura
+version = 1.18.14
+enabled = true
+
+[media]
+port = 2697
+owner = Sato
+version = 1.4.40
+enabled = true
+
+[notify]
+port = 4954
+owner = Kim
+version = 7.14.35
+enabled = true
+
+[audit]
+port = 2415
+owner = Haddad
+version = 1.20.34
+enabled = true
+
+[catalog]
+port = 7576
+owner = Okafor
+version = 8.8.0
+enabled = true
+
+[pricing]
+port = 5743
+owner = Kim
+version = 9.17.5
+enabled = true
+
+[ledger]
+port = 7400
+owner = Nakamura
+version = 2.15.16
+enabled = true
+
+[cache]
+port = 8629
+owner = Kim
+version = 5.7.13
+enabled = true
+
+[queue]
+port = 3890
+owner = Novak
+version = 8.15.24
+enabled = true
+
+[backup]
+port = 2628
+owner = Rossi
+version = 5.1.39
+enabled = true
+
+[export]
+port = 7183
+owner = Haddad
+version = 4.2.38
+enabled = true
+
+[import]
+port = 3207
+owner = Chen
+version = 5.20.19
+enabled = true
+
+[geo]
+port = 7088
+owner = Singh
+version = 3.0.30
+enabled = true
+
+[ads]
+port = 2496
+owner = Rossi
+version = 5.3.13
+enabled = true
+
+[feed]
+port = 7535
+owner = Rossi
+version = 5.16.18
+enabled = true
+
+[rank]
+port = 5806
+owner = Rossi
+version = 8.3.35
+enabled = true
+
+[translate]
+port = 3632
+owner = Ivanova
+version = 2.15.1
+enabled = true

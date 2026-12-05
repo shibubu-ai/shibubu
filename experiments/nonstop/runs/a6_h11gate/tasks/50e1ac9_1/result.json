@@ -1,0 +1,1 @@
+{"id": "50e1ac9_1", "steps": 50, "code_steps": 50, "text_only": 0, "api_calls": 11, "read_tokens": 483856, "written_tokens": 4003, "model_s": 866.68, "exec_s": 0.61, "delay_s": 0.0, "checkpoint_s": 0.0, "signals": 0, "nudges": 0, "max_ctx_used": 12766, "stop": "max_steps", "called_complete": false, "finished": false, "tests_passed": "1/2"}

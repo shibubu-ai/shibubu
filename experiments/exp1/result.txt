@@ -1,0 +1,1 @@
+{"type":"tool_result","content":[{"type":"text","text":"/home/user/project/src/main.rs:42: // TODO: handle error\n/home/user/project/src/lib.rs:7: // TODO: add tests\n/home/user/project/README.md:3: TODO: write docs"}]}

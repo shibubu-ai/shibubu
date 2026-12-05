@@ -1,0 +1,82 @@
+[
+ {
+  "q": "What is the version of the feed service? Answer with the value only.",
+  "a": "6.14.37"
+ },
+ {
+  "q": "What is the version of the media service? Answer with the value only.",
+  "a": "1.15.22"
+ },
+ {
+  "q": "What is the owner of the import service? Answer with the value only.",
+  "a": "Okafor"
+ },
+ {
+  "q": "What is the port of the gateway service? Answer with the value only.",
+  "a": "7266"
+ },
+ {
+  "q": "What is the version of the ledger service? Answer with the value only.",
+  "a": "3.18.29"
+ },
+ {
+  "q": "What is the port of the billing service? Answer with the value only.",
+  "a": "2944"
+ },
+ {
+  "q": "What is the port of the import service? Answer with the value only.",
+  "a": "8767"
+ },
+ {
+  "q": "What is the port of the geo service? Answer with the value only.",
+  "a": "4399"
+ },
+ {
+  "q": "What is the owner of the storage service? Answer with the value only.",
+  "a": "Nakamura"
+ },
+ {
+  "q": "What is the port of the gateway service? Answer with the value only.",
+  "a": "7266"
+ },
+ {
+  "q": "What is the port of the storage service? Answer with the value only.",
+  "a": "7653"
+ },
+ {
+  "q": "What is the version of the notify service? Answer with the value only.",
+  "a": "2.3.24"
+ },
+ {
+  "q": "What is the owner of the ledger service? Answer with the value only.",
+  "a": "Sato"
+ },
+ {
+  "q": "What is the version of the export service? Answer with the value only.",
+  "a": "3.13.12"
+ },
+ {
+  "q": "What is the port of the mailer service? Answer with the value only.",
+  "a": "2189"
+ },
+ {
+  "q": "What is the port of the catalog service? Answer with the value only.",
+  "a": "5554"
+ },
+ {
+  "q": "What is the owner of the auth service? Answer with the value only.",
+  "a": "Kim"
+ },
+ {
+  "q": "What is the owner of the inventory service? Answer with the value only.",
+  "a": "Ivanova"
+ },
+ {
+  "q": "What is the version of the queue service? Answer with the value only.",
+  "a": "6.4.35"
+ },
+ {
+  "q": "What is the version of the audit service? Answer with the value only.",
+  "a": "4.15.11"
+ }
+]

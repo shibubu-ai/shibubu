@@ -1,0 +1,6 @@
+# ベンチごとの設定の持ち主 (SPEC 0.6 規則 24)。設定ファイルを変えてよいのは持ち主だけ。変えたくなったら持ち主に頼む。異議は inbox-spec/<name>.md に。
+bfcl.json: implementer 1b
+appworld.json: implementer 6b
+mcpmark.json: runner 64
+tau2.json: runner 65
+bfcl_llama_official.json: runner 69

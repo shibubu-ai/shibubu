@@ -1,0 +1,4 @@
+{'records': 1000, 'MB': 0.3, 'parse_ms': 23.1}
+{'records': 10000, 'MB': 2.6, 'parse_ms': 87.5}
+{'records': 100000, 'MB': 26.2, 'parse_ms': 601.4}
+{'records': 1000000, 'MB': 262.9, 'parse_ms': 6447.5}

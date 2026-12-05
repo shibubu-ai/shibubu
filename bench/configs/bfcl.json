@@ -1,0 +1,36 @@
+{
+ "owner": "implementer 1b",
+ "records_bench_prefix": "BFCL-V4 公式の手順",
+ "required_actual": [
+  "ctx",
+  "threads",
+  "gen_timeout",
+  "max_tokens"
+ ],
+ "compatible_hashes": [],
+ "settings": {
+  "llama_cpp_commit": "808d1fe",
+  "model_file": "Qwen3.5-4B-Q4_K_M.gguf",
+  "model_sha256": null,
+  "ctx": 16384,
+  "threads": 4,
+  "gen_timeout": 600,
+  "max_tokens": null,
+  "server_flags": "--parallel 1 --jinja --reasoning off --cache-ram 1024",
+  "temperature": "公式の既定 0.001",
+  "scorer": "bfcl-eval 2026.3.23 (bfcl generate / evaluate、公式 ast_checker・multi_turn_checker)",
+  "scorer_commit": null,
+  "arm_version": null,
+  "category_overrides": {
+   "long_context": {
+    "ctx": 65536,
+    "gen_timeout": 3600
+   },
+   "memory": {
+    "ctx": 65536,
+    "gen_timeout": 3600
+   }
+  }
+ },
+ "note": "long_context は 1 回の入力が約 29k トークンで CPU の読み込みに約 13 分。ctx 65536 と gen_timeout 3600 を渡し忘れると 0 点になる (2026-12-02 の事故)。null は持ち主が埋める (埋めるとハッシュが変わり、旧ハッシュの枚が測り直し対象に出る)。"
+}

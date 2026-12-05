@@ -1,0 +1,36 @@
+# services.conf
+[billing]
+port = 4652
+owner = Lopez
+version = 7.20.3
+enabled = true
+
+[auth]
+port = 2593
+owner = Nakamura
+version = 2.11.37
+enabled = true
+
+[search]
+port = 2475
+owner = Nakamura
+version = 4.1.5
+enabled = true
+
+[mailer]
+port = 5552
+owner = Muller
+version = 2.7.5
+enabled = true
+
+[storage]
+port = 6514
+owner = Muller
+version = 1.18.7
+enabled = true
+
+[gateway]
+port = 9761
+owner = Okafor
+version = 1.18.37
+enabled = true

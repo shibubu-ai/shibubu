@@ -1,0 +1,82 @@
+[
+ {
+  "q": "What is the port of the profile service? Answer with the value only.",
+  "a": "7158"
+ },
+ {
+  "q": "What is the version of the media service? Answer with the value only.",
+  "a": "1.4.40"
+ },
+ {
+  "q": "What is the version of the search service? Answer with the value only.",
+  "a": "6.10.35"
+ },
+ {
+  "q": "What is the version of the ads service? Answer with the value only.",
+  "a": "5.3.13"
+ },
+ {
+  "q": "What is the owner of the audit service? Answer with the value only.",
+  "a": "Haddad"
+ },
+ {
+  "q": "What is the port of the media service? Answer with the value only.",
+  "a": "2697"
+ },
+ {
+  "q": "What is the version of the payments service? Answer with the value only.",
+  "a": "1.9.19"
+ },
+ {
+  "q": "What is the owner of the reports service? Answer with the value only.",
+  "a": "Muller"
+ },
+ {
+  "q": "What is the port of the metrics service? Answer with the value only.",
+  "a": "4033"
+ },
+ {
+  "q": "What is the owner of the translate service? Answer with the value only.",
+  "a": "Ivanova"
+ },
+ {
+  "q": "What is the owner of the translate service? Answer with the value only.",
+  "a": "Ivanova"
+ },
+ {
+  "q": "What is the owner of the metrics service? Answer with the value only.",
+  "a": "Nakamura"
+ },
+ {
+  "q": "What is the port of the search service? Answer with the value only.",
+  "a": "2029"
+ },
+ {
+  "q": "What is the port of the pricing service? Answer with the value only.",
+  "a": "5743"
+ },
+ {
+  "q": "What is the port of the search service? Answer with the value only.",
+  "a": "2029"
+ },
+ {
+  "q": "What is the owner of the storage service? Answer with the value only.",
+  "a": "Lopez"
+ },
+ {
+  "q": "What is the version of the export service? Answer with the value only.",
+  "a": "4.2.38"
+ },
+ {
+  "q": "What is the owner of the audit service? Answer with the value only.",
+  "a": "Haddad"
+ },
+ {
+  "q": "What is the owner of the payments service? Answer with the value only.",
+  "a": "Muller"
+ },
+ {
+  "q": "What is the owner of the shipping service? Answer with the value only.",
+  "a": "Ivanova"
+ }
+]

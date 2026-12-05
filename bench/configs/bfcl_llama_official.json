@@ -1,0 +1,32 @@
+{
+ "owner": "runner 69",
+ "records_bench_prefix": "BFCL-V4 公式の手順",
+ "required_actual": [
+  "ctx",
+  "threads",
+  "gen_timeout",
+  "max_tokens"
+ ],
+ "compatible_hashes": [],
+ "settings": {
+  "llama_cpp_commit": "808d1fe",
+  "model_file": "Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+  "model_sha256": null,
+  "ctx": 16384,
+  "threads": 4,
+  "gen_timeout": 600,
+  "max_tokens": null,
+  "server_flags": "/v1/completions (公式 LlamaHandler の書式)",
+  "scorer": "bfcl-eval 2026.3.23",
+  "scorer_commit": null,
+  "handler": "公式 LlamaHandler",
+  "arm_version": null,
+  "category_overrides": {
+   "long_context": {
+    "ctx": 65536,
+    "gen_timeout": 3600
+   }
+  }
+ },
+ "note": "公式の書式で回す版。plain (tools 直渡し) とは別の設定。"
+}

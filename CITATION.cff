@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+title: "shibubu: Inference-Time Agent Execution & Reproducible Benchmarks"
+message: "If you use this benchmark suite or methodology, please cite it as below."
+type: software
+authors:
+  - name: "shibubu-ai"
+repository-code: "https://github.com/shibubu-ai/shibubu"
+license: MIT
+keywords:
+  - agent-execution
+  - agent-harness
+  - inference-time-scaling
+  - appworld
+  - mcpmark
+  - bfcl

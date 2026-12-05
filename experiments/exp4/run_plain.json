@@ -1,0 +1,22 @@
+[
+ {
+  "prefill_ms": 745.2717,
+  "decode_ms": 1631.8084999999999,
+  "gen_tok": 34.05,
+  "wall_ms": 2382.566809654236,
+  "ok": 20,
+  "draft_acc": 0.0,
+  "draft_n": 0.0,
+  "label": "JSON plain"
+ },
+ {
+  "prefill_ms": 674.1112999999998,
+  "decode_ms": 730.7030000000001,
+  "gen_tok": 17.95,
+  "wall_ms": 1409.5196962356567,
+  "ok": 19,
+  "draft_acc": 0.0,
+  "draft_n": 0.0,
+  "label": "compact plain"
+ }
+]

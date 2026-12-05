@@ -1,0 +1,32 @@
+# 開発メモ（public repo には置かない）
+task/
+backlog/
+docs/internal/
+*_PLAN.md
+*_ROADMAP.md
+*_AUDIT.md
+SCORECARD.md
+STATUS.md
+PROJECT.md
+CLAUDE.md
+AGENTS.md
+.claude/
+arc.md
+task.md
+*.log
+
+# 個人情報・ローカル環境・鍵
+.env*
+.dev.vars*
+*.db
+*.sqlite*
+*.pem
+*.key
+
+# 生成物
+node_modules/
+dist/
+target/
+.DS_Store
+__pycache__/
+experiments/inv1/out/feats.npz*

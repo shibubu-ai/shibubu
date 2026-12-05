@@ -1,0 +1,180 @@
+# services.conf
+[billing]
+port = 6965
+owner = Nakamura
+version = 4.8.28
+enabled = true
+
+[auth]
+port = 6162
+owner = Nakamura
+version = 8.16.15
+enabled = true
+
+[search]
+port = 7727
+owner = Nakamura
+version = 5.17.12
+enabled = true
+
+[mailer]
+port = 8881
+owner = Rossi
+version = 3.13.7
+enabled = true
+
+[storage]
+port = 5214
+owner = Rossi
+version = 6.2.15
+enabled = true
+
+[gateway]
+port = 5508
+owner = Kim
+version = 4.9.7
+enabled = true
+
+[metrics]
+port = 9348
+owner = Lopez
+version = 6.4.16
+enabled = true
+
+[scheduler]
+port = 9232
+owner = Lopez
+version = 8.7.6
+enabled = true
+
+[payments]
+port = 5262
+owner = Rossi
+version = 3.7.10
+enabled = true
+
+[profile]
+port = 7786
+owner = Muller
+version = 9.12.21
+enabled = true
+
+[inventory]
+port = 5451
+owner = Okafor
+version = 6.10.5
+enabled = true
+
+[shipping]
+port = 7915
+owner = Chen
+version = 1.10.35
+enabled = true
+
+[reports]
+port = 5757
+owner = Rossi
+version = 1.12.21
+enabled = true
+
+[chat]
+port = 6238
+owner = Singh
+version = 5.16.4
+enabled = true
+
+[media]
+port = 2924
+owner = Okafor
+version = 2.2.16
+enabled = true
+
+[notify]
+port = 4227
+owner = Sato
+version = 3.8.8
+enabled = true
+
+[audit]
+port = 8715
+owner = Muller
+version = 5.12.9
+enabled = true
+
+[catalog]
+port = 6395
+owner = Nakamura
+version = 8.10.5
+enabled = true
+
+[pricing]
+port = 4286
+owner = Sato
+version = 3.13.4
+enabled = true
+
+[ledger]
+port = 4203
+owner = Sato
+version = 2.8.5
+enabled = true
+
+[cache]
+port = 6982
+owner = Okafor
+version = 2.8.7
+enabled = true
+
+[queue]
+port = 5717
+owner = Sato
+version = 6.17.26
+enabled = true
+
+[backup]
+port = 9591
+owner = Ivanova
+version = 3.1.33
+enabled = true
+
+[export]
+port = 7812
+owner = Okafor
+version = 2.5.16
+enabled = true
+
+[import]
+port = 2412
+owner = Lopez
+version = 4.9.40
+enabled = true
+
+[geo]
+port = 4498
+owner = Nakamura
+version = 4.9.28
+enabled = true
+
+[ads]
+port = 6096
+owner = Haddad
+version = 3.8.22
+enabled = true
+
+[feed]
+port = 8583
+owner = Sato
+version = 5.1.0
+enabled = true
+
+[rank]
+port = 2151
+owner = Novak
+version = 9.17.12
+enabled = true
+
+[translate]
+port = 6212
+owner = Rossi
+version = 4.14.6
+enabled = true

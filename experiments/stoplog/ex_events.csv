@@ -1,0 +1,8 @@
+offset_s,actor,thread
+0,person,a
+10,agent,a
+0,agent,b
+700,agent,b
+2000,person,a
+2010,agent,a
+2500,agent,b

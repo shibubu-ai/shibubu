@@ -1,0 +1,15 @@
+{
+    "models": [
+        "9b"
+    ],
+    "mcpmark": [
+        {
+            "model": "9b",
+            "difficulty": "standard",
+            "limit": 5,
+            "max_turns": 30,
+            "arms": "plain+n6",
+            "note": "kaggle-9b-standard-n6"
+        }
+    ]
+}

@@ -1,0 +1,60 @@
+## Qwen3-0.6B-Q8_0 none
+{"turn": 0, "conv": "A", "new_read": 2014, "cached": 0, "restore_ms": 0, "save_ms": 0}
+{"turn": 0, "conv": "B", "new_read": 2008, "cached": 6, "restore_ms": 0, "save_ms": 0}
+{"turn": 1, "conv": "A", "new_read": 2046, "cached": 6, "restore_ms": 0, "save_ms": 0}
+{"turn": 1, "conv": "B", "new_read": 2046, "cached": 6, "restore_ms": 0, "save_ms": 0}
+{"turn": 2, "conv": "A", "new_read": 2085, "cached": 6, "restore_ms": 0, "save_ms": 0}
+{"turn": 2, "conv": "B", "new_read": 2085, "cached": 6, "restore_ms": 0, "save_ms": 0}
+{"turn": 3, "conv": "A", "new_read": 2125, "cached": 6, "restore_ms": 0, "save_ms": 0}
+{"turn": 3, "conv": "B", "new_read": 2125, "cached": 6, "restore_ms": 0, "save_ms": 0}
+{"mode": "none", "first_read": 2014, "resume_new_read_mean": 2085.3333333333335, "restore_ms_mean": 0.0}
+## Qwen3-0.6B-Q8_0 engine
+{"turn": 0, "conv": "A", "new_read": 2014, "cached": 0, "restore_ms": 0, "save_ms": 0}
+{"turn": 0, "conv": "B", "new_read": 2008, "cached": 6, "restore_ms": 0, "save_ms": 0}
+{"turn": 1, "conv": "A", "new_read": 25, "cached": 2027, "restore_ms": 0, "save_ms": 0}
+{"turn": 1, "conv": "B", "new_read": 25, "cached": 2027, "restore_ms": 0, "save_ms": 0}
+{"turn": 2, "conv": "A", "new_read": 25, "cached": 2066, "restore_ms": 0, "save_ms": 0}
+{"turn": 2, "conv": "B", "new_read": 25, "cached": 2066, "restore_ms": 0, "save_ms": 0}
+{"turn": 3, "conv": "A", "new_read": 26, "cached": 2105, "restore_ms": 0, "save_ms": 0}
+{"turn": 3, "conv": "B", "new_read": 26, "cached": 2105, "restore_ms": 0, "save_ms": 0}
+{"mode": "engine", "first_read": 2014, "resume_new_read_mean": 25.333333333333332, "restore_ms_mean": 0.0}
+## Qwen3-0.6B-Q8_0 os
+{"turn": 0, "conv": "A", "new_read": 2014, "cached": 0, "restore_ms": 0, "save_ms": 145.0}
+{"turn": 0, "conv": "B", "new_read": 2008, "cached": 6, "restore_ms": 0, "save_ms": 167.4}
+{"turn": 1, "conv": "A", "new_read": 23, "cached": 2029, "restore_ms": 58.5, "save_ms": 161.9}
+{"turn": 1, "conv": "B", "new_read": 23, "cached": 2029, "restore_ms": 57.3, "save_ms": 156.2}
+{"turn": 2, "conv": "A", "new_read": 23, "cached": 2068, "restore_ms": 59.1, "save_ms": 226.3}
+{"turn": 2, "conv": "B", "new_read": 23, "cached": 2068, "restore_ms": 57.7, "save_ms": 181.8}
+{"turn": 3, "conv": "A", "new_read": 24, "cached": 2107, "restore_ms": 61.4, "save_ms": 187.5}
+{"turn": 3, "conv": "B", "new_read": 24, "cached": 2107, "restore_ms": 59.5, "save_ms": 204.1}
+{"mode": "os", "first_read": 2014, "resume_new_read_mean": 23.333333333333332, "restore_ms_mean": 58.916666666666664}
+## Qwen3.5-0.8B-Q8_0 none
+{"turn": 0, "conv": "A", "new_read": 2134, "cached": 0, "restore_ms": 0, "save_ms": 0}
+{"turn": 0, "conv": "B", "new_read": 2134, "cached": 0, "restore_ms": 0, "save_ms": 0}
+{"turn": 1, "conv": "A", "new_read": 2183, "cached": 0, "restore_ms": 0, "save_ms": 0}
+{"turn": 1, "conv": "B", "new_read": 2183, "cached": 0, "restore_ms": 0, "save_ms": 0}
+{"turn": 2, "conv": "A", "new_read": 2231, "cached": 0, "restore_ms": 0, "save_ms": 0}
+{"turn": 2, "conv": "B", "new_read": 2232, "cached": 0, "restore_ms": 0, "save_ms": 0}
+{"turn": 3, "conv": "A", "new_read": 2280, "cached": 0, "restore_ms": 0, "save_ms": 0}
+{"turn": 3, "conv": "B", "new_read": 2282, "cached": 0, "restore_ms": 0, "save_ms": 0}
+{"mode": "none", "first_read": 2134, "resume_new_read_mean": 2231.8333333333335, "restore_ms_mean": 0.0}
+## Qwen3.5-0.8B-Q8_0 engine
+{"turn": 0, "conv": "A", "new_read": 2134, "cached": 0, "restore_ms": 0, "save_ms": 0}
+{"turn": 0, "conv": "B", "new_read": 2134, "cached": 0, "restore_ms": 0, "save_ms": 0}
+{"turn": 1, "conv": "A", "new_read": 26, "cached": 2157, "restore_ms": 0, "save_ms": 0}
+{"turn": 1, "conv": "B", "new_read": 26, "cached": 2157, "restore_ms": 0, "save_ms": 0}
+{"turn": 2, "conv": "A", "new_read": 25, "cached": 2206, "restore_ms": 0, "save_ms": 0}
+{"turn": 2, "conv": "B", "new_read": 26, "cached": 2206, "restore_ms": 0, "save_ms": 0}
+{"turn": 3, "conv": "A", "new_read": 26, "cached": 2254, "restore_ms": 0, "save_ms": 0}
+{"turn": 3, "conv": "B", "new_read": 27, "cached": 2255, "restore_ms": 0, "save_ms": 0}
+{"mode": "engine", "first_read": 2134, "resume_new_read_mean": 26.0, "restore_ms_mean": 0.0}
+## Qwen3.5-0.8B-Q8_0 os
+{"turn": 0, "conv": "A", "new_read": 2134, "cached": 0, "restore_ms": 0, "save_ms": 153.9}
+{"turn": 0, "conv": "B", "new_read": 2134, "cached": 0, "restore_ms": 0, "save_ms": 160.9}
+{"turn": 1, "conv": "A", "new_read": 23, "cached": 2160, "restore_ms": 27.1, "save_ms": 85.5}
+{"turn": 1, "conv": "B", "new_read": 23, "cached": 2160, "restore_ms": 27.1, "save_ms": 103.1}
+{"turn": 2, "conv": "A", "new_read": 23, "cached": 2208, "restore_ms": 48.7, "save_ms": 140.9}
+{"turn": 2, "conv": "B", "new_read": 23, "cached": 2209, "restore_ms": 41.0, "save_ms": 93.0}
+{"turn": 3, "conv": "A", "new_read": 24, "cached": 2256, "restore_ms": 46.4, "save_ms": 133.8}
+{"turn": 3, "conv": "B", "new_read": 24, "cached": 2258, "restore_ms": 47.2, "save_ms": 218.4}
+{"mode": "os", "first_read": 2134, "resume_new_read_mean": 23.333333333333332, "restore_ms_mean": 39.583333333333336}

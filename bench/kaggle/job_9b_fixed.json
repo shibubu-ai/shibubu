@@ -1,0 +1,17 @@
+{
+  "models": ["9b"],
+  "shards": [
+    {"model": "9b", "arm": "plain", "name": "S74_9b", "category": "live_relevance", "ids": "bench/bfcl4_ids/S74.json"},
+    {"model": "9b", "arm": "guided_seam2", "name": "S44_9b", "category": "live_relevance", "ids": "bench/bfcl4_ids/S44.json"}
+  ],
+  "mcpmark": [
+    {
+      "model": "9b",
+      "difficulty": "standard",
+      "limit": 5,
+      "max_turns": 30,
+      "arms": "plain,plain+mv1",
+      "note": "kaggle-9b-standard-v3-fix4096"
+    }
+  ]
+}

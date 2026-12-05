@@ -1,0 +1,180 @@
+# services.conf
+[billing]
+port = 3539
+owner = Chen
+version = 2.17.4
+enabled = true
+
+[auth]
+port = 6623
+owner = Sato
+version = 4.15.34
+enabled = true
+
+[search]
+port = 5502
+owner = Chen
+version = 8.18.29
+enabled = true
+
+[mailer]
+port = 4962
+owner = Ivanova
+version = 4.5.15
+enabled = true
+
+[storage]
+port = 2670
+owner = Singh
+version = 5.16.31
+enabled = true
+
+[gateway]
+port = 9169
+owner = Chen
+version = 8.9.38
+enabled = true
+
+[metrics]
+port = 2599
+owner = Kim
+version = 9.13.10
+enabled = true
+
+[scheduler]
+port = 8202
+owner = Chen
+version = 3.15.26
+enabled = true
+
+[payments]
+port = 2321
+owner = Haddad
+version = 2.17.36
+enabled = true
+
+[profile]
+port = 8464
+owner = Chen
+version = 6.11.38
+enabled = true
+
+[inventory]
+port = 6068
+owner = Singh
+version = 8.2.5
+enabled = true
+
+[shipping]
+port = 9738
+owner = Ivanova
+version = 8.2.3
+enabled = true
+
+[reports]
+port = 7989
+owner = Novak
+version = 5.20.36
+enabled = true
+
+[chat]
+port = 7580
+owner = Rossi
+version = 5.12.22
+enabled = true
+
+[media]
+port = 2184
+owner = Rossi
+version = 6.5.39
+enabled = true
+
+[notify]
+port = 2959
+owner = Rossi
+version = 1.6.18
+enabled = true
+
+[audit]
+port = 3059
+owner = Novak
+version = 4.12.25
+enabled = true
+
+[catalog]
+port = 9510
+owner = Rossi
+version = 2.5.28
+enabled = true
+
+[pricing]
+port = 5290
+owner = Nakamura
+version = 5.4.27
+enabled = true
+
+[ledger]
+port = 9077
+owner = Nakamura
+version = 5.13.22
+enabled = true
+
+[cache]
+port = 7592
+owner = Muller
+version = 4.4.5
+enabled = true
+
+[queue]
+port = 3443
+owner = Lopez
+version = 4.7.0
+enabled = true
+
+[backup]
+port = 5972
+owner = Singh
+version = 3.8.18
+enabled = true
+
+[export]
+port = 2033
+owner = Lopez
+version = 7.17.23
+enabled = true
+
+[import]
+port = 6995
+owner = Singh
+version = 6.4.32
+enabled = true
+
+[geo]
+port = 9784
+owner = Singh
+version = 1.14.35
+enabled = true
+
+[ads]
+port = 5214
+owner = Muller
+version = 7.12.6
+enabled = true
+
+[feed]
+port = 5944
+owner = Haddad
+version = 7.1.12
+enabled = true
+
+[rank]
+port = 2551
+owner = Okafor
+version = 8.5.7
+enabled = true
+
+[translate]
+port = 4785
+owner = Singh
+version = 1.3.0
+enabled = true

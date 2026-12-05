@@ -1,0 +1,160 @@
+{
+ "n_rows": 4672,
+ "n_dev_rows": 1096,
+ "n_test_rows": 3408,
+ "dev_acc_greedy": 0.7846715328467153,
+ "test_acc_greedy": 0.7523474178403756,
+ "I1": {
+  "layer": 20,
+  "C": 0.01,
+  "dev_cv_auc": 0.741,
+  "test_auc": [
+   0.729,
+   [
+    0.71,
+    0.747
+   ]
+  ],
+  "baseline_lp_mean_test_auc": [
+   0.647,
+   [
+    0.63,
+    0.665
+   ]
+  ],
+  "baseline_lp_min_test_auc": [
+   0.664,
+   [
+    0.645,
+    0.682
+   ]
+  ]
+ },
+ "I2": {
+  "layer": 20,
+  "C": 0.01,
+  "dev_cv_auc": 0.744,
+  "test_auc": [
+   0.698,
+   [
+    0.661,
+    0.735
+   ]
+  ]
+ },
+ "I1_by_subset": {
+  "irrelevance": {
+   "n": 652,
+   "auc": 0.929,
+   "lp_auc": 0.009,
+   "acc": 0.905
+  },
+  "multiple": {
+   "n": 500,
+   "auc": 0.734,
+   "lp_auc": 0.879,
+   "acc": 0.752
+  },
+  "parallel": {
+   "n": 604,
+   "auc": 0.649,
+   "lp_auc": 0.793,
+   "acc": 0.634
+  },
+  "parallel_multiple": {
+   "n": 584,
+   "auc": 0.663,
+   "lp_auc": 0.836,
+   "acc": 0.586
+  },
+  "simple": {
+   "n": 1068,
+   "auc": 0.59,
+   "lp_auc": 0.835,
+   "acc": 0.801
+  }
+ },
+ "selective": {
+  "thr_from_dev": 0.5,
+  "test_questions_resampled": 101
+ },
+ "policies_test": {
+  "greedy": {
+   "correct": 641,
+   "n": 852,
+   "acc": 0.7523,
+   "wilson95": [
+    0.7223,
+    0.7802
+   ]
+  },
+  "probe_rerank": {
+   "correct": 651,
+   "n": 852,
+   "acc": 0.7641,
+   "wilson95": [
+    0.7344,
+    0.7914
+   ]
+  },
+  "lp_rerank": {
+   "correct": 648,
+   "n": 852,
+   "acc": 0.7606,
+   "wilson95": [
+    0.7308,
+    0.788
+   ]
+  },
+  "vote": {
+   "correct": 641,
+   "n": 852,
+   "acc": 0.7523,
+   "wilson95": [
+    0.7223,
+    0.7802
+   ]
+  },
+  "vote_probe": {
+   "correct": 639,
+   "n": 852,
+   "acc": 0.75,
+   "wilson95": [
+    0.7198,
+    0.7779
+   ]
+  },
+  "oracle_any": {
+   "correct": 681,
+   "n": 852,
+   "acc": 0.7993,
+   "wilson95": [
+    0.7711,
+    0.8248
+   ]
+  },
+  "selective_probe": {
+   "correct": 648,
+   "n": 852,
+   "acc": 0.7606,
+   "wilson95": [
+    0.7308,
+    0.788
+   ]
+  }
+ },
+ "paired_vs_greedy": {
+  "probe_rerank": {
+   "win": 24,
+   "lose": 14
+  },
+  "vote": {
+   "win": 2,
+   "lose": 2
+  },
+  "lp_rerank": {
+   "win": 14,
+   "lose": 7
+  }
+ }
+}

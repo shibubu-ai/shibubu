@@ -1,0 +1,91 @@
+# services-a.conf
+[billing]
+port = 6082
+owner = Haddad
+version = 7.2.16
+enabled = true
+
+[auth]
+port = 3866
+owner = Haddad
+version = 7.11.14
+enabled = true
+
+[search]
+port = 6038
+owner = Sato
+version = 6.13.23
+enabled = true
+
+[mailer]
+port = 7591
+owner = Muller
+version = 4.0.18
+enabled = true
+
+[storage]
+port = 8054
+owner = Nakamura
+version = 2.6.31
+enabled = true
+
+[gateway]
+port = 9945
+owner = Okafor
+version = 5.6.14
+enabled = true
+
+[metrics]
+port = 5810
+owner = Okafor
+version = 5.9.6
+enabled = true
+
+[scheduler]
+port = 9798
+owner = Singh
+version = 8.19.11
+enabled = true
+
+[payments]
+port = 9343
+owner = Okafor
+version = 8.13.3
+enabled = true
+
+[profile]
+port = 9772
+owner = Singh
+version = 3.12.3
+enabled = true
+
+[inventory]
+port = 3744
+owner = Sato
+version = 3.13.3
+enabled = true
+
+[shipping]
+port = 7815
+owner = Sato
+version = 3.12.28
+enabled = true
+
+[reports]
+port = 9357
+owner = Novak
+version = 6.3.5
+enabled = true
+
+[chat]
+port = 9631
+owner = Lopez
+version = 6.6.11
+enabled = true
+
+[media]
+port = 7345
+owner = Nakamura
+version = 8.1.19
+enabled = true
+

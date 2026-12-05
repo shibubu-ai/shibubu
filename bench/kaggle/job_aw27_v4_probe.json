@@ -1,0 +1,20 @@
+{
+  "models": ["27b"],
+  "appworld": [
+    {
+      "model": "27b",
+      "tag": "kt27v4probe",
+      "split": "test_normal",
+      "deadline_h": 2.5,
+      "call_timeout_min": 45,
+      "ids": [
+        "042a9fc_1", "042a9fc_2", "042a9fc_3",
+        "09b0ee6_1", "09b0ee6_2", "09b0ee6_3",
+        "166f4ff_1",
+        "2c544f9_1", "2c544f9_2",
+        "270f1ff_3", "2c544f9_3"
+      ],
+      "arms": ["pager_h23_v4"]
+    }
+  ]
+}

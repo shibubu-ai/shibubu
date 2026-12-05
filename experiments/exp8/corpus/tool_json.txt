@@ -1,0 +1,35 @@
+<|im_start|>user
+Call the right tools for these tasks.<|im_end|>
+<|im_start|>assistant
+{"name":"read_file","description":"Read the contents of a file at the given path and return it as text.","inputSchema":{"type":"object","properties":{"path":{"type":"string","description":"Absolute path of the file to read"}},"required":["path"]}}
+{"name":"write_file","description":"Create or overwrite a file with the given content.","inputSchema":{"type":"object","properties":{"path":{"type":"string"},"content":{"type":"string"}},"required":["path","content"]}}
+{"name":"list_directory","description":"List files and folders in a directory.","inputSchema":{"type":"object","properties":{"path":{"type":"string"}},"required":["path"]}}
+{"name":"search_files","description":"Search for files whose names or contents match a pattern.","inputSchema":{"type":"object","properties":{"path":{"type":"string"},"pattern":{"type":"string"}},"required":["path","pattern"]}}
+{"name":"run_command","description":"Run a shell command and return stdout and stderr.","inputSchema":{"type":"object","properties":{"command":{"type":"string"},"timeout_ms":{"type":"integer"}},"required":["command"]}}
+{"name":"list_events","description":"List calendar events between two dates.","inputSchema":{"type":"object","properties":{"start":{"type":"string","format":"date-time"},"end":{"type":"string","format":"date-time"}},"required":["start","end"]}}
+{"name":"create_event","description":"Create a calendar event with title, start, end and attendees.","inputSchema":{"type":"object","properties":{"title":{"type":"string"},"start":{"type":"string"},"end":{"type":"string"},"attendees":{"type":"array","items":{"type":"string"}}},"required":["title","start","end"]}}
+{"name":"search_mail","description":"Search email messages with a query string.","inputSchema":{"type":"object","properties":{"query":{"type":"string"},"max_results":{"type":"integer"}},"required":["query"]}}
+{"name":"send_mail","description":"Send an email message.","inputSchema":{"type":"object","properties":{"to":{"type":"array","items":{"type":"string"}},"subject":{"type":"string"},"body":{"type":"string"}},"required":["to","subject","body"]}}
+{"name":"web_search","description":"Search the web and return titles, urls and snippets.","inputSchema":{"type":"object","properties":{"query":{"type":"string"}},"required":["query"]}}
+
+{"q":"Read the file /etc/hosts","tool":"read_file","args":["/etc/hosts"]}
+{"q":"Show me what is inside /home/user/notes.txt","tool":"read_file","args":["/home/user/notes.txt"]}
+{"q":"Save the text hello world into /tmp/out.txt","tool":"write_file","args":["/tmp/out.txt","hello world"]}
+{"q":"Create /home/user/todo.md containing: buy milk","tool":"write_file","args":["/home/user/todo.md","buy milk"]}
+{"q":"What files are in /var/log?","tool":"list_directory","args":["/var/log"]}
+{"q":"List the folder /home/user/project","tool":"list_directory","args":["/home/user/project"]}
+{"q":"Find TODO in /home/user/project","tool":"search_files","args":["/home/user/project","TODO"]}
+{"q":"Search /srv/app for files matching *.py","tool":"search_files","args":["/srv/app","*.py"]}
+{"q":"Run the command ls -la","tool":"run_command","args":["ls -la"]}
+{"q":"Execute git status in the shell","tool":"run_command","args":["git status"]}
+{"q":"What meetings do I have between 2026-12-01T00:00:00Z and 2026-12-02T00:00:00Z?","tool":"list_events","args":["2026-12-01","2026-12-02"]}
+{"q":"Show my calendar from 2026-12-05T09:00:00Z to 2026-12-05T18:00:00Z","tool":"list_events","args":["2026-12-05T09","2026-12-05T18"]}
+{"q":"Schedule a meeting titled Design review from 2026-12-03T10:00:00Z to 2026-12-03T11:00:00Z","tool":"create_event","args":["Design review","2026-12-03T10","2026-12-03T11"]}
+{"q":"Add a calendar event called Lunch starting 2026-12-04T12:00:00Z ending 2026-12-04T13:00:00Z","tool":"create_event","args":["Lunch","2026-12-04T12","2026-12-04T13"]}
+{"q":"Find emails about invoice","tool":"search_mail","args":["invoice"]}
+{"q":"Search my mail for messages from Tanaka","tool":"search_mail","args":["Tanaka"]}
+{"q":"Email bob@example.com with subject Hello and body See you tomorrow","tool":"send_mail","args":["bob@example.com","Hello","See you tomorrow"]}
+{"q":"Send a mail to amy@example.com, subject Report, body The report is attached","tool":"send_mail","args":["amy@example.com","Report","The report is attached"]}
+{"q":"Search the web for RTX 4090 power consumption","tool":"web_search","args":["RTX 4090 power consumption"]}
+{"q":"Look up online: latest Linux kernel version","tool":"web_search","args":["Linux kernel"]}
+<|im_end|>

@@ -1,0 +1,3 @@
+blind {"kills": 200, "doubles": 54, "unknown": 0, "torn": 0, "runs": 40, "missing": 0, "recover_ms_p50": 0.1, "recover_ms_p99": 0.6}
+key {"kills": 200, "doubles": 0, "unknown": 0, "torn": 0, "runs": 40, "missing": 0, "recover_ms_p50": 0.1, "recover_ms_p99": 0.6}
+ask {"kills": 200, "doubles": 0, "unknown": 125, "torn": 0, "runs": 40, "missing": 82, "recover_ms_p50": 0.1, "recover_ms_p99": 0.8}

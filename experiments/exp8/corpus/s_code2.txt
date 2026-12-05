@@ -1,0 +1,87 @@
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+Explain what this C code does:
+
+// 計測 7: 道具の結果を「文字として読み込む」代わりに「前もって作った KV を差し込む」とどうなるか。
+// 文書 (道具の結果) の KV を、文脈なしで一度だけ作って保存しておく (ファイルを書いたときに作る想定)。
+// 使うときは、保存した KV を戻し、位置をずらして (RoPE を回し直す) 会話の続きに差し込む。
+// text: 文書を普通に読み込む / kv: 保存した KV を差し込む / none (KV_CONTROL=1 のとき): 文書を入れない対照。どちらも、その後に質問を読み込んで答えを生成する。
+//   kvsplice MODEL PREFIX_FILE DOC_FILE QUESTIONS_FILE
+// 出力: 1 行 1 JSON (mode, q, insert_ms, suffix_ms, gen_ms, answer)
+#include "llama.h"
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <time.h>
+
+static double now_ms(void) { struct timespec t; clock_gettime(CLOCK_MONOTONIC, &t); return t.tv_sec * 1e3 + t.tv_nsec / 1e6; }
+
+static char *slurp(const char *p) {
+    FILE *f = fopen(p, "rb"); if (!f) { perror(p); exit(1); }
+    fseek(f, 0, SEEK_END); long n = ftell(f); fseek(f, 0, SEEK_SET);
+    char *b = malloc(n + 1); fread(b, 1, n, f); b[n] = 0; fclose(f); return b;
+}
+
+static const struct llama_vocab *V;
+static int tok(const char *s, llama_token *out, int max) {
+    int n = llama_tokenize(V, s, strlen(s), out, max, false, true);
+    if (n < 0) { fprintf(stderr, "tokenize overflow\n"); exit(1); }
+    return n;
+}
+
+// toks を seq の pos0 から読み込む。最後のトークンだけ logits を出す。
+static void feed(struct llama_context *ctx, const llama_token *t, int n, int pos0, int seq) {
+    llama_batch b = llama_batch_init(n, 0, 1);
+    for (int i = 0; i < n; i++) {
+        b.token[i] = t[i]; b.pos[i] = pos0 + i; b.n_seq_id[i] = 1; b.seq_id[i][0] = seq; b.logits[i] = (i == n - 1);
+    }
+    b.n_tokens = n;
+    if (llama_decode(ctx, b) != 0) { fprintf(stderr, "decode failed\n"); exit(1); }
+    llama_batch_free(b);
+}
+
+static llama_token argmax(struct llama_context *ctx, int idx) {
+    const float *l = llama_get_logits_ith(ctx, idx);
+    int nv = llama_vocab_n_tokens(V); llama_token best = 0;
+    for (int i = 1; i < nv; i++) if (l[i] > l[best]) best = i;
+    return best;
+}
+
+static void json_str(const char *s) {
+    putchar('"');
+    for (; *s; s++) { if (*s == '"' || *s == '\\') printf("\\%c", *s); else if (*s == '\n') printf("\\n"); else if ((unsigned char)*s < 32) ; else putchar(*s); }
+    putchar('"');
+}
+
+int main(int argc, char **argv) {
+    if (argc < 5) { fprintf(stderr, "usage\n"); return 1; }
+    llama_backend_init();
+    struct llama_model_params mp = llama_model_default_params();
+    if (getenv("N_GPU_LAYERS")) mp.n_gpu_layers = atoi(getenv("N_GPU_LAYERS"));  // 4090 では N_GPU_LAYERS=99
+    struct llama_model *model = llama_model_load_from_file(argv[1], mp);
+    V = llama_model_get_vocab(model);
+    struct llama_context_params cp = llama_context_default_params();
+    cp.n_ctx = 8192; cp.n_batch = 2048; cp.n_ubatch = 512; cp.n_seq_max = 2; cp.kv_unified = true;
+    cp.n_threads = cp.n_threads_batch = 4;
+    // KV_TYPE=q8_0|q4_0 で KV を量子化する (V の量子化には flash attention が要る)
+    const char *kt = getenv("KV_TYPE");
+    if (kt) {
+        enum ggml_type ty = strcmp(kt, "q4_0") == 0 ? GGML_TYPE_Q4_0 : strcmp(kt, "q8_0") == 0 ? GGML_TYPE_Q8_0 : GGML_TYPE_F16;
+        cp.type_k = cp.type_v = ty; cp.flash_attn_type = LLAMA_FLASH_ATTN_TYPE_ENABLED;
+    }
+    struct llama_context *ctx = llama_init_from_model(model, cp);
+    llama_memory_t mem = llama_get_memory(ctx);
+    if (!llama_memory_can_shift(mem)) { fprintf(stderr, "cannot shift\n"); return 1; }
+
+    // DOC_FILE はカンマ区切りで複数の文書を渡せる。文書ごとに別々に KV を作って保存する
+    static llama_token P[8192], D[8192], S[1024];
+    char *prefix = slurp(argv[2]), *qs = slurp(argv[4]);
+    int np = tok(prefix, P, 8192), nd = 0;
+    int ndocs = 0, dlen[8]; uint8_t *s<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+<|im_end|>

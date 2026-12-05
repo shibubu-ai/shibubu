@@ -1,0 +1,13 @@
+{
+  "models": ["9b"],
+  "mcpmark": [
+    {
+      "model": "9b",
+      "difficulty": "standard",
+      "limit": 5,
+      "max_turns": 30,
+      "arms": "plain,plain+mv0,plain+mv1,guided_seam2+mv1",
+      "note": "kaggle-9b-standard"
+    }
+  ]
+}

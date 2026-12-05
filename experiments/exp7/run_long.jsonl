@@ -1,0 +1,20 @@
+{"mode": "text", "q": "What is the version of the pricing service? Answer with the value only.", "doc_tok": 897, "insert_ms": 1667.9, "suffix_ms": 202.9, "gen_ms": 182.8, "answer": "5.4.27"}
+{"mode": "kv", "q": "What is the version of the pricing service? Answer with the value only.", "doc_tok": 897, "insert_ms": 22.0, "suffix_ms": 317.4, "gen_ms": 193.8, "answer": "5.4.27"}
+{"mode": "text", "q": "What is the owner of the storage service? Answer with the value only.", "doc_tok": 897, "insert_ms": 1614.1, "suffix_ms": 251.9, "gen_ms": 67.1, "answer": "Chen"}
+{"mode": "kv", "q": "What is the owner of the storage service? Answer with the value only.", "doc_tok": 897, "insert_ms": 15.0, "suffix_ms": 271.6, "gen_ms": 90.0, "answer": "owner = Singh"}
+{"mode": "text", "q": "What is the port of the catalog service? Answer with the value only.", "doc_tok": 897, "insert_ms": 1665.9, "suffix_ms": 205.3, "gen_ms": 126.7, "answer": "5910"}
+{"mode": "kv", "q": "What is the port of the catalog service? Answer with the value only.", "doc_tok": 897, "insert_ms": 21.0, "suffix_ms": 331.9, "gen_ms": 129.0, "answer": "9510"}
+{"mode": "text", "q": "What is the version of the mailer service? Answer with the value only.", "doc_tok": 897, "insert_ms": 1627.1, "suffix_ms": 254.3, "gen_ms": 203.8, "answer": "4.5.15"}
+{"mode": "kv", "q": "What is the version of the mailer service? Answer with the value only.", "doc_tok": 897, "insert_ms": 21.8, "suffix_ms": 362.4, "gen_ms": 215.6, "answer": "4.5.15"}
+{"mode": "text", "q": "What is the owner of the shipping service? Answer with the value only.", "doc_tok": 897, "insert_ms": 1786.0, "suffix_ms": 233.4, "gen_ms": 68.5, "answer": "Chen"}
+{"mode": "kv", "q": "What is the owner of the shipping service? Answer with the value only.", "doc_tok": 897, "insert_ms": 22.3, "suffix_ms": 332.2, "gen_ms": 65.7, "answer": "Chen"}
+{"mode": "text", "q": "What is the owner of the ledger service? Answer with the value only.", "doc_tok": 897, "insert_ms": 1658.7, "suffix_ms": 231.1, "gen_ms": 72.1, "answer": "Chen"}
+{"mode": "kv", "q": "What is the owner of the ledger service? Answer with the value only.", "doc_tok": 897, "insert_ms": 21.0, "suffix_ms": 336.9, "gen_ms": 156.5, "answer": "owner = Nakamura"}
+{"mode": "text", "q": "What is the version of the billing service? Answer with the value only.", "doc_tok": 897, "insert_ms": 1702.8, "suffix_ms": 210.9, "gen_ms": 195.1, "answer": "2.17.4"}
+{"mode": "kv", "q": "What is the version of the billing service? Answer with the value only.", "doc_tok": 897, "insert_ms": 17.5, "suffix_ms": 294.3, "gen_ms": 192.3, "answer": "2.17.4"}
+{"mode": "text", "q": "What is the owner of the search service? Answer with the value only.", "doc_tok": 897, "insert_ms": 1785.4, "suffix_ms": 210.7, "gen_ms": 68.9, "answer": "Sato"}
+{"mode": "kv", "q": "What is the owner of the search service? Answer with the value only.", "doc_tok": 897, "insert_ms": 18.2, "suffix_ms": 346.5, "gen_ms": 75.0, "answer": "Chen"}
+{"mode": "text", "q": "What is the owner of the feed service? Answer with the value only.", "doc_tok": 897, "insert_ms": 1756.9, "suffix_ms": 266.6, "gen_ms": 37.4, "answer": "chen"}
+{"mode": "kv", "q": "What is the owner of the feed service? Answer with the value only.", "doc_tok": 897, "insert_ms": 22.5, "suffix_ms": 342.2, "gen_ms": 185.8, "answer": "owner = Haddad"}
+{"mode": "text", "q": "What is the port of the metrics service? Answer with the value only.", "doc_tok": 897, "insert_ms": 1805.3, "suffix_ms": 255.0, "gen_ms": 143.7, "answer": "2599"}
+{"mode": "kv", "q": "What is the port of the metrics service? Answer with the value only.", "doc_tok": 897, "insert_ms": 22.3, "suffix_ms": 367.0, "gen_ms": 152.5, "answer": "2599"}

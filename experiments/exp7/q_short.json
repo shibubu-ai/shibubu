@@ -1,0 +1,42 @@
+[
+ {
+  "q": "What is the port of the mailer service? Answer with the value only.",
+  "a": "5552"
+ },
+ {
+  "q": "What is the version of the billing service? Answer with the value only.",
+  "a": "7.20.3"
+ },
+ {
+  "q": "What is the owner of the auth service? Answer with the value only.",
+  "a": "Nakamura"
+ },
+ {
+  "q": "What is the version of the billing service? Answer with the value only.",
+  "a": "7.20.3"
+ },
+ {
+  "q": "What is the version of the storage service? Answer with the value only.",
+  "a": "1.18.7"
+ },
+ {
+  "q": "What is the port of the auth service? Answer with the value only.",
+  "a": "2593"
+ },
+ {
+  "q": "What is the port of the search service? Answer with the value only.",
+  "a": "2475"
+ },
+ {
+  "q": "What is the version of the mailer service? Answer with the value only.",
+  "a": "2.7.5"
+ },
+ {
+  "q": "What is the version of the auth service? Answer with the value only.",
+  "a": "2.11.37"
+ },
+ {
+  "q": "What is the version of the storage service? Answer with the value only.",
+  "a": "1.18.7"
+ }
+]

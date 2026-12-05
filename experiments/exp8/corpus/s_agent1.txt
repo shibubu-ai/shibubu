@@ -1,0 +1,128 @@
+<|im_start|>system
+You are a helpful assistant.
+
+# Tools
+
+<tools>
+{"type": "function", "function": {"name": "read_file", "description": "Read the contents of a file at the given path and return it as text.", "parameters": {"type": "object", "properties": {"path": {"type": "string", "description": "Absolute path of the file to read"}}, "required": ["path"]}}}
+{"type": "function", "function": {"name": "write_file", "description": "Create or overwrite a file with the given content.", "parameters": {"type": "object", "properties": {"path": {"type": "string"}, "content": {"type": "string"}}, "required": ["path", "content"]}}}
+{"type": "function", "function": {"name": "list_directory", "description": "List files and folders in a directory.", "parameters": {"type": "object", "properties": {"path": {"type": "string"}}, "required": ["path"]}}}
+{"type": "function", "function": {"name": "search_files", "description": "Search for files whose names or contents match a pattern.", "parameters": {"type": "object", "properties": {"path": {"type": "string"}, "pattern": {"type": "string"}}, "required": ["path", "pattern"]}}}
+{"type": "function", "function": {"name": "run_command", "description": "Run a shell command and return stdout and stderr.", "parameters": {"type": "object", "properties": {"command": {"type": "string"}, "timeout_ms": {"type": "integer"}}, "required": ["command"]}}}
+{"type": "function", "function": {"name": "list_events", "description": "List calendar events between two dates.", "parameters": {"type": "object", "properties": {"start": {"type": "string", "format": "date-time"}, "end": {"type": "string", "format": "date-time"}}, "required": ["start", "end"]}}}
+{"type": "function", "function": {"name": "create_event", "description": "Create a calendar event with title, start, end and attendees.", "parameters": {"type": "object", "properties": {"title": {"type": "string"}, "start": {"type": "string"}, "end": {"type": "string"}, "attendees": {"type": "array", "items": {"type": "string"}}}, "required": ["title", "start", "end"]}}}
+{"type": "function", "function": {"name": "search_mail", "description": "Search email messages with a query string.", "parameters": {"type": "object", "properties": {"query": {"type": "string"}, "max_results": {"type": "integer"}}, "required": ["query"]}}}
+{"type": "function", "function": {"name": "send_mail", "description": "Send an email message.", "parameters": {"type": "object", "properties": {"to": {"type": "array", "items": {"type": "string"}}, "subject": {"type": "string"}, "body": {"type": "string"}}, "required": ["to", "subject", "body"]}}}
+{"type": "function", "function": {"name": "web_search", "description": "Search the web and return titles, urls and snippets.", "parameters": {"type": "object", "properties": {"query": {"type": "string"}}, "required": ["query"]}}}
+</tools>
+
+Call exactly one tool by writing its name, then its required arguments in order, separated by spaces. Strings are in double quotes.
+read_file(path)
+write_file(path, content)
+list_directory(path)
+search_files(path, pattern)
+run_command(command)
+list_events(start, end)
+create_event(title, start, end)
+search_mail(query)
+send_mail(to, subject, body)
+web_search(query)
+Example: search_files "/tmp" "*.txt"<|im_end|>
+<|im_start|>user
+Read the file /etc/hosts<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+read_file "/etc/hosts"<|im_end|>
+<|im_start|>user
+Result: {"ok": true}
+
+Show me what is inside /home/user/notes.txt<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+read_file "/home/user/notes.txt"<|im_end|>
+<|im_start|>user
+Result: {"ok": true}
+
+Save the text hello world into /tmp/out.txt<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+write_file "/tmp/out.txt" "hello world"<|im_end|>
+<|im_start|>user
+Result: {"ok": true}
+
+Create /home/user/todo.md containing: buy milk<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+write_file "/home/user/todo.md" "buy milk"<|im_end|>
+<|im_start|>user
+Result: {"ok": true}
+
+What files are in /var/log?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+list_directory "/var/log"<|im_end|>
+<|im_start|>user
+Result: {"ok": true}
+
+List the folder /home/user/project<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+list_directory "/home/user/project"<|im_end|>
+<|im_start|>user
+Result: {"ok": true}
+
+Find TODO in /home/user/project<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+search_files "/home/user/project" "TODO"<|im_end|>
+<|im_start|>user
+Result: {"ok": true}
+
+Search /srv/app for files matching *.py<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+search_files "/srv/app" "*.py"<|im_end|>
+<|im_start|>user
+Result: {"ok": true}
+
+Run the command ls -la<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+run_command "ls -la"<|im_end|>
+<|im_start|>user
+Result: {"ok": true}
+
+Execute git status in the shell<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+run_command "git status"<|im_end|>

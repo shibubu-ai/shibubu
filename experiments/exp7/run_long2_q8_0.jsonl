@@ -1,0 +1,40 @@
+{"mode": "text", "q": "What is the port of the profile service? Answer with the value only.", "doc_tok": 907, "insert_ms": 4060.3, "suffix_ms": 205.5, "gen_ms": 118.1, "answer": "7158"}
+{"mode": "kv", "q": "What is the port of the profile service? Answer with the value only.", "doc_tok": 907, "insert_ms": 9.1, "suffix_ms": 643.6, "gen_ms": 113.7, "answer": "7158"}
+{"mode": "text", "q": "What is the version of the media service? Answer with the value only.", "doc_tok": 907, "insert_ms": 3972.6, "suffix_ms": 209.6, "gen_ms": 168.6, "answer": "1.10.24"}
+{"mode": "kv", "q": "What is the version of the media service? Answer with the value only.", "doc_tok": 907, "insert_ms": 8.5, "suffix_ms": 575.7, "gen_ms": 173.6, "answer": "1.9.13"}
+{"mode": "text", "q": "What is the version of the search service? Answer with the value only.", "doc_tok": 907, "insert_ms": 4041.9, "suffix_ms": 212.2, "gen_ms": 206.1, "answer": "6.10.35"}
+{"mode": "kv", "q": "What is the version of the search service? Answer with the value only.", "doc_tok": 907, "insert_ms": 11.5, "suffix_ms": 591.4, "gen_ms": 214.4, "answer": "6.10.35"}
+{"mode": "text", "q": "What is the version of the ads service? Answer with the value only.", "doc_tok": 907, "insert_ms": 4035.1, "suffix_ms": 206.7, "gen_ms": 201.5, "answer": "1.9.13"}
+{"mode": "kv", "q": "What is the version of the ads service? Answer with the value only.", "doc_tok": 907, "insert_ms": 8.7, "suffix_ms": 569.4, "gen_ms": 184.8, "answer": "1.9.13"}
+{"mode": "text", "q": "What is the owner of the audit service? Answer with the value only.", "doc_tok": 907, "insert_ms": 4045.1, "suffix_ms": 198.9, "gen_ms": 84.3, "answer": "Ivanova"}
+{"mode": "kv", "q": "What is the owner of the audit service? Answer with the value only.", "doc_tok": 907, "insert_ms": 10.2, "suffix_ms": 549.3, "gen_ms": 29.0, "answer": "owner"}
+{"mode": "text", "q": "What is the port of the media service? Answer with the value only.", "doc_tok": 907, "insert_ms": 4053.6, "suffix_ms": 224.7, "gen_ms": 125.8, "answer": "2697"}
+{"mode": "kv", "q": "What is the port of the media service? Answer with the value only.", "doc_tok": 907, "insert_ms": 8.9, "suffix_ms": 550.7, "gen_ms": 115.7, "answer": "2697"}
+{"mode": "text", "q": "What is the version of the payments service? Answer with the value only.", "doc_tok": 907, "insert_ms": 3928.2, "suffix_ms": 200.3, "gen_ms": 173.3, "answer": "1.9.19"}
+{"mode": "kv", "q": "What is the version of the payments service? Answer with the value only.", "doc_tok": 907, "insert_ms": 9.8, "suffix_ms": 692.5, "gen_ms": 198.0, "answer": "1.9.19"}
+{"mode": "text", "q": "What is the owner of the reports service? Answer with the value only.", "doc_tok": 907, "insert_ms": 4056.1, "suffix_ms": 205.1, "gen_ms": 87.3, "answer": "Ivanova"}
+{"mode": "kv", "q": "What is the owner of the reports service? Answer with the value only.", "doc_tok": 907, "insert_ms": 8.7, "suffix_ms": 636.0, "gen_ms": 103.4, "answer": "Ivanova"}
+{"mode": "text", "q": "What is the port of the metrics service? Answer with the value only.", "doc_tok": 907, "insert_ms": 4081.9, "suffix_ms": 222.9, "gen_ms": 137.4, "answer": "4033"}
+{"mode": "kv", "q": "What is the port of the metrics service? Answer with the value only.", "doc_tok": 907, "insert_ms": 10.0, "suffix_ms": 657.9, "gen_ms": 144.2, "answer": "4033"}
+{"mode": "text", "q": "What is the owner of the translate service? Answer with the value only.", "doc_tok": 907, "insert_ms": 4196.9, "suffix_ms": 207.9, "gen_ms": 93.3, "answer": "Ivanova"}
+{"mode": "kv", "q": "What is the owner of the translate service? Answer with the value only.", "doc_tok": 907, "insert_ms": 8.7, "suffix_ms": 598.1, "gen_ms": 125.8, "answer": "owner = Ivanova"}
+{"mode": "text", "q": "What is the owner of the translate service? Answer with the value only.", "doc_tok": 907, "insert_ms": 4010.8, "suffix_ms": 208.1, "gen_ms": 241.7, "answer": "Ivanova"}
+{"mode": "kv", "q": "What is the owner of the translate service? Answer with the value only.", "doc_tok": 907, "insert_ms": 10.3, "suffix_ms": 604.0, "gen_ms": 129.3, "answer": "owner = Ivanova"}
+{"mode": "text", "q": "What is the owner of the metrics service? Answer with the value only.", "doc_tok": 907, "insert_ms": 4243.7, "suffix_ms": 207.9, "gen_ms": 92.8, "answer": "Ivanova"}
+{"mode": "kv", "q": "What is the owner of the metrics service? Answer with the value only.", "doc_tok": 907, "insert_ms": 11.4, "suffix_ms": 684.8, "gen_ms": 133.0, "answer": "owner = Nakamura"}
+{"mode": "text", "q": "What is the port of the search service? Answer with the value only.", "doc_tok": 907, "insert_ms": 4147.6, "suffix_ms": 219.3, "gen_ms": 141.1, "answer": "2029"}
+{"mode": "kv", "q": "What is the port of the search service? Answer with the value only.", "doc_tok": 907, "insert_ms": 10.4, "suffix_ms": 661.8, "gen_ms": 126.1, "answer": "2029"}
+{"mode": "text", "q": "What is the port of the pricing service? Answer with the value only.", "doc_tok": 907, "insert_ms": 4154.3, "suffix_ms": 238.4, "gen_ms": 128.7, "answer": "5743"}
+{"mode": "kv", "q": "What is the port of the pricing service? Answer with the value only.", "doc_tok": 907, "insert_ms": 8.7, "suffix_ms": 598.0, "gen_ms": 116.3, "answer": "5743"}
+{"mode": "text", "q": "What is the port of the search service? Answer with the value only.", "doc_tok": 907, "insert_ms": 4013.6, "suffix_ms": 215.9, "gen_ms": 126.6, "answer": "2029"}
+{"mode": "kv", "q": "What is the port of the search service? Answer with the value only.", "doc_tok": 907, "insert_ms": 8.5, "suffix_ms": 611.6, "gen_ms": 131.8, "answer": "2029"}
+{"mode": "text", "q": "What is the owner of the storage service? Answer with the value only.", "doc_tok": 907, "insert_ms": 3945.1, "suffix_ms": 221.5, "gen_ms": 102.3, "answer": "Ivanova"}
+{"mode": "kv", "q": "What is the owner of the storage service? Answer with the value only.", "doc_tok": 907, "insert_ms": 11.5, "suffix_ms": 590.4, "gen_ms": 62.6, "answer": "Lopez"}
+{"mode": "text", "q": "What is the version of the export service? Answer with the value only.", "doc_tok": 907, "insert_ms": 4167.6, "suffix_ms": 245.0, "gen_ms": 193.5, "answer": "5.2.38"}
+{"mode": "kv", "q": "What is the version of the export service? Answer with the value only.", "doc_tok": 907, "insert_ms": 11.6, "suffix_ms": 613.1, "gen_ms": 190.6, "answer": "1.9.18"}
+{"mode": "text", "q": "What is the owner of the audit service? Answer with the value only.", "doc_tok": 907, "insert_ms": 4174.3, "suffix_ms": 230.8, "gen_ms": 89.8, "answer": "Ivanova"}
+{"mode": "kv", "q": "What is the owner of the audit service? Answer with the value only.", "doc_tok": 907, "insert_ms": 10.9, "suffix_ms": 631.0, "gen_ms": 30.7, "answer": "owner"}
+{"mode": "text", "q": "What is the owner of the payments service? Answer with the value only.", "doc_tok": 907, "insert_ms": 4105.0, "suffix_ms": 207.7, "gen_ms": 84.8, "answer": "Ivanova"}
+{"mode": "kv", "q": "What is the owner of the payments service? Answer with the value only.", "doc_tok": 907, "insert_ms": 8.5, "suffix_ms": 569.5, "gen_ms": 121.6, "answer": "owner = Muller"}
+{"mode": "text", "q": "What is the owner of the shipping service? Answer with the value only.", "doc_tok": 907, "insert_ms": 4010.2, "suffix_ms": 208.6, "gen_ms": 95.6, "answer": "Ivanova"}
+{"mode": "kv", "q": "What is the owner of the shipping service? Answer with the value only.", "doc_tok": 907, "insert_ms": 10.0, "suffix_ms": 681.0, "gen_ms": 91.3, "answer": "Ivanova"}

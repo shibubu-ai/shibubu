@@ -1,0 +1,22 @@
+[
+ {
+  "prefill_ms": 723.48195,
+  "decode_ms": 2214.4202999999998,
+  "gen_tok": 34.05,
+  "wall_ms": 2942.5830721855164,
+  "ok": 20,
+  "draft_acc": 13.5,
+  "draft_n": 85.55,
+  "label": "JSON ngram"
+ },
+ {
+  "prefill_ms": 679.2979500000001,
+  "decode_ms": 1355.1726,
+  "gen_tok": 17.95,
+  "wall_ms": 2040.1201725006104,
+  "ok": 19,
+  "draft_acc": 4.7,
+  "draft_n": 56.75,
+  "label": "compact ngram"
+ }
+]

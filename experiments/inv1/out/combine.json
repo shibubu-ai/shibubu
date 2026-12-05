@@ -1,0 +1,29 @@
+{
+ "test_auc_combined": 0.763,
+ "test_auc_probe": 0.729,
+ "greedy": [
+  641,
+  852,
+  [
+   0.7223,
+   0.7802
+  ]
+ ],
+ "combined_rerank": [
+  653,
+  852,
+  [
+   0.7369,
+   0.7936
+  ]
+ ],
+ "win": 19,
+ "lose": 7,
+ "by_subset_auc": {
+  "irrelevance": 0.958,
+  "multiple": 0.688,
+  "parallel": 0.671,
+  "parallel_multiple": 0.743,
+  "simple": 0.642
+ }
+}

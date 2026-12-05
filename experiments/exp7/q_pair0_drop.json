@@ -1,0 +1,82 @@
+[
+ {
+  "q": "What is the version of the scheduler service? Answer with the value only.",
+  "a": "7.16.20"
+ },
+ {
+  "q": "What is the port of the metrics service? Answer with the value only.",
+  "a": "2833"
+ },
+ {
+  "q": "What is the owner of the ads service? Answer with the value only.",
+  "a": "Kim"
+ },
+ {
+  "q": "What is the owner of the search service? Answer with the value only.",
+  "a": "Chen"
+ },
+ {
+  "q": "What is the owner of the payments service? Answer with the value only.",
+  "a": "Chen"
+ },
+ {
+  "q": "What is the owner of the geo service? Answer with the value only.",
+  "a": "Nakamura"
+ },
+ {
+  "q": "What is the port of the audit service? Answer with the value only.",
+  "a": "4801"
+ },
+ {
+  "q": "What is the version of the audit service? Answer with the value only.",
+  "a": "2.10.15"
+ },
+ {
+  "q": "What is the version of the export service? Answer with the value only.",
+  "a": "3.1.27"
+ },
+ {
+  "q": "What is the version of the ledger service? Answer with the value only.",
+  "a": "1.15.17"
+ },
+ {
+  "q": "What is the owner of the queue service? Answer with the value only.",
+  "a": "Okafor"
+ },
+ {
+  "q": "What is the owner of the inventory service? Answer with the value only.",
+  "a": "Novak"
+ },
+ {
+  "q": "What is the version of the inventory service? Answer with the value only.",
+  "a": "7.14.39"
+ },
+ {
+  "q": "What is the port of the catalog service? Answer with the value only.",
+  "a": "5017"
+ },
+ {
+  "q": "What is the owner of the auth service? Answer with the value only.",
+  "a": "Kim"
+ },
+ {
+  "q": "What is the owner of the search service? Answer with the value only.",
+  "a": "Chen"
+ },
+ {
+  "q": "What is the port of the geo service? Answer with the value only.",
+  "a": "5207"
+ },
+ {
+  "q": "What is the port of the auth service? Answer with the value only.",
+  "a": "4589"
+ },
+ {
+  "q": "What is the port of the feed service? Answer with the value only.",
+  "a": "6279"
+ },
+ {
+  "q": "What is the port of the storage service? Answer with the value only.",
+  "a": "2532"
+ }
+]

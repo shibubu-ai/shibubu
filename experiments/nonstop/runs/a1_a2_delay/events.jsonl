@@ -1,0 +1,564 @@
+{"ev": "run_start", "parts": ["A1", "A2"], "k": 2, "n": 6, "tool_L": 20.0, "tool_C": 20.0, "crash": {}, "ids": ["50e1ac9_1", "fac291d_1", "530b157_1", "4ec8de5_1", "b119b1f_1", "d4e9306_1"], "max_steps": 50, "max_tokens": 1024, "engine": "llama.cpp 808d1fe llama-server -t 4 -c 98304 --parallel 3 --jinja --reasoning off; Qwen3.5-4B-Q4_K_M; CPU 4 cores", "prompt": "instructions.txt", "t": 17187868.5}
+{"ev": "human_wait", "kind": "G", "task": null, "t": 17187868.5}
+{"ev": "started", "task": "50e1ac9_1", "init_s": 3.18, "t": 17187872.9}
+{"ev": "model_start", "task": "50e1ac9_1", "step": 1, "t": 17187872.9}
+{"ev": "started", "task": "fac291d_1", "init_s": 3.34, "t": 17187873.02}
+{"ev": "model_start", "task": "fac291d_1", "step": 1, "t": 17187873.02}
+{"ev": "model_end", "task": "fac291d_1", "step": 1, "read": 3422, "written": 49, "cached": 0, "t": 17187978.26}
+{"ev": "exec_start", "task": "fac291d_1", "step": 1, "t": 17187978.26}
+{"ev": "exec_end", "task": "fac291d_1", "step": 1, "calls": 1, "ext": 0, "new_apps": 0, "t": 17187978.32}
+{"ev": "step_done", "task": "fac291d_1", "step": 1, "t": 17187978.34}
+{"ev": "model_start", "task": "fac291d_1", "step": 2, "t": 17187978.34}
+{"ev": "model_end", "task": "fac291d_1", "step": 2, "read": 6142, "written": 184, "cached": 3418, "t": 17188081.27}
+{"ev": "exec_start", "task": "fac291d_1", "step": 2, "t": 17188081.27}
+{"ev": "exec_end", "task": "fac291d_1", "step": 2, "calls": 1, "ext": 0, "new_apps": 0, "t": 17188081.29}
+{"ev": "step_done", "task": "fac291d_1", "step": 2, "t": 17188081.29}
+{"ev": "model_start", "task": "fac291d_1", "step": 3, "t": 17188081.29}
+{"ev": "model_end", "task": "fac291d_1", "step": 3, "read": 6753, "written": 64, "cached": 6138, "t": 17188114.94}
+{"ev": "exec_start", "task": "fac291d_1", "step": 3, "t": 17188114.94}
+{"ev": "exec_end", "task": "fac291d_1", "step": 3, "calls": 0, "ext": 0, "new_apps": 0, "t": 17188114.97}
+{"ev": "step_done", "task": "fac291d_1", "step": 3, "t": 17188114.98}
+{"ev": "model_start", "task": "fac291d_1", "step": 4, "t": 17188114.98}
+{"ev": "model_end", "task": "50e1ac9_1", "step": 1, "read": 3438, "written": 393, "cached": 0, "t": 17188144.24}
+{"ev": "exec_start", "task": "50e1ac9_1", "step": 1, "t": 17188144.24}
+{"ev": "exec_end", "task": "50e1ac9_1", "step": 1, "calls": 1, "ext": 0, "new_apps": 0, "t": 17188144.28}
+{"ev": "step_done", "task": "50e1ac9_1", "step": 1, "t": 17188144.29}
+{"ev": "model_start", "task": "50e1ac9_1", "step": 2, "t": 17188144.29}
+{"ev": "model_end", "task": "fac291d_1", "step": 4, "read": 6905, "written": 123, "cached": 6749, "t": 17188164.43}
+{"ev": "exec_start", "task": "fac291d_1", "step": 4, "t": 17188164.43}
+{"ev": "tool_wait", "task": "fac291d_1", "step": 4, "s": 40.0, "t": 17188164.6}
+{"ev": "model_end", "task": "50e1ac9_1", "step": 2, "read": 3856, "written": 54, "cached": 3434, "t": 17188167.27}
+{"ev": "exec_start", "task": "50e1ac9_1", "step": 2, "t": 17188167.27}
+{"ev": "tool_wait", "task": "50e1ac9_1", "step": 2, "s": 40.0, "t": 17188167.44}
+{"ev": "exec_end", "task": "fac291d_1", "step": 4, "calls": 2, "ext": 1, "new_apps": 1, "t": 17188204.6}
+{"ev": "step_done", "task": "fac291d_1", "step": 4, "t": 17188204.61}
+{"ev": "model_start", "task": "fac291d_1", "step": 5, "t": 17188204.61}
+{"ev": "exec_end", "task": "50e1ac9_1", "step": 2, "calls": 1, "ext": 1, "new_apps": 1, "t": 17188207.44}
+{"ev": "step_done", "task": "50e1ac9_1", "step": 2, "t": 17188207.44}
+{"ev": "model_start", "task": "50e1ac9_1", "step": 3, "t": 17188207.44}
+{"ev": "model_end", "task": "fac291d_1", "step": 5, "read": 7162, "written": 69, "cached": 6901, "t": 17188237.17}
+{"ev": "exec_start", "task": "fac291d_1", "step": 5, "t": 17188237.17}
+{"ev": "tool_wait", "task": "fac291d_1", "step": 5, "s": 20.0, "t": 17188237.24}
+{"ev": "model_end", "task": "50e1ac9_1", "step": 3, "read": 4055, "written": 81, "cached": 3852, "t": 17188239.65}
+{"ev": "exec_start", "task": "50e1ac9_1", "step": 3, "t": 17188239.65}
+{"ev": "exec_end", "task": "50e1ac9_1", "step": 3, "calls": 1, "ext": 0, "new_apps": 0, "t": 17188239.68}
+{"ev": "step_done", "task": "50e1ac9_1", "step": 3, "t": 17188239.68}
+{"ev": "model_start", "task": "50e1ac9_1", "step": 4, "t": 17188239.68}
+{"ev": "exec_end", "task": "fac291d_1", "step": 5, "calls": 1, "ext": 1, "new_apps": 0, "t": 17188257.24}
+{"ev": "step_done", "task": "fac291d_1", "step": 5, "t": 17188257.25}
+{"ev": "model_start", "task": "fac291d_1", "step": 6, "t": 17188257.25}
+{"ev": "model_end", "task": "50e1ac9_1", "step": 4, "read": 6807, "written": 87, "cached": 4051, "t": 17188356.0}
+{"ev": "exec_start", "task": "50e1ac9_1", "step": 4, "t": 17188356.0}
+{"ev": "exec_end", "task": "50e1ac9_1", "step": 4, "calls": 1, "ext": 0, "new_apps": 0, "t": 17188356.02}
+{"ev": "step_done", "task": "50e1ac9_1", "step": 4, "t": 17188356.03}
+{"ev": "model_start", "task": "50e1ac9_1", "step": 5, "t": 17188356.03}
+{"ev": "model_end", "task": "fac291d_1", "step": 6, "read": 9047, "written": 142, "cached": 7158, "t": 17188407.74}
+{"ev": "exec_start", "task": "fac291d_1", "step": 6, "t": 17188407.74}
+{"ev": "tool_wait", "task": "fac291d_1", "step": 6, "s": 20.0, "t": 17188407.79}
+{"ev": "model_end", "task": "50e1ac9_1", "step": 5, "read": 8439, "written": 101, "cached": 6803, "t": 17188418.32}
+{"ev": "exec_start", "task": "50e1ac9_1", "step": 5, "t": 17188418.32}
+{"ev": "tool_wait", "task": "50e1ac9_1", "step": 5, "s": 20.0, "t": 17188418.35}
+{"ev": "exec_end", "task": "fac291d_1", "step": 6, "calls": 1, "ext": 1, "new_apps": 0, "t": 17188427.79}
+{"ev": "step_done", "task": "fac291d_1", "step": 6, "t": 17188427.8}
+{"ev": "model_start", "task": "fac291d_1", "step": 7, "t": 17188427.8}
+{"ev": "exec_end", "task": "50e1ac9_1", "step": 5, "calls": 1, "ext": 1, "new_apps": 0, "t": 17188438.35}
+{"ev": "step_done", "task": "50e1ac9_1", "step": 5, "t": 17188438.36}
+{"ev": "model_start", "task": "50e1ac9_1", "step": 6, "t": 17188438.36}
+{"ev": "model_end", "task": "50e1ac9_1", "step": 6, "read": 9249, "written": 71, "cached": 8435, "t": 17188482.7}
+{"ev": "exec_start", "task": "50e1ac9_1", "step": 6, "t": 17188482.7}
+{"ev": "exec_end", "task": "50e1ac9_1", "step": 6, "calls": 0, "ext": 0, "new_apps": 0, "t": 17188482.72}
+{"ev": "step_done", "task": "50e1ac9_1", "step": 6, "t": 17188482.72}
+{"ev": "model_start", "task": "50e1ac9_1", "step": 7, "t": 17188482.72}
+{"ev": "model_end", "task": "fac291d_1", "step": 7, "read": 9222, "written": 136, "cached": 9043, "t": 17188503.76}
+{"ev": "exec_start", "task": "fac291d_1", "step": 7, "t": 17188503.76}
+{"ev": "tool_wait", "task": "fac291d_1", "step": 7, "s": 20.0, "t": 17188503.8}
+{"ev": "model_end", "task": "50e1ac9_1", "step": 7, "read": 9361, "written": 72, "cached": 9245, "t": 17188510.83}
+{"ev": "exec_start", "task": "50e1ac9_1", "step": 7, "t": 17188510.83}
+{"ev": "exec_end", "task": "50e1ac9_1", "step": 7, "calls": 1, "ext": 0, "new_apps": 0, "t": 17188510.84}
+{"ev": "step_done", "task": "50e1ac9_1", "step": 7, "t": 17188510.85}
+{"ev": "task_end", "task": "50e1ac9_1", "stop": "complete_task", "finished": false, "steps": 7, "t": 17188511.01}
+{"ev": "boundary", "task": "50e1ac9_1", "mode": 0, "stopped": false, "t": 17188511.16}
+{"ev": "started", "task": "530b157_1", "init_s": 3.22, "t": 17188515.56}
+{"ev": "model_start", "task": "530b157_1", "step": 1, "t": 17188515.56}
+{"ev": "exec_end", "task": "fac291d_1", "step": 7, "calls": 1, "ext": 1, "new_apps": 0, "t": 17188523.8}
+{"ev": "step_done", "task": "fac291d_1", "step": 7, "t": 17188523.82}
+{"ev": "model_start", "task": "fac291d_1", "step": 8, "t": 17188523.82}
+{"ev": "model_end", "task": "530b157_1", "step": 1, "read": 3458, "written": 40, "cached": 0, "t": 17188581.38}
+{"ev": "exec_start", "task": "530b157_1", "step": 1, "t": 17188581.38}
+{"ev": "exec_end", "task": "530b157_1", "step": 1, "calls": 0, "ext": 0, "new_apps": 0, "t": 17188581.39}
+{"ev": "step_done", "task": "530b157_1", "step": 1, "t": 17188581.42}
+{"ev": "model_start", "task": "530b157_1", "step": 2, "t": 17188581.42}
+{"ev": "model_end", "task": "fac291d_1", "step": 8, "read": 9385, "written": 79, "cached": 9218, "t": 17188596.99}
+{"ev": "exec_start", "task": "fac291d_1", "step": 8, "t": 17188596.99}
+{"ev": "exec_end", "task": "fac291d_1", "step": 8, "calls": 1, "ext": 0, "new_apps": 0, "t": 17188597.04}
+{"ev": "step_done", "task": "fac291d_1", "step": 8, "t": 17188597.04}
+{"ev": "model_start", "task": "fac291d_1", "step": 9, "t": 17188597.04}
+{"ev": "model_end", "task": "530b157_1", "step": 2, "read": 3574, "written": 40, "cached": 3454, "t": 17188614.92}
+{"ev": "exec_start", "task": "530b157_1", "step": 2, "t": 17188614.92}
+{"ev": "exec_end", "task": "530b157_1", "step": 2, "calls": 1, "ext": 0, "new_apps": 0, "t": 17188614.95}
+{"ev": "step_done", "task": "530b157_1", "step": 2, "t": 17188614.95}
+{"ev": "model_start", "task": "530b157_1", "step": 3, "t": 17188614.95}
+{"ev": "model_end", "task": "530b157_1", "step": 3, "read": 4449, "written": 113, "cached": 3570, "t": 17188669.87}
+{"ev": "exec_start", "task": "530b157_1", "step": 3, "t": 17188669.87}
+{"ev": "tool_wait", "task": "530b157_1", "step": 3, "s": 40.0, "t": 17188670.0}
+{"ev": "model_end", "task": "fac291d_1", "step": 9, "read": 9942, "written": 124, "cached": 9381, "t": 17188671.22}
+{"ev": "exec_start", "task": "fac291d_1", "step": 9, "t": 17188671.22}
+{"ev": "tool_wait", "task": "fac291d_1", "step": 9, "s": 20.0, "t": 17188671.26}
+{"ev": "exec_end", "task": "fac291d_1", "step": 9, "calls": 1, "ext": 1, "new_apps": 0, "t": 17188691.26}
+{"ev": "step_done", "task": "fac291d_1", "step": 9, "t": 17188691.26}
+{"ev": "model_start", "task": "fac291d_1", "step": 10, "t": 17188691.26}
+{"ev": "exec_end", "task": "530b157_1", "step": 3, "calls": 1, "ext": 1, "new_apps": 1, "t": 17188710.0}
+{"ev": "step_done", "task": "530b157_1", "step": 3, "t": 17188710.01}
+{"ev": "model_start", "task": "530b157_1", "step": 4, "t": 17188710.02}
+{"ev": "model_end", "task": "530b157_1", "step": 4, "read": 4665, "written": 42, "cached": 4445, "t": 17188729.09}
+{"ev": "exec_start", "task": "530b157_1", "step": 4, "t": 17188729.09}
+{"ev": "tool_wait", "task": "530b157_1", "step": 4, "s": 20.0, "t": 17188729.1}
+{"ev": "model_end", "task": "fac291d_1", "step": 10, "read": 10091, "written": 177, "cached": 9938, "t": 17188744.69}
+{"ev": "exec_start", "task": "fac291d_1", "step": 10, "t": 17188744.69}
+{"ev": "tool_wait", "task": "fac291d_1", "step": 10, "s": 60.0, "t": 17188744.75}
+{"ev": "exec_end", "task": "530b157_1", "step": 4, "calls": 1, "ext": 1, "new_apps": 0, "t": 17188749.1}
+{"ev": "step_done", "task": "530b157_1", "step": 4, "t": 17188749.11}
+{"ev": "model_start", "task": "530b157_1", "step": 5, "t": 17188749.11}
+{"ev": "model_end", "task": "530b157_1", "step": 5, "read": 4794, "written": 76, "cached": 4661, "t": 17188766.4}
+{"ev": "exec_start", "task": "530b157_1", "step": 5, "t": 17188766.4}
+{"ev": "exec_end", "task": "530b157_1", "step": 5, "calls": 1, "ext": 0, "new_apps": 0, "t": 17188766.42}
+{"ev": "step_done", "task": "530b157_1", "step": 5, "t": 17188766.42}
+{"ev": "model_start", "task": "530b157_1", "step": 6, "t": 17188766.42}
+{"ev": "model_end", "task": "530b157_1", "step": 6, "read": 4892, "written": 50, "cached": 4790, "t": 17188778.39}
+{"ev": "exec_start", "task": "530b157_1", "step": 6, "t": 17188778.39}
+{"ev": "tool_wait", "task": "530b157_1", "step": 6, "s": 20.0, "t": 17188778.4}
+{"ev": "exec_end", "task": "530b157_1", "step": 6, "calls": 1, "ext": 1, "new_apps": 0, "t": 17188798.4}
+{"ev": "step_done", "task": "530b157_1", "step": 6, "t": 17188798.41}
+{"ev": "model_start", "task": "530b157_1", "step": 7, "t": 17188798.41}
+{"ev": "exec_end", "task": "fac291d_1", "step": 10, "calls": 3, "ext": 3, "new_apps": 0, "t": 17188804.76}
+{"ev": "step_done", "task": "fac291d_1", "step": 10, "t": 17188804.76}
+{"ev": "model_start", "task": "fac291d_1", "step": 11, "t": 17188804.76}
+{"ev": "model_end", "task": "530b157_1", "step": 7, "read": 5045, "written": 74, "cached": 4888, "t": 17188833.88}
+{"ev": "exec_start", "task": "530b157_1", "step": 7, "t": 17188833.88}
+{"ev": "exec_end", "task": "530b157_1", "step": 7, "calls": 1, "ext": 0, "new_apps": 0, "t": 17188833.92}
+{"ev": "step_done", "task": "530b157_1", "step": 7, "t": 17188833.93}
+{"ev": "model_start", "task": "530b157_1", "step": 8, "t": 17188833.93}
+{"ev": "model_end", "task": "fac291d_1", "step": 11, "read": 10295, "written": 95, "cached": 10087, "t": 17188850.87}
+{"ev": "exec_start", "task": "fac291d_1", "step": 11, "t": 17188850.87}
+{"ev": "tool_wait", "task": "fac291d_1", "step": 11, "s": 20.0, "t": 17188850.91}
+{"ev": "model_end", "task": "530b157_1", "step": 8, "read": 5344, "written": 118, "cached": 5041, "t": 17188867.21}
+{"ev": "exec_start", "task": "530b157_1", "step": 8, "t": 17188867.21}
+{"ev": "exec_end", "task": "530b157_1", "step": 8, "calls": 2, "ext": 0, "new_apps": 0, "t": 17188867.23}
+{"ev": "step_done", "task": "530b157_1", "step": 8, "t": 17188867.23}
+{"ev": "model_start", "task": "530b157_1", "step": 9, "t": 17188867.23}
+{"ev": "exec_end", "task": "fac291d_1", "step": 11, "calls": 1, "ext": 1, "new_apps": 0, "t": 17188870.92}
+{"ev": "step_done", "task": "fac291d_1", "step": 11, "t": 17188870.92}
+{"ev": "model_start", "task": "fac291d_1", "step": 12, "t": 17188870.92}
+{"ev": "model_end", "task": "530b157_1", "step": 9, "read": 5553, "written": 95, "cached": 5340, "t": 17188911.98}
+{"ev": "exec_start", "task": "530b157_1", "step": 9, "t": 17188911.98}
+{"ev": "exec_end", "task": "530b157_1", "step": 9, "calls": 1, "ext": 0, "new_apps": 0, "t": 17188912.02}
+{"ev": "step_done", "task": "530b157_1", "step": 9, "t": 17188912.02}
+{"ev": "model_start", "task": "530b157_1", "step": 10, "t": 17188912.02}
+{"ev": "model_end", "task": "fac291d_1", "step": 12, "read": 10415, "written": 160, "cached": 10291, "t": 17188942.27}
+{"ev": "exec_start", "task": "fac291d_1", "step": 12, "t": 17188942.27}
+{"ev": "tool_wait", "task": "fac291d_1", "step": 12, "s": 60.0, "t": 17188942.3}
+{"ev": "model_end", "task": "530b157_1", "step": 10, "read": 5837, "written": 150, "cached": 5549, "t": 17188959.27}
+{"ev": "exec_start", "task": "530b157_1", "step": 10, "t": 17188959.27}
+{"ev": "tool_wait", "task": "530b157_1", "step": 10, "s": 20.0, "t": 17188959.29}
+{"ev": "exec_end", "task": "530b157_1", "step": 10, "calls": 2, "ext": 1, "new_apps": 0, "t": 17188979.29}
+{"ev": "step_done", "task": "530b157_1", "step": 10, "t": 17188979.3}
+{"ev": "model_start", "task": "530b157_1", "step": 11, "t": 17188979.3}
+{"ev": "model_end", "task": "530b157_1", "step": 11, "read": 6121, "written": 44, "cached": 5833, "t": 17188994.16}
+{"ev": "exec_start", "task": "530b157_1", "step": 11, "t": 17188994.16}
+{"ev": "tool_wait", "task": "530b157_1", "step": 11, "s": 20.0, "t": 17188994.17}
+{"ev": "exec_end", "task": "fac291d_1", "step": 12, "calls": 3, "ext": 3, "new_apps": 0, "t": 17189002.3}
+{"ev": "step_done", "task": "fac291d_1", "step": 12, "t": 17189002.31}
+{"ev": "model_start", "task": "fac291d_1", "step": 13, "t": 17189002.31}
+{"ev": "exec_end", "task": "530b157_1", "step": 11, "calls": 1, "ext": 1, "new_apps": 0, "t": 17189014.17}
+{"ev": "step_done", "task": "530b157_1", "step": 11, "t": 17189014.18}
+{"ev": "model_start", "task": "530b157_1", "step": 12, "t": 17189014.18}
+{"ev": "model_end", "task": "530b157_1", "step": 12, "read": 6268, "written": 86, "cached": 6117, "t": 17189050.91}
+{"ev": "exec_start", "task": "530b157_1", "step": 12, "t": 17189050.91}
+{"ev": "exec_end", "task": "530b157_1", "step": 12, "calls": 1, "ext": 0, "new_apps": 0, "t": 17189050.93}
+{"ev": "step_done", "task": "530b157_1", "step": 12, "t": 17189050.93}
+{"ev": "model_start", "task": "530b157_1", "step": 13, "t": 17189050.93}
+{"ev": "model_end", "task": "fac291d_1", "step": 13, "read": 10598, "written": 117, "cached": 10411, "t": 17189066.06}
+{"ev": "exec_start", "task": "fac291d_1", "step": 13, "t": 17189066.06}
+{"ev": "tool_wait", "task": "fac291d_1", "step": 13, "s": 20.0, "t": 17189066.13}
+{"ev": "exec_end", "task": "fac291d_1", "step": 13, "calls": 1, "ext": 1, "new_apps": 0, "t": 17189086.13}
+{"ev": "step_done", "task": "fac291d_1", "step": 13, "t": 17189086.14}
+{"ev": "model_start", "task": "fac291d_1", "step": 14, "t": 17189086.14}
+{"ev": "model_end", "task": "530b157_1", "step": 13, "read": 6901, "written": 162, "cached": 6264, "t": 17189114.47}
+{"ev": "exec_start", "task": "530b157_1", "step": 13, "t": 17189114.47}
+{"ev": "tool_wait", "task": "530b157_1", "step": 13, "s": 20.0, "t": 17189114.5}
+{"ev": "exec_end", "task": "530b157_1", "step": 13, "calls": 1, "ext": 1, "new_apps": 0, "t": 17189134.5}
+{"ev": "step_done", "task": "530b157_1", "step": 13, "t": 17189134.51}
+{"ev": "model_start", "task": "530b157_1", "step": 14, "t": 17189134.51}
+{"ev": "model_end", "task": "fac291d_1", "step": 14, "read": 10754, "written": 146, "cached": 10594, "t": 17189146.31}
+{"ev": "exec_start", "task": "fac291d_1", "step": 14, "t": 17189146.31}
+{"ev": "tool_wait", "task": "fac291d_1", "step": 14, "s": 100.0, "t": 17189146.44}
+{"ev": "model_end", "task": "530b157_1", "step": 14, "read": 8021, "written": 298, "cached": 6897, "t": 17189217.93}
+{"ev": "exec_start", "task": "530b157_1", "step": 14, "t": 17189217.93}
+{"ev": "tool_wait", "task": "530b157_1", "step": 14, "s": 20.0, "t": 17189217.96}
+{"ev": "exec_end", "task": "530b157_1", "step": 14, "calls": 1, "ext": 1, "new_apps": 0, "t": 17189237.97}
+{"ev": "step_done", "task": "530b157_1", "step": 14, "t": 17189237.97}
+{"ev": "model_start", "task": "530b157_1", "step": 15, "t": 17189237.97}
+{"ev": "exec_end", "task": "fac291d_1", "step": 14, "calls": 5, "ext": 5, "new_apps": 0, "t": 17189246.44}
+{"ev": "step_done", "task": "fac291d_1", "step": 14, "t": 17189246.44}
+{"ev": "model_start", "task": "fac291d_1", "step": 15, "t": 17189246.44}
+{"ev": "model_end", "task": "fac291d_1", "step": 15, "read": 10996, "written": 96, "cached": 10750, "t": 17189304.84}
+{"ev": "exec_start", "task": "fac291d_1", "step": 15, "t": 17189304.84}
+{"ev": "exec_end", "task": "fac291d_1", "step": 15, "calls": 0, "ext": 0, "new_apps": 0, "t": 17189304.85}
+{"ev": "step_done", "task": "fac291d_1", "step": 15, "t": 17189304.86}
+{"ev": "model_start", "task": "fac291d_1", "step": 16, "t": 17189304.86}
+{"ev": "model_end", "task": "530b157_1", "step": 15, "read": 9087, "written": 122, "cached": 8017, "t": 17189319.72}
+{"ev": "exec_start", "task": "530b157_1", "step": 15, "t": 17189319.72}
+{"ev": "exec_end", "task": "530b157_1", "step": 15, "calls": 1, "ext": 0, "new_apps": 0, "t": 17189319.76}
+{"ev": "step_done", "task": "530b157_1", "step": 15, "t": 17189319.77}
+{"ev": "model_start", "task": "530b157_1", "step": 16, "t": 17189319.77}
+{"ev": "model_end", "task": "fac291d_1", "step": 16, "read": 11124, "written": 59, "cached": 10992, "t": 17189342.16}
+{"ev": "exec_start", "task": "fac291d_1", "step": 16, "t": 17189342.16}
+{"ev": "exec_end", "task": "fac291d_1", "step": 16, "calls": 1, "ext": 0, "new_apps": 0, "t": 17189342.21}
+{"ev": "step_done", "task": "fac291d_1", "step": 16, "t": 17189342.21}
+{"ev": "task_end", "task": "fac291d_1", "stop": "complete_task", "finished": false, "steps": 16, "t": 17189342.37}
+{"ev": "boundary", "task": "fac291d_1", "mode": 0, "stopped": false, "t": 17189342.58}
+{"ev": "started", "task": "4ec8de5_1", "init_s": 3.64, "t": 17189347.44}
+{"ev": "model_start", "task": "4ec8de5_1", "step": 1, "t": 17189347.44}
+{"ev": "model_end", "task": "530b157_1", "step": 16, "read": 9434, "written": 86, "cached": 9083, "t": 17189407.54}
+{"ev": "exec_start", "task": "530b157_1", "step": 16, "t": 17189407.54}
+{"ev": "tool_wait", "task": "530b157_1", "step": 16, "s": 40.0, "t": 17189407.7}
+{"ev": "model_end", "task": "4ec8de5_1", "step": 1, "read": 3418, "written": 47, "cached": 0, "t": 17189408.66}
+{"ev": "exec_start", "task": "4ec8de5_1", "step": 1, "t": 17189408.66}
+{"ev": "exec_end", "task": "4ec8de5_1", "step": 1, "calls": 1, "ext": 0, "new_apps": 0, "t": 17189408.7}
+{"ev": "step_done", "task": "4ec8de5_1", "step": 1, "t": 17189408.72}
+{"ev": "model_start", "task": "4ec8de5_1", "step": 2, "t": 17189408.72}
+{"ev": "exec_end", "task": "530b157_1", "step": 16, "calls": 2, "ext": 1, "new_apps": 1, "t": 17189447.71}
+{"ev": "step_done", "task": "530b157_1", "step": 16, "t": 17189447.72}
+{"ev": "model_start", "task": "530b157_1", "step": 17, "t": 17189447.72}
+{"ev": "model_end", "task": "530b157_1", "step": 17, "read": 9662, "written": 63, "cached": 9430, "t": 17189480.95}
+{"ev": "exec_start", "task": "530b157_1", "step": 17, "t": 17189480.95}
+{"ev": "exec_end", "task": "530b157_1", "step": 17, "calls": 1, "ext": 0, "new_apps": 0, "t": 17189480.99}
+{"ev": "step_done", "task": "530b157_1", "step": 17, "t": 17189481.0}
+{"ev": "model_start", "task": "530b157_1", "step": 18, "t": 17189481.0}
+{"ev": "model_end", "task": "4ec8de5_1", "step": 2, "read": 6136, "written": 87, "cached": 3414, "t": 17189522.3}
+{"ev": "exec_start", "task": "4ec8de5_1", "step": 2, "t": 17189522.3}
+{"ev": "exec_end", "task": "4ec8de5_1", "step": 2, "calls": 0, "ext": 0, "new_apps": 0, "t": 17189522.32}
+{"ev": "step_done", "task": "4ec8de5_1", "step": 2, "t": 17189522.34}
+{"ev": "model_start", "task": "4ec8de5_1", "step": 3, "t": 17189522.34}
+{"ev": "model_end", "task": "530b157_1", "step": 18, "read": 11243, "written": 58, "cached": 9658, "t": 17189540.56}
+{"ev": "exec_start", "task": "530b157_1", "step": 18, "t": 17189540.56}
+{"ev": "exec_end", "task": "530b157_1", "step": 18, "calls": 1, "ext": 0, "new_apps": 0, "t": 17189540.61}
+{"ev": "step_done", "task": "530b157_1", "step": 18, "t": 17189540.62}
+{"ev": "model_start", "task": "530b157_1", "step": 19, "t": 17189540.62}
+{"ev": "model_end", "task": "4ec8de5_1", "step": 3, "read": 6299, "written": 102, "cached": 6132, "t": 17189579.53}
+{"ev": "exec_start", "task": "4ec8de5_1", "step": 3, "t": 17189579.54}
+{"ev": "exec_end", "task": "4ec8de5_1", "step": 3, "calls": 0, "ext": 0, "new_apps": 0, "t": 17189579.55}
+{"ev": "step_done", "task": "4ec8de5_1", "step": 3, "t": 17189579.56}
+{"ev": "model_start", "task": "4ec8de5_1", "step": 4, "t": 17189579.56}
+{"ev": "model_end", "task": "4ec8de5_1", "step": 4, "read": 6482, "written": 47, "cached": 6295, "t": 17189601.71}
+{"ev": "exec_start", "task": "4ec8de5_1", "step": 4, "t": 17189601.71}
+{"ev": "exec_end", "task": "4ec8de5_1", "step": 4, "calls": 1, "ext": 0, "new_apps": 0, "t": 17189601.73}
+{"ev": "step_done", "task": "4ec8de5_1", "step": 4, "t": 17189601.74}
+{"ev": "model_start", "task": "4ec8de5_1", "step": 5, "t": 17189601.74}
+{"ev": "model_end", "task": "4ec8de5_1", "step": 5, "read": 6785, "written": 104, "cached": 6478, "t": 17189648.57}
+{"ev": "exec_start", "task": "4ec8de5_1", "step": 5, "t": 17189648.57}
+{"ev": "exec_end", "task": "4ec8de5_1", "step": 5, "calls": 0, "ext": 0, "new_apps": 0, "t": 17189648.59}
+{"ev": "step_done", "task": "4ec8de5_1", "step": 5, "t": 17189648.6}
+{"ev": "model_start", "task": "4ec8de5_1", "step": 6, "t": 17189648.6}
+{"ev": "model_end", "task": "530b157_1", "step": 19, "read": 11794, "written": 243, "cached": 11239, "t": 17189662.53}
+{"ev": "exec_start", "task": "530b157_1", "step": 19, "t": 17189662.53}
+{"ev": "tool_wait", "task": "530b157_1", "step": 19, "s": 20.0, "t": 17189662.64}
+{"ev": "model_end", "task": "4ec8de5_1", "step": 6, "read": 6974, "written": 111, "cached": 6781, "t": 17189680.38}
+{"ev": "exec_start", "task": "4ec8de5_1", "step": 6, "t": 17189680.38}
+{"ev": "exec_end", "task": "4ec8de5_1", "step": 6, "calls": 0, "ext": 0, "new_apps": 0, "t": 17189680.38}
+{"ev": "step_done", "task": "4ec8de5_1", "step": 6, "t": 17189680.39}
+{"ev": "model_start", "task": "4ec8de5_1", "step": 7, "t": 17189680.39}
+{"ev": "exec_end", "task": "530b157_1", "step": 19, "calls": 1, "ext": 1, "new_apps": 0, "t": 17189682.64}
+{"ev": "step_done", "task": "530b157_1", "step": 19, "t": 17189682.65}
+{"ev": "model_start", "task": "530b157_1", "step": 20, "t": 17189682.65}
+{"ev": "model_end", "task": "4ec8de5_1", "step": 7, "read": 7111, "written": 78, "cached": 6970, "t": 17189724.46}
+{"ev": "exec_start", "task": "4ec8de5_1", "step": 7, "t": 17189724.46}
+{"ev": "tool_wait", "task": "4ec8de5_1", "step": 7, "s": 40.0, "t": 17189724.78}
+{"ev": "model_end", "task": "530b157_1", "step": 20, "read": 12070, "written": 207, "cached": 11790, "t": 17189757.35}
+{"ev": "exec_start", "task": "530b157_1", "step": 20, "t": 17189757.35}
+{"ev": "tool_wait", "task": "530b157_1", "step": 20, "s": 20.0, "t": 17189757.43}
+{"ev": "exec_end", "task": "4ec8de5_1", "step": 7, "calls": 1, "ext": 1, "new_apps": 1, "t": 17189764.78}
+{"ev": "step_done", "task": "4ec8de5_1", "step": 7, "t": 17189764.78}
+{"ev": "model_start", "task": "4ec8de5_1", "step": 8, "t": 17189764.78}
+{"ev": "exec_end", "task": "530b157_1", "step": 20, "calls": 1, "ext": 1, "new_apps": 0, "t": 17189777.44}
+{"ev": "step_done", "task": "530b157_1", "step": 20, "t": 17189777.44}
+{"ev": "model_start", "task": "530b157_1", "step": 21, "t": 17189777.44}
+{"ev": "model_end", "task": "4ec8de5_1", "step": 8, "read": 7219, "written": 67, "cached": 7107, "t": 17189796.86}
+{"ev": "exec_start", "task": "4ec8de5_1", "step": 8, "t": 17189796.86}
+{"ev": "tool_wait", "task": "4ec8de5_1", "step": 8, "s": 20.0, "t": 17189796.89}
+{"ev": "model_end", "task": "530b157_1", "step": 21, "read": 12313, "written": 48, "cached": 12066, "t": 17189802.72}
+{"ev": "exec_start", "task": "530b157_1", "step": 21, "t": 17189802.72}
+{"ev": "exec_end", "task": "530b157_1", "step": 21, "calls": 1, "ext": 0, "new_apps": 0, "t": 17189802.74}
+{"ev": "step_done", "task": "530b157_1", "step": 21, "t": 17189802.74}
+{"ev": "task_end", "task": "530b157_1", "stop": "complete_task", "finished": false, "steps": 21, "t": 17189803.38}
+{"ev": "boundary", "task": "530b157_1", "mode": 0, "stopped": false, "t": 17189803.53}
+{"ev": "started", "task": "b119b1f_1", "init_s": 3.37, "t": 17189808.12}
+{"ev": "model_start", "task": "b119b1f_1", "step": 1, "t": 17189808.12}
+{"ev": "exec_end", "task": "4ec8de5_1", "step": 8, "calls": 1, "ext": 1, "new_apps": 0, "t": 17189816.89}
+{"ev": "step_done", "task": "4ec8de5_1", "step": 8, "t": 17189816.91}
+{"ev": "model_start", "task": "4ec8de5_1", "step": 9, "t": 17189816.91}
+{"ev": "model_end", "task": "b119b1f_1", "step": 1, "read": 3420, "written": 42, "cached": 0, "t": 17189871.89}
+{"ev": "exec_start", "task": "b119b1f_1", "step": 1, "t": 17189871.89}
+{"ev": "exec_end", "task": "b119b1f_1", "step": 1, "calls": 1, "ext": 0, "new_apps": 0, "t": 17189871.93}
+{"ev": "step_done", "task": "b119b1f_1", "step": 1, "t": 17189871.95}
+{"ev": "model_start", "task": "b119b1f_1", "step": 2, "t": 17189871.95}
+{"ev": "model_end", "task": "4ec8de5_1", "step": 9, "read": 7312, "written": 83, "cached": 7215, "t": 17189929.09}
+{"ev": "exec_start", "task": "4ec8de5_1", "step": 9, "t": 17189929.09}
+{"ev": "exec_end", "task": "4ec8de5_1", "step": 9, "calls": 0, "ext": 0, "new_apps": 0, "t": 17189929.1}
+{"ev": "step_done", "task": "4ec8de5_1", "step": 9, "t": 17189929.12}
+{"ev": "model_start", "task": "4ec8de5_1", "step": 10, "t": 17189929.12}
+{"ev": "model_end", "task": "b119b1f_1", "step": 2, "read": 6133, "written": 73, "cached": 3416, "t": 17189946.17}
+{"ev": "exec_start", "task": "b119b1f_1", "step": 2, "t": 17189946.17}
+{"ev": "tool_wait", "task": "b119b1f_1", "step": 2, "s": 40.0, "t": 17189946.44}
+{"ev": "model_end", "task": "4ec8de5_1", "step": 10, "read": 7436, "written": 101, "cached": 7308, "t": 17189959.31}
+{"ev": "exec_start", "task": "4ec8de5_1", "step": 10, "t": 17189959.31}
+{"ev": "exec_end", "task": "4ec8de5_1", "step": 10, "calls": 0, "ext": 0, "new_apps": 0, "t": 17189959.32}
+{"ev": "step_done", "task": "4ec8de5_1", "step": 10, "t": 17189959.32}
+{"ev": "model_start", "task": "4ec8de5_1", "step": 11, "t": 17189959.32}
+{"ev": "model_end", "task": "4ec8de5_1", "step": 11, "read": 7642, "written": 95, "cached": 7432, "t": 17189982.99}
+{"ev": "exec_start", "task": "4ec8de5_1", "step": 11, "t": 17189982.99}
+{"ev": "tool_wait", "task": "4ec8de5_1", "step": 11, "s": 100.0, "t": 17189983.02}
+{"ev": "exec_end", "task": "b119b1f_1", "step": 2, "calls": 1, "ext": 1, "new_apps": 1, "t": 17189986.44}
+{"ev": "step_done", "task": "b119b1f_1", "step": 2, "t": 17189986.45}
+{"ev": "model_start", "task": "b119b1f_1", "step": 3, "t": 17189986.45}
+{"ev": "model_end", "task": "b119b1f_1", "step": 3, "read": 6305, "written": 89, "cached": 6129, "t": 17190007.06}
+{"ev": "exec_start", "task": "b119b1f_1", "step": 3, "t": 17190007.06}
+{"ev": "tool_wait", "task": "b119b1f_1", "step": 3, "s": 20.0, "t": 17190007.09}
+{"ev": "exec_end", "task": "b119b1f_1", "step": 3, "calls": 2, "ext": 1, "new_apps": 0, "t": 17190027.09}
+{"ev": "step_done", "task": "b119b1f_1", "step": 3, "t": 17190027.1}
+{"ev": "model_start", "task": "b119b1f_1", "step": 4, "t": 17190027.1}
+{"ev": "model_end", "task": "b119b1f_1", "step": 4, "read": 6536, "written": 48, "cached": 6301, "t": 17190041.11}
+{"ev": "exec_start", "task": "b119b1f_1", "step": 4, "t": 17190041.11}
+{"ev": "tool_wait", "task": "b119b1f_1", "step": 4, "s": 20.0, "t": 17190041.13}
+{"ev": "exec_end", "task": "b119b1f_1", "step": 4, "calls": 1, "ext": 1, "new_apps": 0, "t": 17190061.13}
+{"ev": "step_done", "task": "b119b1f_1", "step": 4, "t": 17190061.14}
+{"ev": "model_start", "task": "b119b1f_1", "step": 5, "t": 17190061.14}
+{"ev": "model_end", "task": "b119b1f_1", "step": 5, "read": 6694, "written": 53, "cached": 6532, "t": 17190076.13}
+{"ev": "exec_start", "task": "b119b1f_1", "step": 5, "t": 17190076.13}
+{"ev": "tool_wait", "task": "b119b1f_1", "step": 5, "s": 20.0, "t": 17190076.15}
+{"ev": "exec_end", "task": "4ec8de5_1", "step": 11, "calls": 5, "ext": 5, "new_apps": 0, "t": 17190083.02}
+{"ev": "step_done", "task": "4ec8de5_1", "step": 11, "t": 17190083.02}
+{"ev": "model_start", "task": "4ec8de5_1", "step": 12, "t": 17190083.02}
+{"ev": "exec_end", "task": "b119b1f_1", "step": 5, "calls": 1, "ext": 1, "new_apps": 0, "t": 17190096.15}
+{"ev": "step_done", "task": "b119b1f_1", "step": 5, "t": 17190096.17}
+{"ev": "model_start", "task": "b119b1f_1", "step": 6, "t": 17190096.17}
+{"ev": "model_end", "task": "4ec8de5_1", "step": 12, "read": 7761, "written": 90, "cached": 7638, "t": 17190115.08}
+{"ev": "exec_start", "task": "4ec8de5_1", "step": 12, "t": 17190115.08}
+{"ev": "exec_end", "task": "4ec8de5_1", "step": 12, "calls": 0, "ext": 0, "new_apps": 0, "t": 17190115.09}
+{"ev": "step_done", "task": "4ec8de5_1", "step": 12, "t": 17190115.1}
+{"ev": "model_start", "task": "4ec8de5_1", "step": 13, "t": 17190115.1}
+{"ev": "model_end", "task": "b119b1f_1", "step": 6, "read": 6785, "written": 68, "cached": 6690, "t": 17190128.49}
+{"ev": "exec_start", "task": "b119b1f_1", "step": 6, "t": 17190128.49}
+{"ev": "tool_wait", "task": "b119b1f_1", "step": 6, "s": 20.0, "t": 17190128.52}
+{"ev": "exec_end", "task": "b119b1f_1", "step": 6, "calls": 1, "ext": 1, "new_apps": 0, "t": 17190148.52}
+{"ev": "step_done", "task": "b119b1f_1", "step": 6, "t": 17190148.52}
+{"ev": "model_start", "task": "b119b1f_1", "step": 7, "t": 17190148.52}
+{"ev": "model_end", "task": "4ec8de5_1", "step": 13, "read": 7884, "written": 174, "cached": 7757, "t": 17190169.49}
+{"ev": "exec_start", "task": "4ec8de5_1", "step": 13, "t": 17190169.49}
+{"ev": "exec_end", "task": "4ec8de5_1", "step": 13, "calls": 0, "ext": 0, "new_apps": 0, "t": 17190169.5}
+{"ev": "step_done", "task": "4ec8de5_1", "step": 13, "t": 17190169.51}
+{"ev": "model_start", "task": "4ec8de5_1", "step": 14, "t": 17190169.51}
+{"ev": "model_end", "task": "4ec8de5_1", "step": 14, "read": 8093, "written": 59, "cached": 7880, "t": 17190196.16}
+{"ev": "exec_start", "task": "4ec8de5_1", "step": 14, "t": 17190196.16}
+{"ev": "tool_wait", "task": "4ec8de5_1", "step": 14, "s": 20.0, "t": 17190196.2}
+{"ev": "model_end", "task": "b119b1f_1", "step": 7, "read": 6963, "written": 128, "cached": 6781, "t": 17190199.64}
+{"ev": "exec_start", "task": "b119b1f_1", "step": 7, "t": 17190199.64}
+{"ev": "tool_wait", "task": "b119b1f_1", "step": 7, "s": 120.0, "t": 17190199.69}
+{"ev": "exec_end", "task": "4ec8de5_1", "step": 14, "calls": 1, "ext": 1, "new_apps": 0, "t": 17190216.2}
+{"ev": "step_done", "task": "4ec8de5_1", "step": 14, "t": 17190216.2}
+{"ev": "model_start", "task": "4ec8de5_1", "step": 15, "t": 17190216.2}
+{"ev": "model_end", "task": "4ec8de5_1", "step": 15, "read": 8178, "written": 83, "cached": 8089, "t": 17190238.35}
+{"ev": "exec_start", "task": "4ec8de5_1", "step": 15, "t": 17190238.36}
+{"ev": "exec_end", "task": "4ec8de5_1", "step": 15, "calls": 0, "ext": 0, "new_apps": 0, "t": 17190238.36}
+{"ev": "step_done", "task": "4ec8de5_1", "step": 15, "t": 17190238.37}
+{"ev": "model_start", "task": "4ec8de5_1", "step": 16, "t": 17190238.37}
+{"ev": "model_end", "task": "4ec8de5_1", "step": 16, "read": 8297, "written": 94, "cached": 8174, "t": 17190262.08}
+{"ev": "exec_start", "task": "4ec8de5_1", "step": 16, "t": 17190262.08}
+{"ev": "tool_wait", "task": "4ec8de5_1", "step": 16, "s": 100.0, "t": 17190262.12}
+{"ev": "exec_end", "task": "b119b1f_1", "step": 7, "calls": 6, "ext": 6, "new_apps": 0, "t": 17190319.69}
+{"ev": "step_done", "task": "b119b1f_1", "step": 7, "t": 17190319.7}
+{"ev": "model_start", "task": "b119b1f_1", "step": 8, "t": 17190319.7}
+{"ev": "model_end", "task": "b119b1f_1", "step": 8, "read": 7131, "written": 70, "cached": 6959, "t": 17190339.44}
+{"ev": "exec_start", "task": "b119b1f_1", "step": 8, "t": 17190339.44}
+{"ev": "tool_wait", "task": "b119b1f_1", "step": 8, "s": 40.0, "t": 17190339.47}
+{"ev": "exec_end", "task": "4ec8de5_1", "step": 16, "calls": 5, "ext": 5, "new_apps": 0, "t": 17190362.12}
+{"ev": "step_done", "task": "4ec8de5_1", "step": 16, "t": 17190362.12}
+{"ev": "model_start", "task": "4ec8de5_1", "step": 17, "t": 17190362.12}
+{"ev": "exec_end", "task": "b119b1f_1", "step": 8, "calls": 2, "ext": 2, "new_apps": 0, "t": 17190379.48}
+{"ev": "step_done", "task": "b119b1f_1", "step": 8, "t": 17190379.48}
+{"ev": "model_start", "task": "b119b1f_1", "step": 9, "t": 17190379.48}
+{"ev": "model_end", "task": "b119b1f_1", "step": 9, "read": 7316, "written": 71, "cached": 7127, "t": 17190407.96}
+{"ev": "exec_start", "task": "b119b1f_1", "step": 9, "t": 17190407.96}
+{"ev": "tool_wait", "task": "b119b1f_1", "step": 9, "s": 40.0, "t": 17190408.0}
+{"ev": "model_end", "task": "4ec8de5_1", "step": 17, "read": 8415, "written": 174, "cached": 8293, "t": 17190415.24}
+{"ev": "exec_start", "task": "4ec8de5_1", "step": 17, "t": 17190415.24}
+{"ev": "exec_end", "task": "4ec8de5_1", "step": 17, "calls": 0, "ext": 0, "new_apps": 0, "t": 17190415.26}
+{"ev": "step_done", "task": "4ec8de5_1", "step": 17, "t": 17190415.27}
+{"ev": "model_start", "task": "4ec8de5_1", "step": 18, "t": 17190415.27}
+{"ev": "model_end", "task": "4ec8de5_1", "step": 18, "read": 8624, "written": 77, "cached": 8411, "t": 17190437.46}
+{"ev": "exec_start", "task": "4ec8de5_1", "step": 18, "t": 17190437.47}
+{"ev": "exec_end", "task": "4ec8de5_1", "step": 18, "calls": 0, "ext": 0, "new_apps": 0, "t": 17190437.47}
+{"ev": "step_done", "task": "4ec8de5_1", "step": 18, "t": 17190437.48}
+{"ev": "model_start", "task": "4ec8de5_1", "step": 19, "t": 17190437.48}
+{"ev": "exec_end", "task": "b119b1f_1", "step": 9, "calls": 2, "ext": 2, "new_apps": 0, "t": 17190448.0}
+{"ev": "step_done", "task": "b119b1f_1", "step": 9, "t": 17190448.01}
+{"ev": "model_start", "task": "b119b1f_1", "step": 10, "t": 17190448.01}
+{"ev": "model_end", "task": "4ec8de5_1", "step": 19, "read": 8737, "written": 44, "cached": 8620, "t": 17190457.88}
+{"ev": "exec_start", "task": "4ec8de5_1", "step": 19, "t": 17190457.88}
+{"ev": "exec_end", "task": "4ec8de5_1", "step": 19, "calls": 1, "ext": 0, "new_apps": 0, "t": 17190457.92}
+{"ev": "step_done", "task": "4ec8de5_1", "step": 19, "t": 17190457.93}
+{"ev": "task_end", "task": "4ec8de5_1", "stop": "complete_task", "finished": false, "steps": 19, "t": 17190458.08}
+{"ev": "boundary", "task": "4ec8de5_1", "mode": 0, "stopped": false, "t": 17190458.16}
+{"ev": "started", "task": "d4e9306_1", "init_s": 3.06, "t": 17190462.32}
+{"ev": "model_start", "task": "d4e9306_1", "step": 1, "t": 17190462.32}
+{"ev": "model_end", "task": "b119b1f_1", "step": 10, "read": 7496, "written": 69, "cached": 7312, "t": 17190520.31}
+{"ev": "exec_start", "task": "b119b1f_1", "step": 10, "t": 17190520.31}
+{"ev": "tool_wait", "task": "b119b1f_1", "step": 10, "s": 40.0, "t": 17190520.38}
+{"ev": "model_end", "task": "d4e9306_1", "step": 1, "read": 3417, "written": 77, "cached": 0, "t": 17190525.42}
+{"ev": "exec_start", "task": "d4e9306_1", "step": 1, "t": 17190525.42}
+{"ev": "exec_end", "task": "d4e9306_1", "step": 1, "calls": 1, "ext": 0, "new_apps": 0, "t": 17190525.46}
+{"ev": "step_done", "task": "d4e9306_1", "step": 1, "t": 17190525.48}
+{"ev": "model_start", "task": "d4e9306_1", "step": 2, "t": 17190525.48}
+{"ev": "exec_end", "task": "b119b1f_1", "step": 10, "calls": 2, "ext": 2, "new_apps": 0, "t": 17190560.38}
+{"ev": "step_done", "task": "b119b1f_1", "step": 10, "t": 17190560.38}
+{"ev": "model_start", "task": "b119b1f_1", "step": 11, "t": 17190560.38}
+{"ev": "model_end", "task": "b119b1f_1", "step": 11, "read": 7678, "written": 70, "cached": 7492, "t": 17190595.81}
+{"ev": "exec_start", "task": "b119b1f_1", "step": 11, "t": 17190595.81}
+{"ev": "tool_wait", "task": "b119b1f_1", "step": 11, "s": 40.0, "t": 17190595.83}
+{"ev": "model_end", "task": "d4e9306_1", "step": 2, "read": 6165, "written": 87, "cached": 3413, "t": 17190598.5}
+{"ev": "exec_start", "task": "d4e9306_1", "step": 2, "t": 17190598.5}
+{"ev": "exec_end", "task": "d4e9306_1", "step": 2, "calls": 1, "ext": 0, "new_apps": 0, "t": 17190598.53}
+{"ev": "step_done", "task": "d4e9306_1", "step": 2, "t": 17190598.54}
+{"ev": "model_start", "task": "d4e9306_1", "step": 3, "t": 17190598.54}
+{"ev": "model_end", "task": "d4e9306_1", "step": 3, "read": 6758, "written": 79, "cached": 6161, "t": 17190624.29}
+{"ev": "exec_start", "task": "d4e9306_1", "step": 3, "t": 17190624.29}
+{"ev": "exec_end", "task": "d4e9306_1", "step": 3, "calls": 1, "ext": 0, "new_apps": 0, "t": 17190624.32}
+{"ev": "step_done", "task": "d4e9306_1", "step": 3, "t": 17190624.32}
+{"ev": "model_start", "task": "d4e9306_1", "step": 4, "t": 17190624.32}
+{"ev": "exec_end", "task": "b119b1f_1", "step": 11, "calls": 2, "ext": 2, "new_apps": 0, "t": 17190635.83}
+{"ev": "step_done", "task": "b119b1f_1", "step": 11, "t": 17190635.84}
+{"ev": "model_start", "task": "b119b1f_1", "step": 12, "t": 17190635.84}
+{"ev": "model_end", "task": "b119b1f_1", "step": 12, "read": 7857, "written": 33, "cached": 7674, "t": 17190653.9}
+{"ev": "exec_start", "task": "b119b1f_1", "step": 12, "t": 17190653.9}
+{"ev": "exec_end", "task": "b119b1f_1", "step": 12, "calls": 1, "ext": 0, "new_apps": 0, "t": 17190653.93}
+{"ev": "step_done", "task": "b119b1f_1", "step": 12, "t": 17190653.93}
+{"ev": "task_end", "task": "b119b1f_1", "stop": "complete_task", "finished": false, "steps": 12, "t": 17190654.15}
+{"ev": "boundary", "task": "b119b1f_1", "mode": 0, "stopped": false, "t": 17190654.25}
+{"ev": "model_end", "task": "d4e9306_1", "step": 4, "read": 7391, "written": 134, "cached": 6754, "t": 17190673.48}
+{"ev": "exec_start", "task": "d4e9306_1", "step": 4, "t": 17190673.48}
+{"ev": "tool_wait", "task": "d4e9306_1", "step": 4, "s": 40.0, "t": 17190673.65}
+{"ev": "exec_end", "task": "d4e9306_1", "step": 4, "calls": 2, "ext": 1, "new_apps": 1, "t": 17190713.65}
+{"ev": "step_done", "task": "d4e9306_1", "step": 4, "t": 17190713.66}
+{"ev": "model_start", "task": "d4e9306_1", "step": 5, "t": 17190713.66}
+{"ev": "model_end", "task": "d4e9306_1", "step": 5, "read": 7553, "written": 183, "cached": 7387, "t": 17190755.48}
+{"ev": "exec_start", "task": "d4e9306_1", "step": 5, "t": 17190755.48}
+{"ev": "tool_wait", "task": "d4e9306_1", "step": 5, "s": 40.0, "t": 17190755.54}
+{"ev": "exec_end", "task": "d4e9306_1", "step": 5, "calls": 2, "ext": 2, "new_apps": 0, "t": 17190795.54}
+{"ev": "step_done", "task": "d4e9306_1", "step": 5, "t": 17190795.55}
+{"ev": "model_start", "task": "d4e9306_1", "step": 6, "t": 17190795.55}
+{"ev": "model_end", "task": "d4e9306_1", "step": 6, "read": 7838, "written": 48, "cached": 7549, "t": 17190810.94}
+{"ev": "exec_start", "task": "d4e9306_1", "step": 6, "t": 17190810.94}
+{"ev": "tool_wait", "task": "d4e9306_1", "step": 6, "s": 20.0, "t": 17190810.96}
+{"ev": "exec_end", "task": "d4e9306_1", "step": 6, "calls": 1, "ext": 1, "new_apps": 0, "t": 17190830.96}
+{"ev": "step_done", "task": "d4e9306_1", "step": 6, "t": 17190830.96}
+{"ev": "model_start", "task": "d4e9306_1", "step": 7, "t": 17190830.96}
+{"ev": "model_end", "task": "d4e9306_1", "step": 7, "read": 7974, "written": 91, "cached": 7834, "t": 17190854.52}
+{"ev": "exec_start", "task": "d4e9306_1", "step": 7, "t": 17190854.52}
+{"ev": "exec_end", "task": "d4e9306_1", "step": 7, "calls": 1, "ext": 0, "new_apps": 0, "t": 17190854.54}
+{"ev": "step_done", "task": "d4e9306_1", "step": 7, "t": 17190854.55}
+{"ev": "model_start", "task": "d4e9306_1", "step": 8, "t": 17190854.55}
+{"ev": "model_end", "task": "d4e9306_1", "step": 8, "read": 8291, "written": 141, "cached": 7970, "t": 17190890.01}
+{"ev": "exec_start", "task": "d4e9306_1", "step": 8, "t": 17190890.01}
+{"ev": "tool_wait", "task": "d4e9306_1", "step": 8, "s": 380.0, "t": 17190890.19}
+{"ev": "outage", "task": "d4e9306_1", "step": 7, "resume": false, "t": 17191115.4}
+{"ev": "run_start", "parts": ["A1", "A2"], "k": 2, "n": 1, "tool_L": 20.0, "tool_C": 20.0, "crash": {}, "ids": ["50e1ac9_1", "fac291d_1", "530b157_1", "4ec8de5_1", "b119b1f_1", "d4e9306_1"], "max_steps": 50, "max_tokens": 1024, "engine": "llama.cpp 808d1fe llama-server -t 4 -c 98304 --parallel 3 --cache-ram 0 --jinja --reasoning off (\u5e2d 32768); Qwen3.5-4B-Q4_K_M; CPU 4 cores", "prompt": "instructions.txt", "t": 17191115.4}
+{"ev": "human_wait", "kind": "G", "task": null, "t": 17191115.4}
+{"ev": "started", "task": "d4e9306_1", "init_s": 3.16, "t": 17191119.74}
+{"ev": "model_start", "task": "d4e9306_1", "step": 1, "t": 17191119.74}
+{"ev": "model_end", "task": "d4e9306_1", "step": 1, "read": 3417, "written": 50, "cached": 0, "t": 17191171.63}
+{"ev": "exec_start", "task": "d4e9306_1", "step": 1, "t": 17191171.63}
+{"ev": "exec_end", "task": "d4e9306_1", "step": 1, "calls": 1, "ext": 0, "new_apps": 0, "t": 17191171.68}
+{"ev": "step_done", "task": "d4e9306_1", "step": 1, "t": 17191171.69}
+{"ev": "model_start", "task": "d4e9306_1", "step": 2, "t": 17191171.69}
+{"ev": "model_end", "task": "d4e9306_1", "step": 2, "read": 6138, "written": 70, "cached": 3413, "t": 17191226.94}
+{"ev": "exec_start", "task": "d4e9306_1", "step": 2, "t": 17191226.94}
+{"ev": "exec_end", "task": "d4e9306_1", "step": 2, "calls": 0, "ext": 0, "new_apps": 0, "t": 17191226.94}
+{"ev": "step_done", "task": "d4e9306_1", "step": 2, "t": 17191226.95}
+{"ev": "model_start", "task": "d4e9306_1", "step": 3, "t": 17191226.95}
+{"ev": "model_end", "task": "d4e9306_1", "step": 3, "read": 6287, "written": 121, "cached": 6134, "t": 17191252.99}
+{"ev": "exec_start", "task": "d4e9306_1", "step": 3, "t": 17191252.99}
+{"ev": "tool_wait", "task": "d4e9306_1", "step": 3, "s": 40.0, "t": 17191253.15}
+{"ev": "exec_end", "task": "d4e9306_1", "step": 3, "calls": 2, "ext": 1, "new_apps": 1, "t": 17191293.15}
+{"ev": "step_done", "task": "d4e9306_1", "step": 3, "t": 17191293.15}
+{"ev": "model_start", "task": "d4e9306_1", "step": 4, "t": 17191293.15}
+{"ev": "model_end", "task": "d4e9306_1", "step": 4, "read": 6546, "written": 79, "cached": 6283, "t": 17191312.75}
+{"ev": "exec_start", "task": "d4e9306_1", "step": 4, "t": 17191312.76}
+{"ev": "tool_wait", "task": "d4e9306_1", "step": 4, "s": 20.0, "t": 17191312.78}
+{"ev": "exec_end", "task": "d4e9306_1", "step": 4, "calls": 1, "ext": 1, "new_apps": 0, "t": 17191332.78}
+{"ev": "step_done", "task": "d4e9306_1", "step": 4, "t": 17191332.79}
+{"ev": "model_start", "task": "d4e9306_1", "step": 5, "t": 17191332.79}
+{"ev": "model_end", "task": "d4e9306_1", "step": 5, "read": 7173, "written": 84, "cached": 6542, "t": 17191361.55}
+{"ev": "exec_start", "task": "d4e9306_1", "step": 5, "t": 17191361.55}
+{"ev": "tool_wait", "task": "d4e9306_1", "step": 5, "s": 20.0, "t": 17191361.58}
+{"ev": "exec_end", "task": "d4e9306_1", "step": 5, "calls": 1, "ext": 1, "new_apps": 0, "t": 17191381.58}
+{"ev": "step_done", "task": "d4e9306_1", "step": 5, "t": 17191381.59}
+{"ev": "model_start", "task": "d4e9306_1", "step": 6, "t": 17191381.59}
+{"ev": "model_end", "task": "d4e9306_1", "step": 6, "read": 8306, "written": 105, "cached": 7169, "t": 17191424.49}
+{"ev": "exec_start", "task": "d4e9306_1", "step": 6, "t": 17191424.49}
+{"ev": "exec_end", "task": "d4e9306_1", "step": 6, "calls": 0, "ext": 0, "new_apps": 0, "t": 17191424.5}
+{"ev": "step_done", "task": "d4e9306_1", "step": 6, "t": 17191424.5}
+{"ev": "model_start", "task": "d4e9306_1", "step": 7, "t": 17191424.5}
+{"ev": "model_end", "task": "d4e9306_1", "step": 7, "read": 8448, "written": 75, "cached": 8302, "t": 17191444.08}
+{"ev": "exec_start", "task": "d4e9306_1", "step": 7, "t": 17191444.08}
+{"ev": "exec_end", "task": "d4e9306_1", "step": 7, "calls": 0, "ext": 0, "new_apps": 0, "t": 17191444.09}
+{"ev": "step_done", "task": "d4e9306_1", "step": 7, "t": 17191444.1}
+{"ev": "model_start", "task": "d4e9306_1", "step": 8, "t": 17191444.1}
+{"ev": "model_end", "task": "d4e9306_1", "step": 8, "read": 8577, "written": 116, "cached": 8444, "t": 17191472.6}
+{"ev": "exec_start", "task": "d4e9306_1", "step": 8, "t": 17191472.6}
+{"ev": "tool_wait", "task": "d4e9306_1", "step": 8, "s": 220.0, "t": 17191472.73}
+{"ev": "outage", "task": "d4e9306_1", "step": 7, "resume": false, "t": 17191523.4}
+{"ev": "run_start", "parts": ["A1", "A2"], "k": 2, "n": 1, "tool_L": 20.0, "tool_C": 20.0, "crash": {}, "ids": ["50e1ac9_1", "fac291d_1", "530b157_1", "4ec8de5_1", "b119b1f_1", "d4e9306_1"], "max_steps": 50, "max_tokens": 1024, "engine": "llama.cpp 808d1fe llama-server -t 4 -c 98304 --parallel 3 --cache-ram 0 --jinja --reasoning off (\u5e2d 32768); Qwen3.5-4B-Q4_K_M; CPU 4 cores", "prompt": "instructions.txt", "t": 17191523.41}
+{"ev": "human_wait", "kind": "G", "task": null, "t": 17191523.41}
+{"ev": "started", "task": "d4e9306_1", "init_s": 2.99, "t": 17191527.57}
+{"ev": "model_start", "task": "d4e9306_1", "step": 1, "t": 17191527.57}
+{"ev": "model_end", "task": "d4e9306_1", "step": 1, "cache_hit": false, "read": 3417, "written": 50, "cached": 0, "t": 17191578.77}
+{"ev": "exec_start", "task": "d4e9306_1", "step": 1, "t": 17191578.77}
+{"ev": "exec_end", "task": "d4e9306_1", "step": 1, "calls": 1, "ext": 0, "new_apps": 0, "t": 17191578.81}
+{"ev": "step_done", "task": "d4e9306_1", "step": 1, "t": 17191578.83}
+{"ev": "model_start", "task": "d4e9306_1", "step": 2, "t": 17191578.83}
+{"ev": "model_end", "task": "d4e9306_1", "step": 2, "cache_hit": false, "read": 6138, "written": 70, "cached": 3413, "t": 17191633.08}
+{"ev": "exec_start", "task": "d4e9306_1", "step": 2, "t": 17191633.08}
+{"ev": "exec_end", "task": "d4e9306_1", "step": 2, "calls": 0, "ext": 0, "new_apps": 0, "t": 17191633.08}
+{"ev": "step_done", "task": "d4e9306_1", "step": 2, "t": 17191633.09}
+{"ev": "model_start", "task": "d4e9306_1", "step": 3, "t": 17191633.09}
+{"ev": "model_end", "task": "d4e9306_1", "step": 3, "cache_hit": false, "read": 6287, "written": 121, "cached": 6134, "t": 17191659.08}
+{"ev": "exec_start", "task": "d4e9306_1", "step": 3, "t": 17191659.08}
+{"ev": "tool_wait", "task": "d4e9306_1", "step": 3, "s": 40.0, "t": 17191659.25}
+{"ev": "exec_end", "task": "d4e9306_1", "step": 3, "calls": 2, "ext": 1, "new_apps": 1, "t": 17191699.25}
+{"ev": "step_done", "task": "d4e9306_1", "step": 3, "t": 17191699.26}
+{"ev": "model_start", "task": "d4e9306_1", "step": 4, "t": 17191699.26}
+{"ev": "model_end", "task": "d4e9306_1", "step": 4, "cache_hit": false, "read": 6546, "written": 79, "cached": 6283, "t": 17191719.42}
+{"ev": "exec_start", "task": "d4e9306_1", "step": 4, "t": 17191719.42}
+{"ev": "tool_wait", "task": "d4e9306_1", "step": 4, "s": 20.0, "t": 17191719.44}
+{"ev": "exec_end", "task": "d4e9306_1", "step": 4, "calls": 1, "ext": 1, "new_apps": 0, "t": 17191739.44}
+{"ev": "step_done", "task": "d4e9306_1", "step": 4, "t": 17191739.45}
+{"ev": "model_start", "task": "d4e9306_1", "step": 5, "t": 17191739.45}
+{"ev": "model_end", "task": "d4e9306_1", "step": 5, "cache_hit": false, "read": 7173, "written": 84, "cached": 6542, "t": 17191768.6}
+{"ev": "exec_start", "task": "d4e9306_1", "step": 5, "t": 17191768.6}
+{"ev": "tool_wait", "task": "d4e9306_1", "step": 5, "s": 20.0, "t": 17191768.63}
+{"ev": "exec_end", "task": "d4e9306_1", "step": 5, "calls": 1, "ext": 1, "new_apps": 0, "t": 17191788.63}
+{"ev": "step_done", "task": "d4e9306_1", "step": 5, "t": 17191788.64}
+{"ev": "model_start", "task": "d4e9306_1", "step": 6, "t": 17191788.64}
+{"ev": "model_end", "task": "d4e9306_1", "step": 6, "cache_hit": false, "read": 8306, "written": 105, "cached": 7169, "t": 17191830.8}
+{"ev": "exec_start", "task": "d4e9306_1", "step": 6, "t": 17191830.8}
+{"ev": "exec_end", "task": "d4e9306_1", "step": 6, "calls": 0, "ext": 0, "new_apps": 0, "t": 17191830.81}
+{"ev": "step_done", "task": "d4e9306_1", "step": 6, "t": 17191830.82}
+{"ev": "model_start", "task": "d4e9306_1", "step": 7, "t": 17191830.82}
+{"ev": "model_end", "task": "d4e9306_1", "step": 7, "cache_hit": false, "read": 8448, "written": 75, "cached": 8302, "t": 17191850.77}
+{"ev": "exec_start", "task": "d4e9306_1", "step": 7, "t": 17191850.77}
+{"ev": "exec_end", "task": "d4e9306_1", "step": 7, "calls": 0, "ext": 0, "new_apps": 0, "t": 17191850.78}
+{"ev": "step_done", "task": "d4e9306_1", "step": 7, "t": 17191850.78}
+{"ev": "model_start", "task": "d4e9306_1", "step": 8, "t": 17191850.78}
+{"ev": "model_end", "task": "d4e9306_1", "step": 8, "cache_hit": false, "read": 8577, "written": 116, "cached": 8444, "t": 17191880.24}
+{"ev": "exec_start", "task": "d4e9306_1", "step": 8, "t": 17191880.24}
+{"ev": "tool_wait", "task": "d4e9306_1", "step": 8, "s": 220.0, "t": 17191880.37}

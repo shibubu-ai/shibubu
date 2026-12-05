@@ -1,0 +1,28 @@
+{
+ "owner": "implementer 6b",
+ "records_bench_prefix": "AppWorld",
+ "required_actual": [
+  "ctx",
+  "threads",
+  "gen_timeout",
+  "max_tokens"
+ ],
+ "compatible_hashes": [],
+ "settings": {
+  "llama_cpp_commit": "808d1fe",
+  "model_file": "Qwen3.5-4B-Q4_K_M.gguf",
+  "model_sha256": null,
+  "ctx": 32768,
+  "threads": 4,
+  "gen_timeout": 600,
+  "max_tokens": 1024,
+  "server_flags": "--cache-ram 1024",
+  "temperature": 0,
+  "max_turns": 50,
+  "reply_cache": false,
+  "scorer": "AppWorld 公式 evaluate (全テスト通過)",
+  "scorer_commit": null,
+  "arm_version": null
+ },
+ "note": "aw_runner21_test_normal.sh の「凍らせた設定」から。"
+}

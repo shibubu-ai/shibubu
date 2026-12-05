@@ -1,0 +1,5 @@
+runs/*/tasks/*/ck/
+runs/*/tasks/*/ns.pkl
+runs/*/tasks/*/state.json
+runs/*/tasks/*/plan.txt
+runs/*/worker_*.err

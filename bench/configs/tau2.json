@@ -1,0 +1,26 @@
+{
+ "owner": "runner 65",
+ "records_bench_prefix": "τ²",
+ "required_actual": [
+  "ctx",
+  "threads",
+  "gen_timeout",
+  "max_tokens"
+ ],
+ "compatible_hashes": [],
+ "settings": {
+  "llama_cpp_commit": "808d1fe",
+  "model_file": "Qwen3.5-4B-Q4_K_M.gguf",
+  "model_sha256": null,
+  "ctx": null,
+  "threads": null,
+  "gen_timeout": null,
+  "max_tokens": null,
+  "server_flags": null,
+  "user_simulator": null,
+  "scorer": "τ²-bench 公式",
+  "scorer_commit": null,
+  "arm_version": null
+ },
+ "note": "持ち主 (runner 65) が埋める。null の項目は照合しないが、required_actual は毎回記録する。"
+}

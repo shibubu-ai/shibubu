@@ -1,0 +1,4 @@
+pair0 text doc  910 tok  ok 13/20  insert 1719.6 ms  question 269.0 ms  answer 135.0 ms  total-to-answer 2123.6 ms
+pair0 kv   doc  910 tok  ok  7/20  insert   20.5 ms  question 354.6 ms  answer 182.7 ms  total-to-answer  557.8 ms
+pair1 text doc  915 tok  ok 15/20  insert 1700.5 ms  question 247.1 ms  answer 128.1 ms  total-to-answer 2075.7 ms
+pair1 kv   doc  915 tok  ok 12/20  insert   19.8 ms  question 330.7 ms  answer 157.3 ms  total-to-answer  507.7 ms

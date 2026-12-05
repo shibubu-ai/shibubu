@@ -1,0 +1,10 @@
+What is the port of the mailer service? Answer with the value only.
+What is the version of the billing service? Answer with the value only.
+What is the owner of the auth service? Answer with the value only.
+What is the version of the billing service? Answer with the value only.
+What is the version of the storage service? Answer with the value only.
+What is the port of the auth service? Answer with the value only.
+What is the port of the search service? Answer with the value only.
+What is the version of the mailer service? Answer with the value only.
+What is the version of the auth service? Answer with the value only.
+What is the version of the storage service? Answer with the value only.

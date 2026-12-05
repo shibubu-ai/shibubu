@@ -1,0 +1,13 @@
+short text doc  184 tok  ok 10/10  insert  279.1 ms  question  71.5 ms  answer 106.9 ms  total-to-answer  457.4 ms
+short kv   doc  184 tok  ok 10/10  insert    4.1 ms  question 149.5 ms  answer 109.9 ms  total-to-answer  263.5 ms
+long  text doc  897 tok  ok  4/10  insert 1707.0 ms  question 232.2 ms  answer 116.6 ms  total-to-answer 2055.8 ms
+long  kv   doc  897 tok  ok  9/10  insert   20.4 ms  question 330.2 ms  answer 145.6 ms  total-to-answer  496.2 ms
+long0 text doc  913 tok  ok 10/20  insert 1741.0 ms  question 250.4 ms  answer 147.7 ms  total-to-answer 2139.0 ms
+long0 kv   doc  913 tok  ok 14/20  insert   19.6 ms  question 343.8 ms  answer 172.6 ms  total-to-answer  535.9 ms
+long1 text doc  900 tok  ok  8/20  insert 1739.6 ms  question 234.3 ms  answer 153.5 ms  total-to-answer 2127.3 ms
+long1 kv   doc  900 tok  ok 11/20  insert   19.4 ms  question 323.0 ms  answer 164.1 ms  total-to-answer  506.5 ms
+long2 text doc  907 tok  ok 13/20  insert 1746.4 ms  question 253.3 ms  answer 149.7 ms  total-to-answer 2149.4 ms
+long2 kv   doc  907 tok  ok 14/20  insert   20.1 ms  question 342.4 ms  answer 148.2 ms  total-to-answer  510.7 ms
+long0c text doc  913 tok  ok 10/20  insert 1748.5 ms  question 247.6 ms  answer 145.7 ms  total-to-answer 2141.8 ms
+long0c kv   doc  913 tok  ok 14/20  insert   19.6 ms  question 335.2 ms  answer 177.4 ms  total-to-answer  532.3 ms
+long0c none doc  913 tok  ok  0/20  insert    0.0 ms  question  52.5 ms  answer 136.9 ms  total-to-answer  189.4 ms

@@ -1,0 +1,10 @@
+{"t": 0, "goal": "spec", "task": "A", "to": "run"}
+{"t": 0, "goal": "spec", "task": "B", "to": "run"}
+{"t": 600, "goal": "spec", "task": "A", "to": "tool", "reason": 2}
+{"t": 900, "goal": "spec", "task": "B", "to": "idle", "reason": 1}
+{"t": 1500, "goal": "spec", "task": "A", "to": "run"}
+{"t": 1800, "goal": "spec", "task": "A", "to": "human", "reason": 3, "marked": false}
+{"t": 2400, "goal": "spec", "task": "B", "to": "run"}
+{"t": 3000, "goal": "spec", "task": "A", "to": "run"}
+{"t": 3600, "goal": "spec", "task": "A", "to": "done"}
+{"t": 3600, "goal": "spec", "task": "B", "to": "done"}

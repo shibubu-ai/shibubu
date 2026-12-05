@@ -1,0 +1,60 @@
+{"mode": "text", "q": "What is the version of the feed service? Answer with the value only.", "doc_tok": 913, "insert_ms": 1954.1, "suffix_ms": 314.0, "gen_ms": 263.3, "answer": "8.14.37"}
+{"mode": "kv", "q": "What is the version of the feed service? Answer with the value only.", "doc_tok": 913, "insert_ms": 22.0, "suffix_ms": 349.7, "gen_ms": 240.3, "answer": "6.14.37"}
+{"mode": "none", "q": "What is the version of the feed service? Answer with the value only.", "doc_tok": 913, "insert_ms": 0.0, "suffix_ms": 53.3, "gen_ms": 65.9, "answer": "1.0"}
+{"mode": "text", "q": "What is the version of the media service? Answer with the value only.", "doc_tok": 913, "insert_ms": 1713.8, "suffix_ms": 270.4, "gen_ms": 251.4, "answer": "8.15.30"}
+{"mode": "kv", "q": "What is the version of the media service? Answer with the value only.", "doc_tok": 913, "insert_ms": 21.5, "suffix_ms": 353.5, "gen_ms": 309.4, "answer": "9.15.22"}
+{"mode": "none", "q": "What is the version of the media service? Answer with the value only.", "doc_tok": 913, "insert_ms": 0.0, "suffix_ms": 54.1, "gen_ms": 58.4, "answer": "1.0"}
+{"mode": "text", "q": "What is the owner of the import service? Answer with the value only.", "doc_tok": 913, "insert_ms": 1748.0, "suffix_ms": 211.4, "gen_ms": 97.4, "answer": "Okafor"}
+{"mode": "kv", "q": "What is the owner of the import service? Answer with the value only.", "doc_tok": 913, "insert_ms": 16.5, "suffix_ms": 360.5, "gen_ms": 118.7, "answer": "Okafor"}
+{"mode": "none", "q": "What is the owner of the import service? Answer with the value only.", "doc_tok": 913, "insert_ms": 0.0, "suffix_ms": 58.7, "gen_ms": 197.5, "answer": "The owner of the import service is \"root\"."}
+{"mode": "text", "q": "What is the port of the gateway service? Answer with the value only.", "doc_tok": 913, "insert_ms": 1720.1, "suffix_ms": 235.8, "gen_ms": 138.4, "answer": "7266"}
+{"mode": "kv", "q": "What is the port of the gateway service? Answer with the value only.", "doc_tok": 913, "insert_ms": 15.6, "suffix_ms": 300.9, "gen_ms": 127.8, "answer": "7266"}
+{"mode": "none", "q": "What is the port of the gateway service? Answer with the value only.", "doc_tok": 913, "insert_ms": 0.0, "suffix_ms": 47.9, "gen_ms": 335.0, "answer": "The port of the gateway service is 8080."}
+{"mode": "text", "q": "What is the version of the ledger service? Answer with the value only.", "doc_tok": 913, "insert_ms": 1757.8, "suffix_ms": 212.7, "gen_ms": 201.1, "answer": "8.11.1"}
+{"mode": "kv", "q": "What is the version of the ledger service? Answer with the value only.", "doc_tok": 913, "insert_ms": 21.8, "suffix_ms": 341.2, "gen_ms": 363.2, "answer": "ledger version: 3.18.29"}
+{"mode": "none", "q": "What is the version of the ledger service? Answer with the value only.", "doc_tok": 913, "insert_ms": 0.0, "suffix_ms": 49.0, "gen_ms": 52.3, "answer": "1.0"}
+{"mode": "text", "q": "What is the port of the billing service? Answer with the value only.", "doc_tok": 913, "insert_ms": 1684.9, "suffix_ms": 227.9, "gen_ms": 144.9, "answer": "2944"}
+{"mode": "kv", "q": "What is the port of the billing service? Answer with the value only.", "doc_tok": 913, "insert_ms": 23.7, "suffix_ms": 309.8, "gen_ms": 158.5, "answer": "2944"}
+{"mode": "none", "q": "What is the port of the billing service? Answer with the value only.", "doc_tok": 913, "insert_ms": 0.0, "suffix_ms": 48.9, "gen_ms": 105.6, "answer": "50000"}
+{"mode": "text", "q": "What is the port of the import service? Answer with the value only.", "doc_tok": 913, "insert_ms": 1708.3, "suffix_ms": 241.0, "gen_ms": 131.9, "answer": "5885"}
+{"mode": "kv", "q": "What is the port of the import service? Answer with the value only.", "doc_tok": 913, "insert_ms": 21.4, "suffix_ms": 338.3, "gen_ms": 162.9, "answer": "6313"}
+{"mode": "none", "q": "What is the port of the import service? Answer with the value only.", "doc_tok": 913, "insert_ms": 0.0, "suffix_ms": 48.9, "gen_ms": 238.1, "answer": "The port of the import service is 8080."}
+{"mode": "text", "q": "What is the port of the geo service? Answer with the value only.", "doc_tok": 913, "insert_ms": 1692.0, "suffix_ms": 260.2, "gen_ms": 152.2, "answer": "4399"}
+{"mode": "kv", "q": "What is the port of the geo service? Answer with the value only.", "doc_tok": 913, "insert_ms": 16.3, "suffix_ms": 349.1, "gen_ms": 141.0, "answer": "8408"}
+{"mode": "none", "q": "What is the port of the geo service? Answer with the value only.", "doc_tok": 913, "insert_ms": 0.0, "suffix_ms": 47.8, "gen_ms": 69.4, "answer": "5432"}
+{"mode": "text", "q": "What is the owner of the storage service? Answer with the value only.", "doc_tok": 913, "insert_ms": 1710.6, "suffix_ms": 293.9, "gen_ms": 37.1, "answer": "storage"}
+{"mode": "kv", "q": "What is the owner of the storage service? Answer with the value only.", "doc_tok": 913, "insert_ms": 21.1, "suffix_ms": 365.7, "gen_ms": 115.1, "answer": "Nakamura"}
+{"mode": "none", "q": "What is the owner of the storage service? Answer with the value only.", "doc_tok": 913, "insert_ms": 0.0, "suffix_ms": 49.5, "gen_ms": 187.8, "answer": "The owner of the storage service is \"root\"."}
+{"mode": "text", "q": "What is the port of the gateway service? Answer with the value only.", "doc_tok": 913, "insert_ms": 1668.8, "suffix_ms": 242.3, "gen_ms": 126.6, "answer": "7266"}
+{"mode": "kv", "q": "What is the port of the gateway service? Answer with the value only.", "doc_tok": 913, "insert_ms": 21.3, "suffix_ms": 321.9, "gen_ms": 133.3, "answer": "7266"}
+{"mode": "none", "q": "What is the port of the gateway service? Answer with the value only.", "doc_tok": 913, "insert_ms": 0.0, "suffix_ms": 48.7, "gen_ms": 234.0, "answer": "The port of the gateway service is 8080."}
+{"mode": "text", "q": "What is the port of the storage service? Answer with the value only.", "doc_tok": 913, "insert_ms": 1766.1, "suffix_ms": 272.8, "gen_ms": 151.3, "answer": "7653"}
+{"mode": "kv", "q": "What is the port of the storage service? Answer with the value only.", "doc_tok": 913, "insert_ms": 21.0, "suffix_ms": 340.9, "gen_ms": 137.7, "answer": "7653"}
+{"mode": "none", "q": "What is the port of the storage service? Answer with the value only.", "doc_tok": 913, "insert_ms": 0.0, "suffix_ms": 56.2, "gen_ms": 241.8, "answer": "The port of the storage service is 10000."}
+{"mode": "text", "q": "What is the version of the notify service? Answer with the value only.", "doc_tok": 913, "insert_ms": 1763.1, "suffix_ms": 270.8, "gen_ms": 240.7, "answer": "4.15.11"}
+{"mode": "kv", "q": "What is the version of the notify service? Answer with the value only.", "doc_tok": 913, "insert_ms": 18.8, "suffix_ms": 377.7, "gen_ms": 322.4, "answer": "version = 2.3.24"}
+{"mode": "none", "q": "What is the version of the notify service? Answer with the value only.", "doc_tok": 913, "insert_ms": 0.0, "suffix_ms": 53.2, "gen_ms": 60.1, "answer": "1.0"}
+{"mode": "text", "q": "What is the owner of the ledger service? Answer with the value only.", "doc_tok": 913, "insert_ms": 1774.1, "suffix_ms": 254.8, "gen_ms": 101.4, "answer": "Nakamura"}
+{"mode": "kv", "q": "What is the owner of the ledger service? Answer with the value only.", "doc_tok": 913, "insert_ms": 21.5, "suffix_ms": 365.0, "gen_ms": 134.1, "answer": "Nakamura"}
+{"mode": "none", "q": "What is the owner of the ledger service? Answer with the value only.", "doc_tok": 913, "insert_ms": 0.0, "suffix_ms": 64.6, "gen_ms": 322.4, "answer": "The owner of the ledger service is \"root\"."}
+{"mode": "text", "q": "What is the version of the export service? Answer with the value only.", "doc_tok": 913, "insert_ms": 1704.6, "suffix_ms": 260.2, "gen_ms": 152.7, "answer": "6313"}
+{"mode": "kv", "q": "What is the version of the export service? Answer with the value only.", "doc_tok": 913, "insert_ms": 21.3, "suffix_ms": 331.2, "gen_ms": 200.6, "answer": "6.3.13"}
+{"mode": "none", "q": "What is the version of the export service? Answer with the value only.", "doc_tok": 913, "insert_ms": 0.0, "suffix_ms": 50.9, "gen_ms": 52.5, "answer": "1.0"}
+{"mode": "text", "q": "What is the port of the mailer service? Answer with the value only.", "doc_tok": 913, "insert_ms": 1728.3, "suffix_ms": 266.6, "gen_ms": 145.2, "answer": "2189"}
+{"mode": "kv", "q": "What is the port of the mailer service? Answer with the value only.", "doc_tok": 913, "insert_ms": 17.1, "suffix_ms": 343.5, "gen_ms": 138.1, "answer": "2189"}
+{"mode": "none", "q": "What is the port of the mailer service? Answer with the value only.", "doc_tok": 913, "insert_ms": 0.0, "suffix_ms": 52.2, "gen_ms": 103.1, "answer": "mail: 25"}
+{"mode": "text", "q": "What is the port of the catalog service? Answer with the value only.", "doc_tok": 913, "insert_ms": 1829.9, "suffix_ms": 215.2, "gen_ms": 116.6, "answer": "5554"}
+{"mode": "kv", "q": "What is the port of the catalog service? Answer with the value only.", "doc_tok": 913, "insert_ms": 17.9, "suffix_ms": 299.8, "gen_ms": 122.3, "answer": "5554"}
+{"mode": "none", "q": "What is the port of the catalog service? Answer with the value only.", "doc_tok": 913, "insert_ms": 0.0, "suffix_ms": 57.9, "gen_ms": 69.6, "answer": "5002"}
+{"mode": "text", "q": "What is the owner of the auth service? Answer with the value only.", "doc_tok": 913, "insert_ms": 1719.3, "suffix_ms": 218.6, "gen_ms": 35.6, "answer": "Kim"}
+{"mode": "kv", "q": "What is the owner of the auth service? Answer with the value only.", "doc_tok": 913, "insert_ms": 18.4, "suffix_ms": 292.4, "gen_ms": 32.5, "answer": "Kim"}
+{"mode": "none", "q": "What is the owner of the auth service? Answer with the value only.", "doc_tok": 913, "insert_ms": 0.0, "suffix_ms": 49.8, "gen_ms": 54.2, "answer": "\"root\""}
+{"mode": "text", "q": "What is the owner of the inventory service? Answer with the value only.", "doc_tok": 913, "insert_ms": 1676.7, "suffix_ms": 215.3, "gen_ms": 33.3, "answer": "inventory"}
+{"mode": "kv", "q": "What is the owner of the inventory service? Answer with the value only.", "doc_tok": 913, "insert_ms": 15.7, "suffix_ms": 335.4, "gen_ms": 34.2, "answer": "inventory"}
+{"mode": "none", "q": "What is the owner of the inventory service? Answer with the value only.", "doc_tok": 913, "insert_ms": 0.0, "suffix_ms": 50.1, "gen_ms": 175.6, "answer": "The owner of the inventory service is \"root\"."}
+{"mode": "text", "q": "What is the version of the queue service? Answer with the value only.", "doc_tok": 913, "insert_ms": 1737.5, "suffix_ms": 257.7, "gen_ms": 139.5, "answer": "6491"}
+{"mode": "kv", "q": "What is the version of the queue service? Answer with the value only.", "doc_tok": 913, "insert_ms": 24.1, "suffix_ms": 302.9, "gen_ms": 221.5, "answer": "6.4.35"}
+{"mode": "none", "q": "What is the version of the queue service? Answer with the value only.", "doc_tok": 913, "insert_ms": 0.0, "suffix_ms": 56.5, "gen_ms": 63.1, "answer": "1.0"}
+{"mode": "text", "q": "What is the version of the audit service? Answer with the value only.", "doc_tok": 913, "insert_ms": 1912.7, "suffix_ms": 210.0, "gen_ms": 253.7, "answer": "4.15.11"}
+{"mode": "kv", "q": "What is the version of the audit service? Answer with the value only.", "doc_tok": 913, "insert_ms": 15.8, "suffix_ms": 325.5, "gen_ms": 334.7, "answer": "version = 4.15.11"}
+{"mode": "none", "q": "What is the version of the audit service? Answer with the value only.", "doc_tok": 913, "insert_ms": 0.0, "suffix_ms": 51.0, "gen_ms": 52.6, "answer": "1.0"}

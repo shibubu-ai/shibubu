@@ -1,0 +1,54 @@
+// 呼び出しの時間を OS の層に分けるための eBPF (bpftrace)。SPEC 16 章、os-structure.md 11 章。
+// 対象: ランタイム (python3) と推論エンジン (llama-server)。名前を変えたら下の 2 か所を直す。
+// 使い方: sudo bpftrace layers.bt > layers.txt   (ランタイムの計測を回し終えたら Ctrl-C。END で集計が出る)
+// 注意: bpftrace の版で、tracepoint の引数の書き方が args.x と args->x で違う。動かなければ書き換える。
+
+tracepoint:raw_syscalls:sys_enter
+/comm == "llama-server" || comm == "python3"/
+{ @t_sys[tid] = nsecs; }
+
+tracepoint:raw_syscalls:sys_exit
+/@t_sys[tid]/
+{
+  @sys_ns[comm] = sum(nsecs - @t_sys[tid]);
+  @sys_n[comm] = count();
+  delete(@t_sys[tid]);
+}
+
+// ページの出し入れ: 小さい失敗 (RAM の中で済む) と大きい失敗 (ディスクから読む) の回数
+software:page-faults:1
+/comm == "llama-server" || comm == "python3"/
+{ @pf_n[comm] = count(); }
+
+software:major-faults:1
+/comm == "llama-server" || comm == "python3"/
+{ @majpf_n[comm] = count(); }
+
+// 入出力: ブロック装置の要求の時間と量 (機械全体。KV の保存、記録の書き込み、重みの読み込み)
+tracepoint:block:block_rq_issue
+{ @t_bio[args.dev, args.sector] = nsecs; @bio_bytes = sum(args.bytes); }
+
+tracepoint:block:block_rq_complete
+/@t_bio[args.dev, args.sector]/
+{
+  @bio_ns = sum(nsecs - @t_bio[args.dev, args.sector]);
+  @bio_n = count();
+  delete(@t_bio[args.dev, args.sector]);
+}
+
+// CPU から外れていた時間 (眠り。GPU を待って眠った時間を含む)
+tracepoint:sched:sched_switch
+{
+  if (args.prev_comm == "llama-server" || args.prev_comm == "python3") {
+    @t_off[args.prev_pid] = nsecs;
+  }
+  if (@t_off[args.next_pid]) {
+    @off_ns[args.next_comm] = sum(nsecs - @t_off[args.next_pid]);
+    delete(@t_off[args.next_pid]);
+  }
+}
+
+END
+{
+  clear(@t_sys); clear(@t_bio); clear(@t_off);
+}

@@ -1,0 +1,91 @@
+# services-b.conf
+[notify]
+port = 6487
+owner = Okafor
+version = 4.2.11
+enabled = true
+
+[audit]
+port = 4801
+owner = Nakamura
+version = 2.10.15
+enabled = true
+
+[catalog]
+port = 5017
+owner = Ivanova
+version = 4.0.26
+enabled = true
+
+[pricing]
+port = 5136
+owner = Muller
+version = 9.6.24
+enabled = true
+
+[ledger]
+port = 4213
+owner = Chen
+version = 1.15.17
+enabled = true
+
+[cache]
+port = 6704
+owner = Chen
+version = 3.16.33
+enabled = true
+
+[queue]
+port = 7157
+owner = Okafor
+version = 2.8.15
+enabled = true
+
+[backup]
+port = 5150
+owner = Muller
+version = 8.13.19
+enabled = true
+
+[export]
+port = 8952
+owner = Sato
+version = 3.1.27
+enabled = true
+
+[import]
+port = 7812
+owner = Rossi
+version = 8.0.4
+enabled = true
+
+[geo]
+port = 5207
+owner = Nakamura
+version = 8.14.15
+enabled = true
+
+[ads]
+port = 8415
+owner = Kim
+version = 4.4.9
+enabled = true
+
+[feed]
+port = 6279
+owner = Haddad
+version = 2.20.29
+enabled = true
+
+[rank]
+port = 2696
+owner = Nakamura
+version = 1.0.8
+enabled = true
+
+[translate]
+port = 3905
+owner = Singh
+version = 1.20.19
+enabled = true
+

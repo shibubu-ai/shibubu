@@ -1,0 +1,12 @@
+{
+  "models": ["9b"],
+  "e14": [
+    {
+      "model": "9b",
+      "pool": "both",
+      "max_ratio": 0.40,
+      "modes": ["hybrid", "llm"],
+      "note": "kaggle-e14-9b"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+# services.conf
+[billing]
+port = 2944
+owner = Rossi
+version = 8.15.30
+enabled = true
+
+[auth]
+port = 4554
+owner = Kim
+version = 3.3.21
+enabled = true
+
+[search]
+port = 8064
+owner = Ivanova
+version = 8.5.33
+enabled = true
+
+[mailer]
+port = 2189
+owner = Okafor
+version = 9.11.9
+enabled = true
+
+[storage]
+port = 7653
+owner = Nakamura
+version = 1.16.19
+enabled = true
+
+[gateway]
+port = 7266
+owner = Kim
+version = 5.16.23
+enabled = true
+
+[metrics]
+port = 9440
+owner = Lopez
+version = 6.7.34
+enabled = true
+
+[scheduler]
+port = 6436
+owner = Nakamura
+version = 6.20.14
+enabled = true
+
+[payments]
+port = 7023
+owner = Okafor
+version = 4.12.14
+enabled = true
+
+[profile]
+port = 3637
+owner = Nakamura
+version = 8.11.1
+enabled = true
+
+[inventory]
+port = 2228
+owner = Ivanova
+version = 8.8.12
+enabled = true
+
+[shipping]
+port = 7673
+owner = Singh
+version = 6.14.22
+enabled = true
+
+[reports]
+port = 9823
+owner = Chen
+version = 2.7.6
+enabled = true
+
+[chat]
+port = 3858
+owner = Rossi
+version = 4.10.13
+enabled = true
+
+[media]
+port = 5953
+owner = Singh
+version = 1.15.22
+enabled = true
+
+[notify]
+port = 8550
+owner = Haddad
+version = 2.3.24
+enabled = true
+
+[audit]
+port = 8408
+owner = Novak
+version = 4.15.11
+enabled = true
+
+[catalog]
+port = 5554
+owner = Haddad
+version = 6.2.25
+enabled = true
+
+[pricing]
+port = 5794
+owner = Muller
+version = 2.5.10
+enabled = true
+
+[ledger]
+port = 3040
+owner = Sato
+version = 3.18.29
+enabled = true
+
+[cache]
+port = 8606
+owner = Haddad
+version = 3.19.38
+enabled = true
+
+[queue]
+port = 5885
+owner = Haddad
+version = 6.4.35
+enabled = true
+
+[backup]
+port = 6491
+owner = Lopez
+version = 1.0.6
+enabled = true
+
+[export]
+port = 6313
+owner = Novak
+version = 3.13.12
+enabled = true
+
+[import]
+port = 8767
+owner = Okafor
+version = 1.8.13
+enabled = true
+
+[geo]
+port = 4399
+owner = Nakamura
+version = 4.18.20
+enabled = true
+
+[ads]
+port = 4124
+owner = Nakamura
+version = 7.4.3
+enabled = true
+
+[feed]
+port = 9454
+owner = Novak
+version = 6.14.37
+enabled = true
+
+[rank]
+port = 8676
+owner = Nakamura
+version = 7.16.8
+enabled = true
+
+[translate]
+port = 6356
+owner = Lopez
+version = 9.16.1
+enabled = true

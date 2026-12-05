@@ -1,0 +1,82 @@
+[
+ {
+  "q": "What is the port of the inventory service? Answer with the value only.",
+  "a": "3744"
+ },
+ {
+  "q": "What is the owner of the feed service? Answer with the value only.",
+  "a": "Sato"
+ },
+ {
+  "q": "What is the version of the queue service? Answer with the value only.",
+  "a": "2.19.21"
+ },
+ {
+  "q": "What is the owner of the gateway service? Answer with the value only.",
+  "a": "Okafor"
+ },
+ {
+  "q": "What is the version of the notify service? Answer with the value only.",
+  "a": "7.2.3"
+ },
+ {
+  "q": "What is the port of the backup service? Answer with the value only.",
+  "a": "4973"
+ },
+ {
+  "q": "What is the port of the catalog service? Answer with the value only.",
+  "a": "9532"
+ },
+ {
+  "q": "What is the owner of the shipping service? Answer with the value only.",
+  "a": "Sato"
+ },
+ {
+  "q": "What is the owner of the auth service? Answer with the value only.",
+  "a": "Haddad"
+ },
+ {
+  "q": "What is the owner of the geo service? Answer with the value only.",
+  "a": "Rossi"
+ },
+ {
+  "q": "What is the owner of the billing service? Answer with the value only.",
+  "a": "Haddad"
+ },
+ {
+  "q": "What is the port of the search service? Answer with the value only.",
+  "a": "6038"
+ },
+ {
+  "q": "What is the version of the scheduler service? Answer with the value only.",
+  "a": "8.19.11"
+ },
+ {
+  "q": "What is the port of the metrics service? Answer with the value only.",
+  "a": "5810"
+ },
+ {
+  "q": "What is the port of the export service? Answer with the value only.",
+  "a": "4147"
+ },
+ {
+  "q": "What is the port of the gateway service? Answer with the value only.",
+  "a": "9945"
+ },
+ {
+  "q": "What is the port of the queue service? Answer with the value only.",
+  "a": "3596"
+ },
+ {
+  "q": "What is the port of the audit service? Answer with the value only.",
+  "a": "7777"
+ },
+ {
+  "q": "What is the owner of the pricing service? Answer with the value only.",
+  "a": "Rossi"
+ },
+ {
+  "q": "What is the owner of the chat service? Answer with the value only.",
+  "a": "Lopez"
+ }
+]

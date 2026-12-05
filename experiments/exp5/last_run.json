@@ -1,0 +1,38 @@
+[
+ {
+  "prefill_ms": 595.9476499999998,
+  "prefill_tok": 49.1,
+  "decode_ms": 847.2069000000001,
+  "gen_tok": 17.95,
+  "wall_ms": 1450.7601022720337,
+  "ok": 19,
+  "mode": "T0"
+ },
+ {
+  "prefill_ms": 698.8991,
+  "prefill_tok": 64.85,
+  "decode_ms": 1121.52045,
+  "gen_tok": 22.35,
+  "wall_ms": 1827.6286244392395,
+  "ok": 3,
+  "mode": "T1"
+ },
+ {
+  "prefill_ms": 450.43604999999997,
+  "prefill_tok": 43.4,
+  "decode_ms": 671.13085,
+  "gen_tok": 17.95,
+  "wall_ms": 1128.8092613220215,
+  "ok": 19,
+  "mode": "T2"
+ },
+ {
+  "prefill_ms": 282.34335,
+  "prefill_tok": 29.95,
+  "decode_ms": 659.0776000000001,
+  "gen_tok": 17.95,
+  "wall_ms": 947.3047971725464,
+  "ok": 20,
+  "mode": "T3"
+ }
+]

@@ -1,0 +1,1 @@
+{"id": "fac291d_1", "steps": 13, "code_steps": 13, "text_only": 0, "api_calls": 15, "read_tokens": 108021, "written_tokens": 1456, "model_s": 0.0, "exec_s": 0.38, "delay_s": 0.0, "checkpoint_s": 0.0, "signals": 0, "nudges": 0, "max_ctx_used": 10585, "gated": 1, "stop": "complete_task", "called_complete": true, "finished": true, "tests_passed": "2/2"}

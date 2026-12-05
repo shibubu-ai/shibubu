@@ -1,0 +1,91 @@
+# services-b.conf
+[notify]
+port = 8297
+owner = Ivanova
+version = 7.2.3
+enabled = true
+
+[audit]
+port = 7777
+owner = Rossi
+version = 4.11.34
+enabled = true
+
+[catalog]
+port = 9532
+owner = Rossi
+version = 4.10.23
+enabled = true
+
+[pricing]
+port = 8040
+owner = Rossi
+version = 1.20.26
+enabled = true
+
+[ledger]
+port = 4031
+owner = Haddad
+version = 7.1.24
+enabled = true
+
+[cache]
+port = 2285
+owner = Rossi
+version = 2.1.16
+enabled = true
+
+[queue]
+port = 3596
+owner = Novak
+version = 2.19.21
+enabled = true
+
+[backup]
+port = 4973
+owner = Ivanova
+version = 6.19.2
+enabled = true
+
+[export]
+port = 4147
+owner = Novak
+version = 6.8.19
+enabled = true
+
+[import]
+port = 2030
+owner = Novak
+version = 2.0.14
+enabled = true
+
+[geo]
+port = 2878
+owner = Rossi
+version = 8.12.16
+enabled = true
+
+[ads]
+port = 9483
+owner = Muller
+version = 8.4.31
+enabled = true
+
+[feed]
+port = 3498
+owner = Sato
+version = 5.4.38
+enabled = true
+
+[rank]
+port = 3934
+owner = Chen
+version = 6.14.23
+enabled = true
+
+[translate]
+port = 8421
+owner = Singh
+version = 2.16.12
+enabled = true
+

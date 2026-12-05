@@ -1,0 +1,4 @@
+{"models": ["9b"],
+ "appworld": [{"model": "9b", "tag": "k9", "deadline_h": 5.5,
+   "types": ["e85d92a", "cf6abd2", "60d0b5b", "7d7fbf6"],
+   "arms": ["plain", "pager_h23", "pager_h23_view3", "pager_h23_view3_u1c"]}]}

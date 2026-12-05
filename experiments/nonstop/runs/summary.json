@@ -1,0 +1,57 @@
+[
+ {
+  "name": "a1_a2_delay",
+  "parts": [
+   "A1",
+   "A2"
+  ],
+  "k": 2,
+  "n": 5,
+  "span": 3735.9800000041723,
+  "finished": 0,
+  "claimed": 5,
+  "false_done": 5,
+  "steps": 75,
+  "text_only": 0,
+  "nudges": 0,
+  "signals": 1,
+  "kinds": {
+   "G": 1
+  },
+  "no_signal_done": 5,
+  "next_without_signal": 4,
+  "model_busy": 3156.93999998644,
+  "tool_busy": 1330.0700000151992,
+  "plan_s": 0,
+  "plans_used": 0,
+  "tool_L": 20.0,
+  "tool_C": 20.0,
+  "outage_gap": 275.88999999687076,
+  "outages": [
+   {
+    "ev": "outage",
+    "task": "d4e9306_1",
+    "step": 7,
+    "resume": false,
+    "t": 17191115.4
+   },
+   {
+    "ev": "outage",
+    "task": "d4e9306_1",
+    "step": 7,
+    "resume": false,
+    "t": 17191523.4
+   }
+  ],
+  "idle_real": 13.500000011175871,
+  "idle_frac_med": 0.020265931130336604,
+  "span_med": 3799.4800000041723,
+  "idle_frac_mean": 0.08995083408087833,
+  "span_mean": 4090.416363640536,
+  "model_busy_frac": 0.8450098769219627,
+  "crashes": [],
+  "cf_base_signals": 5,
+  "ext_calls": 72,
+  "new_apps": 9
+ }
+]

@@ -1,0 +1,3 @@
+# Core execution mechanisms and unit tests use Python standard library only.
+# Optional: for reproducing AppWorld benchmarks
+# appworld==0.1.3.post1

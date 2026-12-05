@@ -1,0 +1,12 @@
+z2 e85d92a_1 --pager --procs SKILLS/z2.jsonl --procs-mode b
+z2 e85d92a_2 --pager --procs SKILLS/z2.jsonl --procs-mode b
+z2 e85d92a_3 --pager --procs SKILLS/z2.jsonl --procs-mode b
+z2 cf6abd2_1 --pager --procs SKILLS/z2.jsonl --procs-mode b
+z2 cf6abd2_2 --pager --procs SKILLS/z2.jsonl --procs-mode b
+z2 cf6abd2_3 --pager --procs SKILLS/z2.jsonl --procs-mode b
+z2 60d0b5b_1 --pager --procs SKILLS/z2.jsonl --procs-mode b
+z2 60d0b5b_2 --pager --procs SKILLS/z2.jsonl --procs-mode b
+z2 60d0b5b_3 --pager --procs SKILLS/z2.jsonl --procs-mode b
+z2 7d7fbf6_1 --pager --procs SKILLS/z2.jsonl --procs-mode b
+z2 7d7fbf6_2 --pager --procs SKILLS/z2.jsonl --procs-mode b
+z2 7d7fbf6_3 --pager --procs SKILLS/z2.jsonl --procs-mode b

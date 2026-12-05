@@ -1,0 +1,19 @@
+{
+  "models": ["27b"],
+  "appworld": [
+    {
+      "model": "27b",
+      "tag": "kt27v2trace6",
+      "split": "test_normal",
+      "save_outputs": true,
+      "deadline_h": 2.0,
+      "call_timeout_min": 30,
+      "ids": [
+        "042a9fc_1", "042a9fc_2",
+        "09b0ee6_1", "09b0ee6_2", "09b0ee6_3",
+        "2c544f9_1"
+      ],
+      "arms": ["pager_h23_v2"]
+    }
+  ]
+}
